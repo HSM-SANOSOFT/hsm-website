@@ -1,0 +1,44 @@
+# Contáctanos - Hospital Santamaria
+
+- URL: /contactanos/
+- Capture: /root/import/site/contactanos.html
+- Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
+- Images: 1 local referenced images.
+- Links extracted: 10. Interactive destinations need manual review.
+
+## Checklist
+
+- [x] Inicio
+- [x] Contáctanos
+- [x] ¿Cómo podemos ayudarte?
+- [x] Obtener atención
+- [x] Explora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita.
+- [x] Directorio telefónico
+- [x] Busca en el directorio telefónico los contactos de programas y servicios.
+- [x] Facturación y seguros
+- [x] Contáctanos para asistencia con facturación, seguros y preguntas frecuentes.
+- [x] Contáctenos
+- [x] Información
+- [x] Horario de oficina:
+- [x] 7:30am - 5:00pm
+- [x] 042404650
+- [x] Horario de atención:
+- [x] 24 horas
+- [x] 0983342724
+- [x] Ubicación:
+- [x] Lorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.
+- [x] Email:
+- [x] info@hospitalsantamaria.com.ec
+- [x] Redes Sociales
+
+## Visual comparison
+
+| Viewport | Source size | Nuxt size | Captures |
+| --- | --- | --- | --- |
+| 375 | 375×4432 | 375×3910 | [Nuxt](new-375.png) · Source: /root/import/screens/contactanos-375.png |
+| 768 | 768×3096 | 768×3125 | [Nuxt](new-768.png) · Source: /root/import/screens/contactanos-768.png |
+| 1440 | 1440×3414 | 1440×3344 | [Nuxt](new-1440.png) · Source: /root/import/screens/contactanos-1440.png |
+
+**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

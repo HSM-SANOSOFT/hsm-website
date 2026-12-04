@@ -1,0 +1,79 @@
+# Servicios - Hospital Santamaria
+
+- URL: /servicios/
+- Capture: /root/import/site/servicios.html
+- Content checklist: **57/57** extracted headings/text blocks appear in rendered main.
+- Images: 3 local referenced images.
+- Links extracted: 40. Interactive destinations need manual review.
+
+## Checklist
+
+- [x] Especilidades & servicios
+- [x] Especialidades Médicas Servicios de Emergencia y Diagnósticos
+- [x] Especialidades & servicios
+- [x] Centros de Excelencia en Cirugía Mínimamente Invasiva
+- [x] Cirugía
+- [x] Cirugía Bariatrica
+- [x] Maternidad
+- [x] Radiología
+- [x] Neurocirugía
+- [x] Gastroenterología
+- [x] Urología
+- [x] Traumatología
+- [x] Explorar todas las especialidades y servicios
+- [x] Explorar de la A a la Z
+- [x] A
+- [x] Anestesiología
+- [x] Ambulancia
+- [x] Apéndice
+- [x] C
+- [x] Cirugía Bariátrica
+- [x] Cirugía General
+- [x] Cirugía Vascular
+- [x] E
+- [x] Endocrinología
+- [x] Endoscopia
+- [x] Emergencias
+- [x] F
+- [x] Farmacia
+- [x] G
+- [x] Ginecología
+- [x] H
+- [x] Hospitalización
+- [x] Hospital del Dia
+- [x] L
+- [x] Laboratorio Clínico
+- [x] Laboratorio Patología
+- [x] M
+- [x] Medicina General
+- [x] Medicina Interna
+- [x] N
+- [x] Nefrología
+- [x] Neumología
+- [x] Neurología
+- [x] Nutrición
+- [x] Neonatología
+- [x] O
+- [x] Odontología
+- [x] Otorrinolaringología
+- [x] Oncológicas
+- [x] P
+- [x] Pediatría
+- [x] R
+- [x] Rayos X
+- [x] T
+- [x] Tomografía
+- [x] U
+- [x] Unidad de Cuidado Intensivos [UCI]
+
+## Visual comparison
+
+| Viewport | Source size | Nuxt size | Captures |
+| --- | --- | --- | --- |
+| 375 | 375×7857 | 375×7240 | [Nuxt](new-375.png) · Source: /root/import/screens/servicios-375.png |
+| 768 | 768×3786 | 768×6249 | [Nuxt](new-768.png) · Source: /root/import/screens/servicios-768.png |
+| 1440 | 1440×3979 | 1440×7354 | [Nuxt](new-1440.png) · Source: /root/import/screens/servicios-1440.png |
+
+**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

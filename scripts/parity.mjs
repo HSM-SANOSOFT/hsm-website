@@ -29,6 +29,8 @@ for (const [type, entries] of [['page', pages], ['doctor', doctors]]) {
       await page.setViewportSize({ width, height: 900 })
       const file = join(directory, `new-${width}.png`)
       await page.screenshot({ path: file, fullPage: true, animations: 'disabled', timeout: 30_000 })
+      const optimized = await sharp(file).png({ palette: true, quality: 76 }).toBuffer().catch(() => null)
+      if (optimized) await writeFile(file, optimized)
       const old = join(screenRoot, type === 'doctor' ? 'medicos' : '', `${slug}-${width}.png`)
       let oldStats = 'missing'
       try {
