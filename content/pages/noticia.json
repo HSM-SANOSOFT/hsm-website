@@ -1,0 +1,164 @@
+{
+  "path": "/noticia/",
+  "title": "Noticia - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "Noticias"
+    },
+    {
+      "heading": "Comunicados y Eventos",
+      "text": ""
+    },
+    {
+      "heading": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.",
+      "text": ""
+    },
+    {
+      "heading": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES",
+      "text": ""
+    },
+    {
+      "heading": "PEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS",
+      "text": ""
+    },
+    {
+      "heading": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ",
+      "text": ""
+    },
+    {
+      "heading": "CAPACITADOS PARA DAR LA BIENVENIDA MÁS SEGURA A CADA BEBÉ",
+      "text": ""
+    },
+    {
+      "heading": "ASÍ ACOMPAÑAMOS CADA NUEVO NACIMIENTO",
+      "text": ""
+    },
+    {
+      "heading": "Información",
+      "text": "Horario de oficina:\n9:00am - 6:00pm\n042404650\nHorario de atención:\n24 horas\n0983342724\nUbicación:\nLorenzo de Garaycoa 3209 y Argentina, Guayquil, Ecuador.\nEmail:\ninfo@hospitalsantamaria.com.ec"
+    },
+    {
+      "heading": "Redes Sociales",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/08/Historia-bb-2-16.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/08/Portada-paginas-web-noticia-1.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/08/Portada-paginas-web-noticia.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/07/Portada-paginas-web-noticia-3.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/07/Portada-paginas-web-noticia.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+      "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD."
+    },
+    {
+      "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+      "text": "Leer más"
+    },
+    {
+      "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+      "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES"
+    },
+    {
+      "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+      "text": "Leer más"
+    },
+    {
+      "href": "/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/",
+      "text": "PEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS"
+    },
+    {
+      "href": "/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/",
+      "text": "Leer más"
+    },
+    {
+      "href": "/cada-inhalacion-era-dolor-el-cambio-que-le-devolvio-el-aire-y-la-paz/",
+      "text": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ"
+    },
+    {
+      "href": "/cada-inhalacion-era-dolor-el-cambio-que-le-devolvio-el-aire-y-la-paz/",
+      "text": "Leer más"
+    },
+    {
+      "href": "/capacitados-para-dar-la-bienvenida-mas-segura-a-cada-bebe/",
+      "text": "CAPACITADOS PARA DAR LA BIENVENIDA MÁS SEGURA A CADA BEBÉ"
+    },
+    {
+      "href": "/capacitados-para-dar-la-bienvenida-mas-segura-a-cada-bebe/",
+      "text": "Leer más"
+    },
+    {
+      "href": "/asi-acompanamos-cada-nuevo-nacimiento/",
+      "text": "ASÍ ACOMPAÑAMOS CADA NUEVO NACIMIENTO"
+    },
+    {
+      "href": "/asi-acompanamos-cada-nuevo-nacimiento/",
+      "text": "Leer más"
+    },
+    {
+      "href": "tel:+59342404650",
+      "text": "042404650"
+    },
+    {
+      "href": "tel:+539983342724",
+      "text": "0983342724"
+    },
+    {
+      "href": "mailto:info@hospitalsantamaria.com.ec",
+      "text": "info@hospitalsantamaria.com.ec"
+    },
+    {
+      "href": "https://www.facebook.com/hospitalsantamariaec",
+      "text": "Facebook-f"
+    },
+    {
+      "href": "https://www.instagram.com/hospitalsantamariaec/",
+      "text": "Jki-instagram-1-light"
+    },
+    {
+      "href": "https://www.tiktok.com/@hospitalsantamariaec",
+      "text": "Tiktok"
+    },
+    {
+      "href": "https://www.linkedin.com/company/hospital-santamaria",
+      "text": "Linkedin-in"
+    },
+    {
+      "href": "https://x.com/HospiSantamaria",
+      "text": "X-twitter"
+    },
+    {
+      "href": "https://www.youtube.com/@hospitalsantamariaec",
+      "text": "Youtube"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}

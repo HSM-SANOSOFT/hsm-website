@@ -1,0 +1,57 @@
+{
+  "path": "/nosotros/responsabilidad-social-empresarial-rse/",
+  "title": "RSE - Hospital Santamaria",
+  "description": "Descubre cómo el Hospital Santamaria en Guayaquil promueve la Responsabilidad Social Empresarial (RSE) a través de proyectos que benefician a la comunidad y el medio ambiente.",
+  "sections": [
+    {
+      "heading": "Revistas RSE",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/07/RSE-2016-pdf.jpg",
+      "alt": "thumbnail of RSE 2016"
+    },
+    {
+      "src": "/media/2024/07/RSE-2017-pdf.jpg",
+      "alt": "thumbnail of RSE 2017"
+    },
+    {
+      "src": "/media/2024/07/RSE-2018-pdf.jpg",
+      "alt": "thumbnail of RSE 2018"
+    },
+    {
+      "src": "/media/2024/07/RSE-2021-pdf.jpg",
+      "alt": "thumbnail of RSE 2021"
+    },
+    {
+      "src": "/media/2024/07/RSE-2023-pdf.jpg",
+      "alt": "thumbnail of RSE 2023"
+    }
+  ],
+  "links": [
+    {
+      "href": "/wp-content/uploads/2024/07/RSE-2016.pdf",
+      "text": "RSE 2016"
+    },
+    {
+      "href": "/wp-content/uploads/2024/07/RSE-2017.pdf",
+      "text": "RSE 2017"
+    },
+    {
+      "href": "/wp-content/uploads/2024/07/RSE-2018.pdf",
+      "text": "RSE 2018"
+    },
+    {
+      "href": "/wp-content/uploads/2024/07/RSE-2021.pdf",
+      "text": "RSE 2021"
+    },
+    {
+      "href": "/wp-content/uploads/2024/07/RSE-2023.pdf",
+      "text": "RSE 2023"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}

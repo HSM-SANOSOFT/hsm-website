@@ -1,0 +1,15 @@
+{
+  "path": "/citas-no-registrada-santi/",
+  "title": "Citas No Registrada Santi - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "heading": "Error: Reservación De Cita Expirada",
+      "text": "El tiempo límite para realizar el pago y validar tu reserva era de 12 horas. Lamentablemente, este tiempo ha expirado y no podemos proceder con la agendación de tu cita.\nPara no perder tu cupo, por favor, reagenda tu cita nuevamente en el chatbot siguiendo estos pasos:\nVe al menú principal del chatbot.\nSelecciona la opción 6. Citas.\nElige la opción 3. Reagendamiento."
+    }
+  ],
+  "images": [],
+  "links": [],
+  "iframe": null,
+  "kind": "page"
+}

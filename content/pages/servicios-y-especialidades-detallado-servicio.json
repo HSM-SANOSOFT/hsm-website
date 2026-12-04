@@ -1,0 +1,68 @@
+{
+  "path": "/servicios-y-especialidades-detallado-servicio/",
+  "title": "{servicio} - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "Tratamientos y servicios\n{servicio}\n{descripcion}"
+    },
+    {
+      "heading": "{titulo_1}",
+      "text": "{titulo_1_texto}"
+    },
+    {
+      "heading": "{titulo_2}",
+      "text": "{titulo_2_texto}"
+    },
+    {
+      "heading": "{titulo_3}",
+      "text": "{titulo_3_texto}"
+    },
+    {
+      "heading": "Doctores que tratan esta condición",
+      "text": ""
+    },
+    {
+      "heading": "Dr. Raul Santamaria",
+      "text": "Epecialidades: Cirujano Laparoscopista Bariatrico\nHospital Santamaria\n098 089 2296"
+    },
+    {
+      "heading": "INFORMACIÓN DE CONTACTO",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/07/novantjpg-051.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2024/07/cropped-Logo-HSM-Transparencia-e1721332903759.png",
+      "alt": ""
+    },
+    {
+      "src": "/media/2024/07/novantjpg-023.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+      "text": "098 089 2296"
+    },
+    {
+      "href": "/website_5ce0ed14/contactanos/",
+      "text": "Programar cita"
+    },
+    {
+      "href": "/website_5ce0ed14/dr-raul-santamaria/",
+      "text": "Ver perfil"
+    },
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+      "text": "098 089 2296"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}

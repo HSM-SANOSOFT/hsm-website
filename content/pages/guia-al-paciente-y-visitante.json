@@ -1,0 +1,84 @@
+{
+  "path": "/guia-al-paciente-y-visitante/",
+  "title": "Guia al paciente y visitante - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "inicio\nPaciente y visitante"
+    },
+    {
+      "heading": "Guía para Pacientes y Visitantes",
+      "text": ""
+    },
+    {
+      "heading": "Bienvenido alHospital Santamaria",
+      "text": "El ingreso de pacientes para consulta externa es por Lorenzo de Garaycoa 3208 y San Martín. El ingreso de emergencia es por Rumichaca y San Martín. Si usted cuenta con algún seguro privado, favor mencionarlo a la asesora para brindarle la información respectiva. Recuerde presentar la tarjeta de identificación del seguro que posee. Si usted tiene una Orden de Derivación del IESS, ISSFA, ISSPOL o MSP, la admisión es anticipadamente vía WhatsApp."
+    },
+    {
+      "heading": "Horarios de visita",
+      "text": ""
+    },
+    {
+      "heading": "En Piso",
+      "text": "De 8h00 a 19h00"
+    },
+    {
+      "heading": "En UCI",
+      "text": "De 13h00 a 13h30"
+    },
+    {
+      "heading": "Recursos para pacientes",
+      "text": ""
+    },
+    {
+      "heading": "Preguntas frecuentes",
+      "text": ""
+    },
+    {
+      "heading": "Departamentos de emergencia",
+      "text": ""
+    },
+    {
+      "heading": "Quejas y comentarios",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2025/01/Mision-2.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Foto-del-hospital-en-pacientes-actualizar.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2026/09/20260701_171032-2.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Recursos-para-pacientess.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2026/09/20260702_155502-scaled.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Departamento-de-emergencia.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Quejas-y-comentarios-en-pacientes.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+      "text": "Mapas y Direcciones"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}

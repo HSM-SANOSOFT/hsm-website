@@ -1,0 +1,162 @@
+[
+  {
+    "slug": "anestesiologia",
+    "name": "ANESTESIOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "cardiologia",
+    "name": "CARDIOLOGÍA",
+    "count": 3
+  },
+  {
+    "slug": "cirugia-bariatrica",
+    "name": "CIRUGIA BARIÁTRICA",
+    "count": 2
+  },
+  {
+    "slug": "cirugia-general",
+    "name": "CIRUGIA GENERAL",
+    "count": 3
+  },
+  {
+    "slug": "cirugia-hepatobiliar",
+    "name": "CIRUGIA HEPATOBILIAR",
+    "count": 1
+  },
+  {
+    "slug": "cirugia-oncologica",
+    "name": "CIRUGIA ONCOLOGICA",
+    "count": 1
+  },
+  {
+    "slug": "cirugia-plastica",
+    "name": "CIRUGIA PLASTICA",
+    "count": 1
+  },
+  {
+    "slug": "cirugia-toracica",
+    "name": "CIRUGIA TORACICA",
+    "count": 0
+  },
+  {
+    "slug": "cirugia-vascular",
+    "name": "CIRUGIA VASCULAR",
+    "count": 1
+  },
+  {
+    "slug": "coloproctologia",
+    "name": "COLOPROCTOLOGIA",
+    "count": 0
+  },
+  {
+    "slug": "endocrinologia",
+    "name": "ENDOCRINOLOGÍA",
+    "count": 0
+  },
+  {
+    "slug": "gastroenterologia",
+    "name": "GASTROENTEROLOGÍA",
+    "count": 2
+  },
+  {
+    "slug": "ginecologia",
+    "name": "GINECOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "infectologia",
+    "name": "INFECTOLOGIA",
+    "count": 0
+  },
+  {
+    "slug": "laboratorio",
+    "name": "LABORATORIO",
+    "count": 0
+  },
+  {
+    "slug": "laboratorio-anatopatologia",
+    "name": "LABORATORIO ANATOPATOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "medicina-general",
+    "name": "MEDICINA GENERAL",
+    "count": 0
+  },
+  {
+    "slug": "medicina-interna",
+    "name": "MEDICINA INTERNA",
+    "count": 2
+  },
+  {
+    "slug": "nefrologia",
+    "name": "NEFROLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "neonatologia",
+    "name": "NEONATOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "neumologia",
+    "name": "NEUMOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "neurocirugia",
+    "name": "NEUROCIRUGÍA",
+    "count": 4
+  },
+  {
+    "slug": "nutricion",
+    "name": "NUTRICIÓN",
+    "count": 1
+  },
+  {
+    "slug": "odontologia",
+    "name": "ODONTOLOGÍA",
+    "count": 0
+  },
+  {
+    "slug": "otorrinolaringologia",
+    "name": "OTORRINOLARINGOLOGÍA",
+    "count": 1
+  },
+  {
+    "slug": "pediatria",
+    "name": "PEDIATRÍA",
+    "count": 1
+  },
+  {
+    "slug": "psicologia",
+    "name": "PSICOLOGIA",
+    "count": 0
+  },
+  {
+    "slug": "radiologia",
+    "name": "RADIOLOGIA",
+    "count": 0
+  },
+  {
+    "slug": "terapia-fisica",
+    "name": "TERAPIA FISICA",
+    "count": 0
+  },
+  {
+    "slug": "terapia-intensiva",
+    "name": "TERAPIA INTENSIVA",
+    "count": 1
+  },
+  {
+    "slug": "traumatologia",
+    "name": "TRAUMATOLOGÍA",
+    "count": 3
+  },
+  {
+    "slug": "urologia",
+    "name": "UROLOGÍA",
+    "count": 1
+  }
+]

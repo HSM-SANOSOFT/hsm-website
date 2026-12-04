@@ -1,0 +1,88 @@
+{
+  "path": "/contactanos/",
+  "title": "Contáctanos - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "Inicio\nContáctanos"
+    },
+    {
+      "heading": "¿Cómo podemos ayudarte?",
+      "text": ""
+    },
+    {
+      "heading": "Obtener atención",
+      "text": "Explora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita."
+    },
+    {
+      "heading": "Directorio telefónico",
+      "text": "Busca en el directorio telefónico los contactos de programas y servicios."
+    },
+    {
+      "heading": "Facturación y seguros",
+      "text": "Contáctanos para asistencia con facturación, seguros y preguntas frecuentes."
+    },
+    {
+      "heading": "Contáctenos",
+      "text": ""
+    },
+    {
+      "heading": "Información",
+      "text": "Horario de oficina:\n7:30am - 5:00pm\n042404650\nHorario de atención:\n24 horas\n0983342724\nUbicación:\nLorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.\nEmail:\ninfo@hospitalsantamaria.com.ec"
+    },
+    {
+      "heading": "Redes Sociales",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2026/09/20260701_165843-2.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "/website_5ce0ed14/home-page/",
+      "text": "Inicio"
+    },
+    {
+      "href": "tel:+59342404650",
+      "text": "042404650"
+    },
+    {
+      "href": "tel:+539983342724",
+      "text": "0983342724"
+    },
+    {
+      "href": "mailto:info@hospitalsantamaria.com.ec",
+      "text": "info@hospitalsantamaria.com.ec"
+    },
+    {
+      "href": "https://www.facebook.com/hospitalsantamariaec",
+      "text": "Facebook-f"
+    },
+    {
+      "href": "https://www.instagram.com/hospitalsantamariaec/",
+      "text": "Jki-instagram-1-light"
+    },
+    {
+      "href": "https://www.tiktok.com/@hospitalsantamariaec",
+      "text": "Tiktok"
+    },
+    {
+      "href": "https://www.linkedin.com/company/hospital-santamaria",
+      "text": "Linkedin-in"
+    },
+    {
+      "href": "https://x.com/HospiSantamaria",
+      "text": "X-twitter"
+    },
+    {
+      "href": "https://www.youtube.com/@hospitalsantamariaec",
+      "text": "Youtube"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}

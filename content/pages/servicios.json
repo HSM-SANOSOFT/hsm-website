@@ -1,0 +1,413 @@
+{
+  "path": "/servicios/",
+  "title": "Servicios - Hospital Santamaria",
+  "description": "Descubre los servicios médicos avanzados del Hospital Santamaria en Guayaquil, incluyendo cirugía bariátrica, neurocirugía, gastroenterología y más, todos con un enfoque en cirugía mínimamente invasiva.",
+  "sections": [
+    {
+      "heading": "Especilidades & servicios",
+      "text": ""
+    },
+    {
+      "heading": "Especialidades Médicas Servicios de Emergencia y Diagnósticos",
+      "text": ""
+    },
+    {
+      "heading": "Especialidades & servicios",
+      "text": ""
+    },
+    {
+      "heading": "Centros de Excelencia en Cirugía Mínimamente Invasiva",
+      "text": ""
+    },
+    {
+      "heading": "Cirugía",
+      "text": ""
+    },
+    {
+      "heading": "Cirugía Bariatrica",
+      "text": ""
+    },
+    {
+      "heading": "Maternidad",
+      "text": ""
+    },
+    {
+      "heading": "Radiología",
+      "text": ""
+    },
+    {
+      "heading": "Neurocirugía",
+      "text": ""
+    },
+    {
+      "heading": "Gastroenterología",
+      "text": ""
+    },
+    {
+      "heading": "Urología",
+      "text": ""
+    },
+    {
+      "heading": "Traumatología",
+      "text": ""
+    },
+    {
+      "heading": "Explorar todas las especialidades y servicios",
+      "text": ""
+    },
+    {
+      "heading": "Explorar de la A a la Z",
+      "text": ""
+    },
+    {
+      "heading": "A",
+      "text": ""
+    },
+    {
+      "heading": "Anestesiología",
+      "text": ""
+    },
+    {
+      "heading": "Ambulancia",
+      "text": ""
+    },
+    {
+      "heading": "Apéndice",
+      "text": ""
+    },
+    {
+      "heading": "C",
+      "text": ""
+    },
+    {
+      "heading": "Cirugía Bariátrica",
+      "text": ""
+    },
+    {
+      "heading": "Cirugía General",
+      "text": ""
+    },
+    {
+      "heading": "Cirugía Vascular",
+      "text": ""
+    },
+    {
+      "heading": "E",
+      "text": ""
+    },
+    {
+      "heading": "Endocrinología",
+      "text": ""
+    },
+    {
+      "heading": "Endoscopia",
+      "text": ""
+    },
+    {
+      "heading": "Emergencias",
+      "text": ""
+    },
+    {
+      "heading": "F",
+      "text": ""
+    },
+    {
+      "heading": "Farmacia",
+      "text": ""
+    },
+    {
+      "heading": "G",
+      "text": ""
+    },
+    {
+      "heading": "Ginecología",
+      "text": ""
+    },
+    {
+      "heading": "H",
+      "text": ""
+    },
+    {
+      "heading": "Hospitalización",
+      "text": ""
+    },
+    {
+      "heading": "Hospital del Dia",
+      "text": ""
+    },
+    {
+      "heading": "L",
+      "text": ""
+    },
+    {
+      "heading": "Laboratorio Clínico",
+      "text": ""
+    },
+    {
+      "heading": "Laboratorio Patología",
+      "text": ""
+    },
+    {
+      "heading": "M",
+      "text": ""
+    },
+    {
+      "heading": "Medicina General",
+      "text": ""
+    },
+    {
+      "heading": "Medicina Interna",
+      "text": ""
+    },
+    {
+      "heading": "N",
+      "text": ""
+    },
+    {
+      "heading": "Nefrología",
+      "text": ""
+    },
+    {
+      "heading": "Neumología",
+      "text": ""
+    },
+    {
+      "heading": "Neurología",
+      "text": ""
+    },
+    {
+      "heading": "Nutrición",
+      "text": ""
+    },
+    {
+      "heading": "Neonatología",
+      "text": ""
+    },
+    {
+      "heading": "O",
+      "text": ""
+    },
+    {
+      "heading": "Odontología",
+      "text": ""
+    },
+    {
+      "heading": "Otorrinolaringología",
+      "text": ""
+    },
+    {
+      "heading": "Oncológicas",
+      "text": ""
+    },
+    {
+      "heading": "P",
+      "text": ""
+    },
+    {
+      "heading": "Pediatría",
+      "text": ""
+    },
+    {
+      "heading": "R",
+      "text": ""
+    },
+    {
+      "heading": "Rayos X",
+      "text": ""
+    },
+    {
+      "heading": "T",
+      "text": ""
+    },
+    {
+      "heading": "Tomografía",
+      "text": ""
+    },
+    {
+      "heading": "U",
+      "text": ""
+    },
+    {
+      "heading": "Unidad de Cuidado Intensivos [UCI]",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2025/02/Servicios-y-especialidades.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/01/Nuevo-logo-Bureau-Veritas-2.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2024/07/AMIS.webp",
+      "alt": "Certificación AIMIS Latin America otorgada al Hospital Santamaria por excelencia en servicios médicos."
+    }
+  ],
+  "links": [
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/servicios/cirguia-bariatrica/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "MÁS INFORMACIÓN"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Anestesiología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Ambulancia"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Apéndice"
+    },
+    {
+      "href": "/servicios/cirguia-bariatrica/",
+      "text": "Cirugía Bariátrica"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Cirugía General"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Cirugía Vascular"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Endocrinología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Endoscopia"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Emergencias"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Farmacia"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Gastroenterología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Ginecología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Hospitalización"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Hospital del Dia"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Laboratorio Clínico"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Medicina Interna"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Maternidad"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Nefrología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Neumología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Neurología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Nutrición"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Neonatología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Neurocirugía"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Odontología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Otorrinolaringología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Oncológicas"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Pediatría"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Radiología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Rayos X"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Traumatología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Tomografía"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Urología"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Unidad de Cuidado Intensivos [UCI]"
+    }
+  ],
+  "iframe": null,
+  "kind": "page"
+}
