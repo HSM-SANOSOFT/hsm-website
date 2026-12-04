@@ -61,4 +61,11 @@ describe('offline publishing', () => {
     expect(items[0]?.question).toBe('¿Qué especialistas participan en el tratamiento?')
     expect(items[0]?.answer).toContain('Cirujano, psicólogo, nutricionista')
   })
+
+  it('keeps locally published research documents reachable from their cards', () => {
+    const research = records('pages').find(page => page.path === '/nosotros/investigacion-y-docencia/')!
+    expect(research.layout?.length).toBeGreaterThan(0)
+    expect(JSON.stringify(research.layout)).toContain('/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf')
+    expect(() => readFileSync(resolve(root, 'public/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf'))).not.toThrow()
+  })
 })

@@ -46,6 +46,15 @@ def internal_link(url):
         return None
     if parsed.netloc and parsed.netloc not in (HOST, 'www.' + HOST):
         return url if parsed.scheme == 'https' else None
+    if parsed.path.startswith(ASSET) and parsed.path.lower().endswith('.pdf'):
+        relative = parsed.path[len(ASSET):]
+        if '..' in Path(relative).parts or not (UPLOADS / relative).is_file():
+            return None
+        target = ROOT / 'public/media' / relative
+        target.parent.mkdir(parents=True, exist_ok=True)
+        if not target.exists():
+            shutil.copyfile(UPLOADS / relative, target)
+        return '/media/' + relative
     if 'wp-json' in parsed.path or 'wp-admin' in parsed.path:
         return None
     return parsed.path + (('?' + parsed.query) if parsed.query else '') if parsed.path.startswith('/') else None
