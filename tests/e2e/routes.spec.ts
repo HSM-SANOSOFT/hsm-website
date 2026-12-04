@@ -85,3 +85,10 @@ test('patient application frames retain the exact source destinations', async ({
     await expect(page.locator('main iframe')).toHaveCount(1)
   }
 })
+
+test('news article places its original images within the body section', async ({ page }) => {
+  await page.goto('/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/')
+  const article = page.locator('.widget-article')
+  await expect(article).toContainText('El equipo médico del Hospital Santamaria')
+  await expect(article.locator('img')).not.toHaveCount(0)
+})

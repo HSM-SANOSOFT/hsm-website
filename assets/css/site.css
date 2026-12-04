@@ -84,6 +84,9 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
 .widget-subtitle { color: var(--blue); margin: 4px 0; }
 .widget-copy { white-space: pre-line; max-width: 75ch; }
 .widget-copy p { margin: .7em 0; }
+.widget-article { max-width: 75ch; margin: 0 auto; }
+.widget-article p { line-height: 1.8; margin: 1.5em 0; }
+.widget-article img { display: block; max-width: 100%; height: auto; margin: 24px auto; }
 .widget-icon-box { padding: 16px; min-width: 0; }
 .widget-icon-box h3 { color: var(--blue); margin: 0 0 12px; }
 .widget-icon-box a { display: inline-block; margin-top: 10px; }

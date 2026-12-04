@@ -40,7 +40,11 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
   <div v-else-if="block.type === 'jkit_accordion'" class="widget-accordion">
     <details v-for="(line, index) in lines" :key="index"><summary>{{ line }}</summary></details>
   </div>
-  <div v-else-if="block.type === 'text-editor' || block.type === 'theme-post-content' || block.type === 'icon-list'" class="widget-copy">
+  <article v-else-if="block.type === 'theme-post-content'" class="widget-article">
+    <p v-for="(line, index) in lines" :key="index">{{ line }}</p>
+    <img v-for="image in block.images" :key="image.src" :src="image.src" :alt="image.alt" loading="lazy">
+  </article>
+  <div v-else-if="block.type === 'text-editor' || block.type === 'icon-list'" class="widget-copy">
     <p v-for="(line, index) in lines" :key="index">{{ line }}</p>
     <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text }}</NuxtLink>
   </div>
