@@ -20,6 +20,7 @@ test('contact form exposes fields and client-side validation without sending inv
   await page.goto('/contactanos/')
   await expect(page.getByLabel('Documento de Identidad')).toBeVisible()
   await expect(page.getByLabel('Servicios')).toBeVisible()
+  await page.waitForLoadState('networkidle')
   await page.getByRole('button', { name: 'Enviar' }).click()
   await expect(page.getByText('Completa los campos obligatorios')).toBeVisible()
 })
