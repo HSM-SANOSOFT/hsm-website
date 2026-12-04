@@ -6,5 +6,413 @@
   "images": [],
   "links": [],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Encuentra a un Doctor",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "Encuentra un Especialista",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "shopengine-advanced-search",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "0em",
+          "paddingBottom": "0em"
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "shopengine-product-filters",
+                  "text": "Especialidades\nANESTESIOLOGÍA\nCARDIOLOGÍA\nCIRUGIA BARIÁTRICA\nCIRUGIA GENERAL\nCIRUGIA HEPATOBILIAR\nCIRUGIA ONCOLOGICA\nCIRUGIA PLASTICA\nCIRUGIA TORACICA\nCIRUGIA VASCULAR\nCOLOPROCTOLOGIA\nENDOCRINOLOGÍA\nGASTROENTEROLOGÍA\nGINECOLOGÍA\nINFECTOLOGIA\nLABORATORIO\nLABORATORIO ANATOPATOLOGÍA\nMEDICINA GENERAL\nMEDICINA INTERNA\nNEFROLOGÍA\nNEONATOLOGÍA\nNEUMOLOGÍA\nNEUROCIRUGÍA\nNUTRICIÓN\nODONTOLOGÍA\nOTORRINOLARINGOLOGÍA\nPEDIATRÍA\nPSICOLOGIA\nRADIOLOGIA\nTERAPIA FISICA\nTERAPIA INTENSIVA\nTRAUMATOLOGÍA\nUROLOGÍA",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "shopengine-archive-result-count",
+                          "text": "Showing 1–12 of 32 results",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "shopengine-archive-view-mode",
+                          "text": "",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                },
+                {
+                  "type": "shopengine-archive-products",
+                  "text": "Showing 1–12 of 32 results\nLABORATORIO ANATOPATOLOGÍA\nAUCANCELA GINA\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nLABORATORIO ANATOPATOLOGÍA\nAUCANCELA GINA\nCIRUGIA HEPATOBILIAR\nCARRION ALFONSO\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nCIRUGIA HEPATOBILIAR\nCARRION ALFONSO\nNEUMOLOGÍA\nDR. AGUILAR CARLOS\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nNEUMOLOGÍA\nDR. AGUILAR CARLOS\nCIRUGIA PLASTICA\nDR. ALVARADO DAVID\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nCIRUGIA PLASTICA\nDR. ALVARADO DAVID\nTERAPIA INTENSIVA\nDR. ANDRADE DANNY\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nTERAPIA INTENSIVA\nDR. ANDRADE DANNY\nCIRUGIA GENERAL\nDR. BAHAMON SAMIR\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nCIRUGIA GENERAL\nDR. BAHAMON SAMIR\nNEUROCIRUGÍA\nDR. BAÑO GUILLERMO\nRead more\nRead more\nNEUROCIRUGÍA\nDR. BAÑO GUILLERMO\nTRAUMATOLOGÍA\nDR. CARABAJO CARLOS\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nTRAUMATOLOGÍA\nDR. CARABAJO CARLOS\nCIRUGIA BARIÁTRICA\nCIRUGIA GENERAL\nDR. CEVALLOS LUIS\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nCIRUGIA BARIÁTRICA\nCIRUGIA GENERAL\nDR. CEVALLOS LUIS\nUROLOGÍA\nDR. ESPINOZA ALFONSO\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nUROLOGÍA\nDR. ESPINOZA ALFONSO\nTRAUMATOLOGÍA\nDR. GONZALEZ GALO\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nTRAUMATOLOGÍA\nDR. GONZALEZ GALO\nGASTROENTEROLOGÍA\nDR. GUARANDA MANUEL\nEspecialidades: Interés Clínico: Genero: Años de experiencia: Educación Título Medico: Post Grado: Membresía, instituciones y fundaciones:\nRead more\nRead more\nGASTROENTEROLOGÍA\nDR. GUARANDA MANUEL\n1\n2\n3",
+                  "images": [
+                    {
+                      "src": "/media/2025/02/1-1.webp",
+                      "alt": "AUCANCELA GINA"
+                    },
+                    {
+                      "src": "/media/2025/02/1-1.webp",
+                      "alt": "AUCANCELA GINA"
+                    },
+                    {
+                      "src": "/media/2024/08/carrion.webp",
+                      "alt": "CARRION ALFONSO"
+                    },
+                    {
+                      "src": "/media/2024/08/carrion.webp",
+                      "alt": "CARRION ALFONSO"
+                    },
+                    {
+                      "src": "/media/2024/08/aguilar.webp",
+                      "alt": "DR. AGUILAR CARLOS"
+                    },
+                    {
+                      "src": "/media/2024/08/aguilar.webp",
+                      "alt": "DR. AGUILAR CARLOS"
+                    },
+                    {
+                      "src": "/media/2025/02/6.webp",
+                      "alt": "DR. ALVARADO DAVID"
+                    },
+                    {
+                      "src": "/media/2025/02/6.webp",
+                      "alt": "DR. ALVARADO DAVID"
+                    },
+                    {
+                      "src": "/media/2024/08/6.webp",
+                      "alt": "DR. ANDRADE DANNY"
+                    },
+                    {
+                      "src": "/media/2024/08/6.webp",
+                      "alt": "DR. ANDRADE DANNY"
+                    },
+                    {
+                      "src": "/media/2025/02/5-SAMIR.webp",
+                      "alt": "DR. BAHAMON SAMIR"
+                    },
+                    {
+                      "src": "/media/2025/02/5-SAMIR.webp",
+                      "alt": "DR. BAHAMON SAMIR"
+                    },
+                    {
+                      "src": "/media/2024/08/Staff-Medico.webp",
+                      "alt": "DR. BAÑO GUILLERMO"
+                    },
+                    {
+                      "src": "/media/2024/08/Staff-Medico.webp",
+                      "alt": "DR. BAÑO GUILLERMO"
+                    },
+                    {
+                      "src": "/media/2024/08/28.webp",
+                      "alt": "DR. CARABAJO CARLOS"
+                    },
+                    {
+                      "src": "/media/2024/08/28.webp",
+                      "alt": "DR. CARABAJO CARLOS"
+                    },
+                    {
+                      "src": "/media/2024/08/30.webp",
+                      "alt": "DR. CEVALLOS LUIS"
+                    },
+                    {
+                      "src": "/media/2024/08/30.webp",
+                      "alt": "DR. CEVALLOS LUIS"
+                    },
+                    {
+                      "src": "/media/2024/08/7-espi.webp",
+                      "alt": "DR. ESPINOZA ALFONSO"
+                    },
+                    {
+                      "src": "/media/2024/08/7-espi.webp",
+                      "alt": "DR. ESPINOZA ALFONSO"
+                    },
+                    {
+                      "src": "/media/2024/08/galo.webp",
+                      "alt": "DR. GONZALEZ GALO"
+                    },
+                    {
+                      "src": "/media/2024/08/galo.webp",
+                      "alt": "DR. GONZALEZ GALO"
+                    },
+                    {
+                      "src": "/media/2024/08/39.webp",
+                      "alt": "DR. GUARANDA MANUEL"
+                    },
+                    {
+                      "src": "/media/2024/08/39.webp",
+                      "alt": "DR. GUARANDA MANUEL"
+                    }
+                  ],
+                  "links": [
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/laboratorio-anatopatologia/aucancela-sanchez-gina/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tLABORATORIO ANATOPATOLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tAUCANCELA GINA\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/laboratorio-anatopatologia/aucancela-sanchez-gina/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/laboratorio-anatopatologia/aucancela-sanchez-gina/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/laboratorio-anatopatologia/aucancela-sanchez-gina/",
+                      "text": "LABORATORIO ANATOPATOLOGÍAAUCANCELA GINA\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-hepatobiliar/carrion-zerda-alfonso-francisco/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tCIRUGIA HEPATOBILIAR\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tCARRION ALFONSO\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-hepatobiliar/carrion-zerda-alfonso-francisco/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-hepatobiliar/carrion-zerda-alfonso-francisco/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-hepatobiliar/carrion-zerda-alfonso-francisco/",
+                      "text": "CIRUGIA HEPATOBILIARCARRION ALFONSO\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neumologia/dr-aguilar-bassante-carlos-luis/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tNEUMOLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. AGUILAR CARLOS\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neumologia/dr-aguilar-bassante-carlos-luis/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neumologia/dr-aguilar-bassante-carlos-luis/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neumologia/dr-aguilar-bassante-carlos-luis/",
+                      "text": "NEUMOLOGÍADR. AGUILAR CARLOS\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-plastica/dr-david-alvarado/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tCIRUGIA PLASTICA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. ALVARADO DAVID\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-plastica/dr-david-alvarado/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-plastica/dr-david-alvarado/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-plastica/dr-david-alvarado/",
+                      "text": "CIRUGIA PLASTICADR. ALVARADO DAVID\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/terapia-intensiva/andrade-banchon-danny-arturo/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tTERAPIA INTENSIVA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. ANDRADE DANNY\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/terapia-intensiva/andrade-banchon-danny-arturo/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/terapia-intensiva/andrade-banchon-danny-arturo/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/terapia-intensiva/andrade-banchon-danny-arturo/",
+                      "text": "TERAPIA INTENSIVADR. ANDRADE DANNY\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-general/dr-bahamon-samir/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tCIRUGIA GENERAL\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. BAHAMON SAMIR\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-general/dr-bahamon-samir/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-general/dr-bahamon-samir/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-general/dr-bahamon-samir/",
+                      "text": "CIRUGIA GENERALDR. BAHAMON SAMIR\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tNEUROCIRUGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. BAÑO GUILLERMO\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+                      "text": "NEUROCIRUGÍADR. BAÑO GUILLERMO\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-carabajo-vallejo-carlos-fernando/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tTRAUMATOLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. CARABAJO CARLOS\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-carabajo-vallejo-carlos-fernando/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-carabajo-vallejo-carlos-fernando/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-carabajo-vallejo-carlos-fernando/",
+                      "text": "TRAUMATOLOGÍADR. CARABAJO CARLOS\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-cevallos-mosquera-luis-fernando/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tCIRUGIA BARIÁTRICA\n\t\t\t\t\t\t\t\t\t\t\tCIRUGIA GENERAL\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. CEVALLOS LUIS\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-cevallos-mosquera-luis-fernando/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-cevallos-mosquera-luis-fernando/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-cevallos-mosquera-luis-fernando/",
+                      "text": "CIRUGIA BARIÁTRICACIRUGIA GENERALDR. CEVALLOS LUIS\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/urologia/dr-espinoza-erazo-alfonso/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tUROLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. ESPINOZA ALFONSO\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/urologia/dr-espinoza-erazo-alfonso/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/urologia/dr-espinoza-erazo-alfonso/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/urologia/dr-espinoza-erazo-alfonso/",
+                      "text": "UROLOGÍADR. ESPINOZA ALFONSO\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-gonzalez-cedeno-galo-antonio/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tTRAUMATOLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. GONZALEZ GALO\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-gonzalez-cedeno-galo-antonio/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-gonzalez-cedeno-galo-antonio/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-gonzalez-cedeno-galo-antonio/",
+                      "text": "TRAUMATOLOGÍADR. GONZALEZ GALO\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/gastroenterologia/dr-guaranda-maya-manuel-alejandro/",
+                      "text": "\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\tGASTROENTEROLOGÍA\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\n\t\t\tDR. GUARANDA MANUEL\n\t\t\t\n\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\tEspecialidades: Interés Clínico:   Genero: Años de experiencia:   Educación Título Medico: Post Grado:   Membresía, instituciones y fundaciones:\n\t\t\t\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/gastroenterologia/dr-guaranda-maya-manuel-alejandro/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/gastroenterologia/dr-guaranda-maya-manuel-alejandro/",
+                      "text": "Read more\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\n\t\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/medicos/gastroenterologia/dr-guaranda-maya-manuel-alejandro/",
+                      "text": "GASTROENTEROLOGÍADR. GUARANDA MANUEL\n\n\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\n\t\n\t1\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/page/2/",
+                      "text": "2\n\t"
+                    },
+                    {
+                      "href": "/encuentra-a-un-medico/page/3/",
+                      "text": "3\n\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

@@ -108,5 +108,153 @@
   ],
   "links": [],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Convenios",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "elementskit-heading",
+                  "text": "Cobertura Médica a través de Aseguradoras\nLos seguros con los que trabajamos",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/a266f91a-6152-4042-9052-28c827cf2596.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "bdt-logo-grid",
+          "text": "",
+          "images": [
+            {
+              "src": "/media/2025/01/6.webp",
+              "alt": "AIG : AIG Seguro"
+            },
+            {
+              "src": "/media/2026/09/Recurso-3.webp",
+              "alt": "Asisken : Asisken"
+            },
+            {
+              "src": "/media/2026/04/Recurso-42.webp",
+              "alt": "BMI : BMI"
+            },
+            {
+              "src": "/media/2025/01/4.webp",
+              "alt": "Bupa : Bupa"
+            },
+            {
+              "src": "/media/2025/03/Imagen-de-WhatsApp-2025-02-05-a-las-10.10.08_8f4b23c6.webp",
+              "alt": "Confiamed : Confiamed"
+            },
+            {
+              "src": "/media/2026/04/Recurso-31.webp",
+              "alt": "Ecuasanitas : Ecuasanitas"
+            },
+            {
+              "src": "/media/2026/04/Recurso-32.webp",
+              "alt": "Seguros Equinoccial : Seguros Equinoccial"
+            },
+            {
+              "src": "/media/2025/03/LOGO-PRINCIPAL.webp",
+              "alt": "Humana : Humana"
+            },
+            {
+              "src": "/media/2025/03/Logo-Horizontal.webp",
+              "alt": "Latina Seguros : Latina Seguros"
+            },
+            {
+              "src": "/media/2025/01/3.webp",
+              "alt": "Mediken : Latina Seguros"
+            },
+            {
+              "src": "/media/2025/01/2.webp",
+              "alt": "Palig : Latina Seguros"
+            },
+            {
+              "src": "/media/2026/04/Recurso-3144.webp",
+              "alt": "Plan Vital : plan vital"
+            },
+            {
+              "src": "/media/2026/04/Recurso-44.webp",
+              "alt": "Saludsa : salud sa"
+            },
+            {
+              "src": "/media/2026/04/Recurso-35.webp",
+              "alt": "HDI Seguros : Liberty"
+            },
+            {
+              "src": "/media/2025/03/Privilegio_ilustrator_-01-scaled.webp",
+              "alt": "Sweaden : PRIVILEGIO"
+            },
+            {
+              "src": "/media/2025/01/10.webp",
+              "alt": "Sweaden : Sweaden"
+            },
+            {
+              "src": "/media/2026/09/Recurso-2.webp",
+              "alt": "Vida Buena : Vida Sana"
+            },
+            {
+              "src": "/media/2026/04/Recurso-53.webp",
+              "alt": "Vumi : Vumi"
+            },
+            {
+              "src": "/media/2026/04/Recurso-56.webp",
+              "alt": "Hispana Seguros : Brand Short Description Type Here."
+            },
+            {
+              "src": "/media/2026/09/Recurso-1.webp",
+              "alt": "Medec : Medec"
+            },
+            {
+              "src": "/media/2026/09/Recurso-4.webp",
+              "alt": "Plusmedical : Plusmedical"
+            }
+          ],
+          "links": []
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

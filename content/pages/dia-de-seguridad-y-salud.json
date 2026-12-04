@@ -108,5 +108,313 @@
     }
   ],
   "iframe": null,
-  "kind": "post"
+  "kind": "post",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_post_title",
+                  "text": "DIA DE SEGURIDAD Y SALUD",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Hospital Santamaria Dpto. Comunicación.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "divider",
+                      "text": "",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "jkit_post_date",
+                      "text": "13 de February de 2025",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "3em",
+      "paddingBottom": "3em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_post_featured_image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2024/04/DIA-MUNDIAL-DE-SALUD-Y-TRABAJO-2-1.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "jkit_post_title",
+              "text": "DIA DE SEGURIDAD Y SALUD",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "theme-post-content",
+              "text": "Día Mundial de Seguridad y Salud en el Trabajo 2022\nEste jueves 28 de abril del 2022, se celebró en el Hospital Santamaria el Día Mundial de Seguridad y Salud en el Trabajo, con el objetivo de promover la prevención de los accidentes laborales y las enfermedades profesionales en todo el mundo.\nEsta campaña de sensibilización forma parte de las actividades propuestas por el Pacto Global de las Naciones Unidas, destinadas a centrar la atención internacional sobre la magnitud del problema y sobre cómo la creación y promoción de una cultura de seguridad y salud pueden ayudar a reducir el número de muertes y lesiones relacionadas con el trabajo.\nEn los distintos departamentos del Hospital Santamaria, el departamento de Calidad y Seguridad recordó a sus colaboradores los protocolos de seguridad establecidos por la empresa. Se supervisó el cumplimiento de los mismos y se premió a los colaboradores con un dulce detalle.\nEste Día Mundial invita a los empleadores a garantizar que el entorno de trabajo sea seguro y saludable para sus colaboradores. También envía un gran mensaje a los trabajadores: trabajar de manera segura y protegerse para no poner en peligro su vida ni la de los demás.\nSon muchas las lecciones aprendidas tras la pandemia producida por el COVID-19, y la más importante de ellas es cuidarnos y cuidar a los demás.",
+              "images": [
+                {
+                  "src": "/media/2024/04/DIA-MUNDIAL-DE-SALUD-Y-TRABAJO.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "text-editor",
+                      "text": "Tags :",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "jkit_post_terms",
+                      "text": "Noticias",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nX-twitter\nLinkedin-in\nInstagram\nYoutube\nWhatsapp",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tInstagram\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                          "text": "\n\t\t\t\t\t\tWhatsapp\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Noticias Relacionadas",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_post_block",
+              "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n27 de October de 2025\nCUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n6 de October de 2025",
+              "images": [
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+                  "alt": ""
+                }
+              ],
+              "links": [
+                {
+                  "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+                  "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n\t\t\t\t\t\t27 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+                  "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n\t\t\t\t\t\t6 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n        \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Informacion",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de oficina:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "9:00am - 6:00pm 042404650",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de atención:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "7:00am - 7:00pm 0983342724",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Location:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayquil, Ecuador.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Email:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "info@hospitalsantamaria.com.ec",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "minHeight": "0px",
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Redes sociales",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nJki-instagram-1-light\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "7em",
+      "paddingBottom": "0em"
+    }
+  ]
 }

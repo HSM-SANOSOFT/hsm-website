@@ -135,6 +135,104 @@ class Extractor(HTMLParser):
                 self.link[1].append(data)
 
 
+class LayoutExtractor(HTMLParser):
+    """Keep the captured container tree, but only emit safe, typed widget data."""
+
+    def __init__(self, element_id, css):
+        super().__init__(convert_charrefs=True)
+        self.element_id = str(element_id)
+        self.css = css
+        self.scope = 0
+        self.depth = 0
+        self.stack = []
+        self.nodes = []
+        self.skip = 0
+
+    def style(self, element_id):
+        # Only properties used by our layout components are translated.
+        match = re.search(r'\.elementor-element-' + re.escape(element_id) + r'\{([^}]*)\}', self.css)
+        rules = match.group(1) if match else ''
+        settings = dict(re.findall(r'(--[\w-]+):([^;]+)', rules))
+        image = re.search(r'background-image:url\(["\']?([^\)"\']+)', self.css[self.css.find('elementor-element-' + element_id):][:1800])
+        return settings, local_asset(image.group(1)) if image else None
+
+    def handle_starttag(self, tag, attrs):
+        data = dict(attrs)
+        if not self.scope:
+            if tag == 'div' and data.get('data-elementor-id') == self.element_id and data.get('data-elementor-type') in ('wp-page', 'single-post', 'archive', 'wp-post'):
+                self.scope = 1
+            return
+        if tag == 'div':
+            self.scope += 1
+            self.depth += 1
+        if tag in ('script', 'style', 'form', 'noscript', 'svg'):
+            self.skip += 1
+        if self.skip:
+            return
+        element_id = data.get('data-id')
+        kind = data.get('data-element_type')
+        if element_id and kind in ('container', 'widget'):
+            settings, background = self.style(element_id)
+            if kind == 'container':
+                node = {'type': 'row' if settings.get('--flex-direction') == 'row' else 'column', 'children': []}
+                if background:
+                    node['background'] = background
+                if settings.get('--min-height'):
+                    node['minHeight'] = settings['--min-height']
+                if settings.get('--padding-top'):
+                    node['paddingTop'] = settings['--padding-top']
+                if settings.get('--padding-bottom'):
+                    node['paddingBottom'] = settings['--padding-bottom']
+            else:
+                widget = data.get('data-widget_type', '').split('.')[0]
+                node = {'type': widget, 'text': '', 'images': [], 'links': []}
+            parent = self.stack[-1][1]['children'] if self.stack and 'children' in self.stack[-1][1] else self.nodes
+            parent.append(node)
+            self.stack.append((self.depth, node))
+        if self.stack:
+            node = self.stack[-1][1]
+            if tag == 'img':
+                url = data.get('url') or data.get('data-src') or data.get('src', '')
+                asset = local_asset(url)
+                if asset:
+                    node.setdefault('images', []).append({'src': asset, 'alt': data.get('alt', '')})
+            if tag == 'iframe' and (data.get('src') or data.get('data-src') or '').startswith('https://hospitalsm.org/'):
+                node['iframe'] = html.unescape(data.get('src') or data['data-src'])
+            if tag == 'a':
+                target = internal_link(data.get('href', ''))
+                if target:
+                    node.setdefault('links', []).append({'href': target, 'text': ''})
+
+    def handle_data(self, data):
+        if self.scope and not self.skip and self.stack and 'text' in self.stack[-1][1]:
+            node = self.stack[-1][1]
+            node['text'] += data
+            if node['links']:
+                node['links'][-1]['text'] += data
+
+    def handle_endtag(self, tag):
+        if not self.scope:
+            return
+        if tag in ('script', 'style', 'form', 'noscript', 'svg') and self.skip:
+            self.skip -= 1
+        if tag in ('p', 'li', 'h1', 'h2', 'h3', 'h4') and self.stack and 'text' in self.stack[-1][1]:
+            self.stack[-1][1]['text'] += '\n'
+        if tag == 'div':
+            while self.stack and self.stack[-1][0] == self.depth:
+                _, node = self.stack.pop()
+                if 'text' in node:
+                    node['text'] = '\n'.join(' '.join(line.split()) for line in node['text'].splitlines() if line.strip())
+                    node['links'] = [link for link in node['links'] if link['text'].strip()]
+            self.depth -= 1
+            self.scope -= 1
+
+
+def extract_layout(text, element_id, css):
+    parser = LayoutExtractor(element_id, css)
+    parser.feed(text)
+    return parser.nodes
+
+
 def page_content(entry, kind, seo):
     path = urlparse(entry['link']).path
     capture = 'inicio' if path == '/' else entry['slug']
@@ -161,10 +259,13 @@ def page_content(entry, kind, seo):
             asset = local_asset(url)
             if asset:
                 parser.images.append({'src': asset, 'alt': ''})
+    layout_id = 3596 if path == '/noticia/' else 3524 if path == '/encuentra-a-un-medico/' else 1441 if kind == 'post' else entry['id']
+    layout_css = (UPLOADS / 'elementor/css' / ('post-' + str(layout_id) + '.css'))
+    layout = extract_layout(text, layout_id, layout_css.read_text(errors='replace') if layout_css.is_file() else '')
     return {'path': path, 'title': html.unescape(title.group(1)) if title else html.unescape(entry['title']['rendered']),
             'description': html.unescape(description.group(1)) if description else '', 'sections': parser.sections,
             'images': list({v['src']: v for v in parser.images}.values()), 'links': parser.links,
-            'iframe': parser.iframe, 'kind': kind}
+            'iframe': parser.iframe, 'kind': kind, 'layout': layout}
 
 
 def doctor_content(entry, inventory):

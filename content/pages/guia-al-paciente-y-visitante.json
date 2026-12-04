@@ -80,5 +80,297 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "icon-list",
+              "text": "inicio\nPaciente y visitante",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Guía para Pacientes y Visitantes",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "button",
+              "text": "Mapas y Direcciones",
+              "images": [],
+              "links": [
+                {
+                  "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+                  "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tMapas y Direcciones\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/Mision-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "3em",
+      "paddingBottom": "3em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_heading",
+              "text": "Bienvenido alHospital Santamaria",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "El ingreso de pacientes para consulta externa es por Lorenzo de Garaycoa 3208 y San Martín. El ingreso de emergencia es por Rumichaca y San Martín.\nSi usted cuenta con algún seguro privado, favor mencionarlo a la asesora para brindarle la información respectiva. Recuerde presentar la tarjeta de identificación del seguro que posee.\nSi usted tiene una Orden de Derivación del IESS, ISSFA, ISSPOL o MSP, la admisión es anticipadamente vía WhatsApp.",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Foto-del-hospital-en-pacientes-actualizar.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260701_171032-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Horarios de visita",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-box",
+                      "text": "En Piso\nDe 8h00 a 19h00",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-box",
+                      "text": "En UCI\nDe 13h00 a 13h30",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Recursos-para-pacientess.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Recursos para pacientes\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260702_155502-scaled.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Preguntas frecuentes\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Departamento-de-emergencia.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Departamentos de emergencia\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Quejas-y-comentarios-en-pacientes.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Quejas y comentarios\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

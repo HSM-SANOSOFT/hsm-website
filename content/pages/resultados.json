@@ -6,5 +6,21 @@
   "images": [],
   "links": [],
   "iframe": "https://hospitalsm.org/sanosoft/his/LABORATORIO/Resultados_Examenes/#no-back-button",
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "bdt-iframe",
+          "text": "",
+          "images": [],
+          "links": [],
+          "iframe": "https://hospitalsm.org/sanosoft/his/LABORATORIO/Resultados_Examenes/#no-back-button"
+        }
+      ],
+      "paddingTop": "5px",
+      "paddingBottom": "5px"
+    }
+  ]
 }

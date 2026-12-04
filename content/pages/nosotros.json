@@ -340,5 +340,698 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Inicio\nAcerca de nosotros",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/website_5ce0ed14/home-page/",
+                      "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tInicio\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\tAcerca de nosotros\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "Tu salud es nuestra prioridad",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "background": "/media/2026/09/20260701_170405-scaled.webp",
+          "paddingTop": "300px",
+          "paddingBottom": "300px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/6.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Quiénes somos",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_heading",
+              "text": "Nuestra Historia Compromiso con la Salud",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "En el Hospital Santamaria, combinamos experiencia y tecnología para ofrecer un cuidado de salud integral, siendo un referente de confianza y bienestar en Guayaquil.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "button",
+              "text": "Lee más sobre nuestra historia",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_fun_fact",
+              "text": "0\nK+\nPacientes atendidos",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_fun_fact",
+              "text": "0\nCamas Hospitalarias",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_fun_fact",
+              "text": "0\n+\nProfesionales de la salud",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_fun_fact",
+              "text": "0\nK+\nVisitas de emergencia",
+              "images": [],
+              "links": []
+            }
+          ]
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Estamos comprometidos a brindar atención médica cerca de ti.",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "button",
+                  "text": "Ver todos los servicios",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/website_5ce0ed14/servicios/",
+                      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tVer todos los servicios\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2025/01/Foto-en-nosotros-Dr-Santamaria-scaled.webp",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_heading",
+              "text": "Innovación y Avances Médicos para un Futuro Mejor",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "Formado por especialistas dedicados, nuestro equipo médico utiliza lo último en tecnología para ofrecer atención de calidad a cada paciente.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Nuevas técnicas de imagen médica\nEstudios clínicos avanzados\nPrevención y tratamiento de enfermedades raras\nMejores diagnósticos",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-list",
+                  "text": "Nuevas técnicas de diagnóstico\nMejora en los cuidados médicos\nCirugía avanzada\nNuevas cirugías",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/HOSPITAL-NOSOTROS-EN-LABORATORIO.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "45vh",
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Conoce al equipo",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Nuestro Equipo de Expertos Médicos",
+              "images": [],
+              "links": []
+            }
+          ]
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "0em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "jkit_product_carousel",
+          "text": "DR. ESPINOZA ALFONSO\nUROLOGÍADR. CARABAJO CARLOS\nTRAUMATOLOGÍADR. ANDRADE DANNY\nTERAPIA INTENSIVADRA. LAINEZ SILVIA\nOTORRINOLARINGOLOGÍADRA. SANCHEZ ELIDA\nMEDICINA INTERNADR. BAÑO GUILLERMO\nNEUROCIRUGÍADRA. SANTAMARIA DOMÉNICA\nPEDIATRÍADRA. VEINTIMILLA DIALYS\nGINECOLOGÍADR. VENEGAS CARLOS\nCIRUGIA VASCULARDR. SANTAMARÍA RAÚL\nCIRUGIA BARIÁTRICA, CIRUGIA GENERALDR. CEVALLOS LUIS\nCIRUGIA BARIÁTRICA, CIRUGIA GENERALDRA. CARRASCO TANIA\nCARDIOLOGÍA",
+          "images": [
+            {
+              "src": "/media/2024/08/7-espi.webp",
+              "alt": "DR. ESPINOZA ALFONSO"
+            },
+            {
+              "src": "/media/2024/08/28.webp",
+              "alt": "DR. CARABAJO CARLOS"
+            },
+            {
+              "src": "/media/2024/08/6.webp",
+              "alt": "DR. ANDRADE DANNY"
+            },
+            {
+              "src": "/media/2024/08/37.webp",
+              "alt": "DRA. LAINEZ SILVIA"
+            },
+            {
+              "src": "/media/2024/08/13-1.webp",
+              "alt": "DRA. SANCHEZ ELIDA"
+            },
+            {
+              "src": "/media/2024/08/Staff-Medico.webp",
+              "alt": "DR. BAÑO GUILLERMO"
+            },
+            {
+              "src": "/media/2024/08/12.webp",
+              "alt": "DRA. SANTAMARIA DOMÉNICA"
+            },
+            {
+              "src": "/media/2024/08/31.webp",
+              "alt": "DRA. VEINTIMILLA DIALYS"
+            },
+            {
+              "src": "/media/2024/08/venegas.webp",
+              "alt": "DR. VENEGAS CARLOS"
+            },
+            {
+              "src": "/media/2024/08/Dr-Raul-Santamaria-Perfil.webp",
+              "alt": "DR. SANTAMARÍA RAÚL"
+            },
+            {
+              "src": "/media/2024/08/30.webp",
+              "alt": "DR. CEVALLOS LUIS"
+            },
+            {
+              "src": "/media/2024/08/4-CARRASCO.jpg",
+              "alt": "DRA. CARRASCO TANIA"
+            }
+          ],
+          "links": [
+            {
+              "href": "/encuentra-a-un-medico/medicos/urologia/dr-espinoza-erazo-alfonso/",
+              "text": "DR. ESPINOZA ALFONSO"
+            },
+            {
+              "href": "/product-category/medicos/urologia/",
+              "text": "UROLOGÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/traumatologia/dr-carabajo-vallejo-carlos-fernando/",
+              "text": "DR. CARABAJO CARLOS"
+            },
+            {
+              "href": "/product-category/medicos/traumatologia/",
+              "text": "TRAUMATOLOGÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/terapia-intensiva/andrade-banchon-danny-arturo/",
+              "text": "DR. ANDRADE DANNY"
+            },
+            {
+              "href": "/product-category/medicos/terapia-intensiva/",
+              "text": "TERAPIA INTENSIVA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/otorrinolaringologia/dra-lainez-castro-silvia-teresa/",
+              "text": "DRA. LAINEZ SILVIA"
+            },
+            {
+              "href": "/product-category/medicos/otorrinolaringologia/",
+              "text": "OTORRINOLARINGOLOGÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/medicina-interna/dra-sanchez-mayorga-elida-violeta/",
+              "text": "DRA. SANCHEZ ELIDA"
+            },
+            {
+              "href": "/product-category/medicos/medicina-interna/",
+              "text": "MEDICINA INTERNA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+              "text": "DR. BAÑO GUILLERMO"
+            },
+            {
+              "href": "/product-category/medicos/neurocirugia/",
+              "text": "NEUROCIRUGÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/pediatria/dra-santamaria-obando-shirley-domenica/",
+              "text": "DRA. SANTAMARIA DOMÉNICA"
+            },
+            {
+              "href": "/product-category/medicos/pediatria/",
+              "text": "PEDIATRÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/ginecologia/dra-veveintimilla-perez-dialys-veronica/",
+              "text": "DRA. VEINTIMILLA DIALYS"
+            },
+            {
+              "href": "/product-category/medicos/ginecologia/",
+              "text": "GINECOLOGÍA"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/cirugia-vascular/dr-venegas-arteaga-carlos-alfredo/",
+              "text": "DR. VENEGAS CARLOS"
+            },
+            {
+              "href": "/product-category/medicos/cirugia-vascular/",
+              "text": "CIRUGIA VASCULAR"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/",
+              "text": "DR. SANTAMARÍA RAÚL"
+            },
+            {
+              "href": "/product-category/medicos/cirugia-bariatrica/",
+              "text": "CIRUGIA BARIÁTRICA, "
+            },
+            {
+              "href": "/product-category/medicos/cirugia-general/",
+              "text": "CIRUGIA GENERAL"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-cevallos-mosquera-luis-fernando/",
+              "text": "DR. CEVALLOS LUIS"
+            },
+            {
+              "href": "/product-category/medicos/cirugia-bariatrica/",
+              "text": "CIRUGIA BARIÁTRICA, "
+            },
+            {
+              "href": "/product-category/medicos/cirugia-general/",
+              "text": "CIRUGIA GENERAL"
+            },
+            {
+              "href": "/encuentra-a-un-medico/medicos/cardiologia/dra-carrasco-garcia-tania-indira/",
+              "text": "DRA. CARRASCO TANIA"
+            },
+            {
+              "href": "/product-category/medicos/cardiologia/",
+              "text": "CARDIOLOGÍA\t\t\t\t\n\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "1em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "heading",
+          "text": "Alianzas para tu salud",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "jkit_client_logo",
+          "text": "",
+          "images": [
+            {
+              "src": "/media/2026/09/Recurso-7.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-3.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-42.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/4.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-20.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-14.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-15.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-33.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-6.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-1.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/3.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/2.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-11.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-8.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/10.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-2.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-9.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-4.webp",
+              "alt": ""
+            }
+          ],
+          "links": []
+        }
+      ],
+      "paddingTop": "2em",
+      "paddingBottom": "2em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Pregunta general",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Pregunta Frecuente",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_accordion",
+              "text": "¿Cómo elijo el hospital adecuado para mis necesidades?\nInvestiga la reputación del hospital y sus especialidades. Consulta opiniones de pacientes y verifica las acreditaciones. Considera la ubicación y la disponibilidad de servicios.\n¿Qué debo llevar al ir al hospital?\nLleva tu identificación, tarjeta de seguro y una lista de medicamentos actuales. Incluye ropa cómoda y artículos de higiene personal. Es útil llevar cualquier documento médico relevante.\n¿Necesito seguro para recibir atención en un hospital?\nNo es obligatorio tener seguro, pero facilita el acceso y reduce costos. Sin seguro, puedes recibir atención de emergencia pero serás responsable de los costos. Verifica opciones de pago y asistencia financiera del hospital.\n¿Cómo se suelen pagar las facturas hospitalarias?\nLas facturas se pagan a través de seguros, pagos directos o planes de financiamiento. Muchos hospitales ofrecen opciones de pago en línea o en persona. Verifica si el hospital ofrece asistencia financiera.\n¿Cuál es el papel de las enfermeras y los doctores en un hospital?\nLos doctores diagnostican y tratan enfermedades, realizando procedimientos médicos. Las enfermeras proporcionan cuidados diarios, administran medicamentos y apoyan a los pacientes. Ambos colaboran para asegurar una atención integral y de calidad.\n¿Puedo elegir a mi doctor en un hospital?\nEn muchos casos, puedes elegir a tu doctor, especialmente para consultas y tratamientos específicos. En situaciones de emergencia, el médico disponible te atenderá. Consulta con el hospital sobre sus políticas de elección de doctores.",
+              "images": [],
+              "links": []
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/Mision-3.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "jkit_heading",
+                  "text": "Misión",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "minHeight": "0px",
+          "paddingTop": "010px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260904_133507.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "jkit_heading",
+                  "text": "Visión",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "10px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/Valores-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "jkit_heading",
+                  "text": "Valores",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "10px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

@@ -125,5 +125,288 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image-carousel",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/05/5.webp",
+                  "alt": "5"
+                },
+                {
+                  "src": "/media/2026/05/4.webp",
+                  "alt": "4"
+                },
+                {
+                  "src": "/media/2026/05/1.webp",
+                  "alt": "1"
+                },
+                {
+                  "src": "/media/2026/09/OFICIAL-2.webp",
+                  "alt": "OFICIAL-2"
+                },
+                {
+                  "src": "/media/2026/09/20260904_133507.webp",
+                  "alt": "20260904_133507"
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "elementskit-heading",
+              "text": "Nuestra Misión\nPrestar una excelente atención de servicios al paciente en la práctica médica a través del mejoramiento continuo, profesional y humano bajo condiciones de seguridad y salud ocupacional, siendo socialmente responsables con los grupos de interés a favor de la vida y la familia.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "elementskit-heading",
+              "text": "Nuestra Visión\nConvertirnos en un referente de la comunidad, como principal solución de salud en nuestro segmento de influencia; a través de una oferta integral en consultas, hospitalización y diagnóstico.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "elementskit-heading",
+              "text": "Nuestros Valores\nIntegridad:\nBuscamos coherencia en nuestra actuación, respetamos los derechos. pensamientos, ideas y creencias de todos. de modo equilibrado. honesto y justo. Amamos la verdad. tomamos las decisiones con Libertad ya que hacemos Io que decimos.\nProactividad:\nComunicamos nuestra propuesta de valor. buscando canales y medios que generen mayor nivel y calidad de servicio en la atención de pacientes con capacidad de respuesta. cuidando de todos los detalles para obtener resultados efectivos.\nEspiritualidad:\nBuscamos la dimension de la persona humana que traduzca el modo de Vivir característico de aquel que cree y busca alcanzar la plenitud de su relación con Dios. con las personas que la rodean. con la naturaleza y con la sociedad en que vive.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "text-editor",
+                      "text": "Tags :",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nInstagram\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tInstagram\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Información",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "icon-list",
+                          "text": "Horario de oficina:",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "7:30am - 5:00pm / 042404650",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "Horario de atención:",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "24 horas / 0983342724",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "Ubicación:",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "Email:",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "info@hospitalsantamaria.com.ec",
+                          "images": [],
+                          "links": []
+                        }
+                      ],
+                      "minHeight": "0px",
+                      "paddingTop": "20px",
+                      "paddingBottom": "20px"
+                    }
+                  ],
+                  "minHeight": "0vh",
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Redes Sociales",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "social-icons",
+                          "text": "Facebook-f\nTiktok\nJki-instagram-1-light\nLinkedin-in\nX-twitter\nYoutube",
+                          "images": [],
+                          "links": [
+                            {
+                              "href": "https://www.facebook.com/hospitalsantamariaec",
+                              "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                            },
+                            {
+                              "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                              "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                            },
+                            {
+                              "href": "https://www.instagram.com/hospitalsantamariaec/",
+                              "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                            },
+                            {
+                              "href": "https://www.linkedin.com/company/hospital-santamaria",
+                              "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                            },
+                            {
+                              "href": "https://x.com/HospiSantamaria",
+                              "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                            },
+                            {
+                              "href": "https://www.youtube.com/@hospitalsantamariaec",
+                              "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                            }
+                          ]
+                        }
+                      ],
+                      "paddingTop": "20px",
+                      "paddingBottom": "20px"
+                    }
+                  ],
+                  "minHeight": "0vh",
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Noticias",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "jkit_post_block",
+                      "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n27 de October de 2025\nCUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n6 de October de 2025",
+                      "images": [
+                        {
+                          "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+                          "alt": ""
+                        },
+                        {
+                          "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": [
+                        {
+                          "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+                          "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n\t\t\t\t\t\t27 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+                        },
+                        {
+                          "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+                          "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n\t\t\t\t\t\t6 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n        \t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "minHeight": "0vh",
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

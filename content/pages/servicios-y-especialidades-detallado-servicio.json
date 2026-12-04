@@ -64,5 +64,307 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Tratamientos y servicios\n{servicio}",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "{servicio}",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2024/07/novantjpg-051.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "{servicio}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "{descripcion}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "{titulo_1}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "{titulo_1_texto}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "{titulo_2}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "{titulo_2_texto}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "{titulo_3}",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "text-editor",
+                  "text": "{titulo_3_texto}",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Doctores que tratan esta condición",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "image",
+                      "text": "",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "jkit_heading",
+                          "text": "Dr. Raul Santamaria\nEpecialidades: Cirujano Laparoscopista Bariatrico",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "row",
+                          "children": [
+                            {
+                              "type": "icon-list",
+                              "text": "Hospital Santamaria",
+                              "images": [],
+                              "links": []
+                            },
+                            {
+                              "type": "icon-list",
+                              "text": "098 089 2296",
+                              "images": [],
+                              "links": [
+                                {
+                                  "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                                  "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t098 089 2296\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                                }
+                              ]
+                            }
+                          ],
+                          "paddingTop": "0px",
+                          "paddingBottom": "0px"
+                        },
+                        {
+                          "type": "row",
+                          "children": [
+                            {
+                              "type": "jkit_button",
+                              "text": "Programar cita",
+                              "images": [],
+                              "links": [
+                                {
+                                  "href": "/website_5ce0ed14/contactanos/",
+                                  "text": "Programar cita\t\t\t\t\n\t\t\t\t"
+                                }
+                              ]
+                            },
+                            {
+                              "type": "jkit_button",
+                              "text": "Ver perfil",
+                              "images": [],
+                              "links": [
+                                {
+                                  "href": "/website_5ce0ed14/dr-raul-santamaria/",
+                                  "text": "Ver perfil\t\t\t\t\n\t\t\t\t"
+                                }
+                              ]
+                            }
+                          ],
+                          "paddingTop": "0px",
+                          "paddingBottom": "0px"
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "star-rating",
+                          "text": "★★★★★ Rated 5 out of 5",
+                          "images": [],
+                          "links": []
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "20px"
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_heading",
+                  "text": "INFORMACIÓN DE CONTACTO\nHospital Santamaria",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "button",
+                  "text": "098 089 2296",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t098 089 2296\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "image",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2024/07/cropped-Logo-HSM-Transparencia-e1721332903759.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    }
+                  ],
+                  "minHeight": "28vh",
+                  "paddingTop": "20px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "background": "/media/2024/07/novantjpg-023.webp",
+              "minHeight": "50vh",
+              "paddingTop": "20px",
+              "paddingBottom": "20px"
+            }
+          ],
+          "background": "/media/2024/07/novantjpg-023.webp"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

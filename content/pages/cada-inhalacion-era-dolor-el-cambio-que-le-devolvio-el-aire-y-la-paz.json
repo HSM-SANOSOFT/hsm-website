@@ -120,5 +120,325 @@
     }
   ],
   "iframe": null,
-  "kind": "post"
+  "kind": "post",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_post_title",
+                  "text": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Hospital Santamaria Dpto. Comunicación.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "divider",
+                      "text": "",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "jkit_post_date",
+                      "text": "8 de August de 2025",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "3em",
+      "paddingBottom": "3em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_post_featured_image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/08/Portada-paginas-web-noticia.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "jkit_post_title",
+              "text": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "theme-post-content",
+              "text": "El equipo de otorrinolaringología de Hospital Santamaría llevó a cabo con éxito una compleja reconstrucción total del tabique nasal, devolviendo la funcionalidad y estética facial a un paciente que sufría de una severa desviación nasal con dificultad respiratoria crónica.\nLa cirugía, conocida como septoplastia reconstructiva avanzada, fue necesaria debido a un colapso estructural completo del tabique, causado por un trauma nasal previo no tratado. Gracias al equipamiento quirúrgico de última generación y la experiencia del equipo médico, el procedimiento se realizó con total seguridad y excelente recuperación postoperatoria.\n🗣️ “El paciente presentaba una obstrucción nasal total que afectaba su calidad de vida. Hoy respira con normalidad y ha recuperado también la armonía estética de su rostro”, comentó el Dr. Valdano, cirujano otorrinolaringólogo de Hospital Santamaría.\nEste tipo de intervenciones permiten mejorar significativamente la respiración, el descanso, el rendimiento físico y la autoestima, especialmente en casos donde el daño al tabique es severo o congénito.",
+              "images": [
+                {
+                  "src": "/media/2025/08/1.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/08/2.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/08/3.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/08/6.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "text-editor",
+                      "text": "Tags :",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "jkit_post_terms",
+                      "text": "Noticias",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nX-twitter\nLinkedin-in\nInstagram\nYoutube\nWhatsapp",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tInstagram\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                          "text": "\n\t\t\t\t\t\tWhatsapp\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "heading",
+              "text": "Noticias Relacionadas",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_post_block",
+              "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n27 de October de 2025\nCUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n6 de October de 2025",
+              "images": [
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+                  "alt": ""
+                }
+              ],
+              "links": [
+                {
+                  "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+                  "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n\t\t\t\t\t\t27 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+                  "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n\t\t\t\t\t\t6 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n        \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Informacion",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de oficina:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "9:00am - 6:00pm 042404650",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de atención:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "7:00am - 7:00pm 0983342724",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Location:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayquil, Ecuador.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Email:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "info@hospitalsantamaria.com.ec",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "minHeight": "0px",
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Redes sociales",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nJki-instagram-1-light\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "7em",
+      "paddingBottom": "0em"
+    }
+  ]
 }

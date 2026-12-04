@@ -160,5 +160,289 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Noticias",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "Comunicados y Eventos",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2024/08/Historia-bb-2-16.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_post_block",
+              "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n27 de October de 2025\nLeer más\nCUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n6 de October de 2025\nLeer más\nPEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS\n18 de August de 2025\nLeer más\nCADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ\n11 de August de 2025\nLeer más\nCAPACITADOS PARA DAR LA BIENVENIDA MÁS SEGURA A CADA BEBÉ\n21 de July de 2025\nLeer más\nASÍ ACOMPAÑAMOS CADA NUEVO NACIMIENTO\n14 de July de 2025\nLeer más\nAnterior\nSiguiente",
+              "images": [
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/08/Portada-paginas-web-noticia-1.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/08/Portada-paginas-web-noticia.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/07/Portada-paginas-web-noticia-3.webp",
+                  "alt": ""
+                },
+                {
+                  "src": "/media/2025/07/Portada-paginas-web-noticia.webp",
+                  "alt": ""
+                }
+              ],
+              "links": [
+                {
+                  "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+                  "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n\t\t\t\t\t\t27 de October de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+                  "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n\t\t\t\t\t\t6 de October de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/",
+                  "text": "PEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS\n\t\t\t\t\t\t18 de August de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/cada-inhalacion-era-dolor-el-cambio-que-le-devolvio-el-aire-y-la-paz/",
+                  "text": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ\n\t\t\t\t\t\t11 de August de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/cada-inhalacion-era-dolor-el-cambio-que-le-devolvio-el-aire-y-la-paz/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/capacitados-para-dar-la-bienvenida-mas-segura-a-cada-bebe/",
+                  "text": "CAPACITADOS PARA DAR LA BIENVENIDA MÁS SEGURA A CADA BEBÉ\n\t\t\t\t\t\t21 de July de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/capacitados-para-dar-la-bienvenida-mas-segura-a-cada-bebe/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n                    "
+                },
+                {
+                  "href": "/asi-acompanamos-cada-nuevo-nacimiento/",
+                  "text": "ASÍ ACOMPAÑAMOS CADA NUEVO NACIMIENTO\n\t\t\t\t\t\t14 de July de 2025\n\t\t\t\t\t\t\t\n                "
+                },
+                {
+                  "href": "/asi-acompanamos-cada-nuevo-nacimiento/",
+                  "text": "Leer más \n            \n\t\t\t\t\t\t\n                \n        \n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\tAnterior\n\t\t\t\t\t\tSiguiente\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Información",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de oficina:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "9:00am - 6:00pm\n042404650",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+59342404650",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t042404650\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de atención:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "24 horas\n0983342724",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+539983342724",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t0983342724\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Ubicación:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayquil, Ecuador.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Email:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "info@hospitalsantamaria.com.ec",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "mailto:info@hospitalsantamaria.com.ec",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tinfo@hospitalsantamaria.com.ec\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "minHeight": "0px",
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Redes Sociales",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nJki-instagram-1-light\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

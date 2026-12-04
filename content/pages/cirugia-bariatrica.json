@@ -100,5 +100,481 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Tratamientos y servicios\nCirugía Bariátrica",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "elementskit-heading",
+                  "text": "Cirugía Bariátrica\npara el control de la diabetes",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "bdt-video-gallery",
+              "text": "Entérate\nQue es la cirugía bariátrica?\nTestimonio\nMarjory Cortéz\nTestimonio\nReina Vite\nTestimonio\nAlisson Orellana\nTestimonio\nMildreth Obando\nEntérate\nQue es la cirugía bariátrica?\nTestimonio\nMarjory Cortéz\nTestimonio\nReina Vite\nTestimonio\nAlisson Orellana\nTestimonio\nMildreth Obando",
+              "images": [],
+              "links": [
+                {
+                  "href": "https://www.youtube.com/watch?v=oqKjbwxNDDE",
+                  "text": "\n\t\t\t\n\n\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tMarjory Cortéz\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t"
+                },
+                {
+                  "href": "https://www.youtube.com/watch?v=z7NJsNylJ8c",
+                  "text": "\n\t\t\t\n\n\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tReina Vite\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t"
+                },
+                {
+                  "href": "https://www.youtube.com/watch?v=p0fYlvAPOfw",
+                  "text": "\n\t\t\t\n\n\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tAlisson Orellana\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t"
+                },
+                {
+                  "href": "https://www.youtube.com/watch?v=Yc5XPJ02mX0",
+                  "text": "\n\t\t\t\n\n\t\t\t\t\t\n\t\t\t\n\n\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\tMildreth Obando\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t"
+                },
+                {
+                  "href": "https://www.youtube.com/watch?v=3wtLwq8xCMo",
+                  "text": "\n\t\t\t\n\n\t\t\n\n\t\t\n\t\t\n\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tEntérate \t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tQue es la cirugía bariátrica?\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tMarjory Cortéz\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tReina Vite\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tAlisson Orellana\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tTestimonio\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tMildreth Obando\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "La Obesidad",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "La obesidad mórbida es una enfermedad que debe ser tratada tan seriamente como cualquier otro problema médico, se considera mórbida cuando el sobrepeso supera el 40 % del peso normal.\nLa obesidad es una condición peligrosa y uno de los problemas de salud más importantes para los organismos de control sanitario. En primer lugar la obesidad debe ser prevenida y tratada adoptando un estilo de vida sano, y una dieta apropiada.\nSi crees que tú o tu hijo pueden tener diabetes y notas algún posible síntoma de diabetes, contacta a tu proveedor de atención médica.\nSi ya has sido diagnosticado con diabetes, necesitarás un seguimiento médico cercano hasta que tus niveles de azúcar en sangre se estabilicen.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Síntomas",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "Las causas exactas son desconocidas pero los factores genéticos, metabólicos y/o fisiológicos juegan un papel importante.\nLa gente que es obesa sufre de un riesgo incrementado de enfermedades derivadas de la obesidad como son:\nDepresión. La diabetes puede aumentar el riesgo de depresión, afectando tanto el estado de ánimo como la calidad de vida del paciente.\nArteriosclerosis coronaria y falla cardiaca. La diabetes incrementa el riesgo de arteriosclerosis coronaria y falla cardiaca, llevando a complicaciones severas del corazón.\nHipertensión. La diabetes puede contribuir al desarrollo de hipertensión, aumentando la presión arterial y el riesgo de enfermedades cardiovasculares.\nDiabetes. La diabetes es una enfermedad crónica que afecta la capacidad del cuerpo para regular los niveles de azúcar en la sangre.\nInsuficiencia respiratoria. La diabetes puede agravar condiciones que llevan a insuficiencia respiratoria, dificultando la respiración adecuada.\nComplicaciones gastrointestinales (vesicular, hernia hiatal). Las personas con diabetes son más propensas a desarrollar complicaciones gastrointestinales, como problemas vesiculares y hernia hiatal.\nInsuficiencia venosa. La diabetes puede causar insuficiencia venosa, dificultando el retorno de la sangre desde las extremidades inferiores al corazón.\nEnfermedad diverticular. Los pacientes diabéticos tienen un mayor riesgo de desarrollar enfermedad diverticular, inflamación de los divertículos en el colon.\nDisminución de la expectativa de vida. La diabetes, con sus múltiples complicaciones, puede llevar a una disminución significativa de la expectativa de vida.\nArtritis en las rodillas, cadera y espina dorsal. La diabetes puede agravar la artritis, afectando las articulaciones de las rodillas, la cadera y la espina dorsal, causando dolor y movilidad reducida.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Prevención",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "Come alimentos saludables. Elige alimentos bajos en grasa y calorías, y altos en fibra. Enfócate en frutas, verduras y granos enteros. Come una variedad de alimentos para evitar el aburrimiento.\nRealiza más actividad física. Trata de hacer unos 30 minutos de actividad aeróbica moderada la mayoría de los días de la semana.\nPierde los kilos de más. Para mantener tu peso en un rango saludable, trabaja en cambios a largo plazo en tus hábitos de alimentación y ejercicio. Recuerda los beneficios de perder peso.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Tratamientos",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "text-editor",
+                          "text": "Cirugía Abierta o Laparoscópica. Todos los procedimientos quirúrgicos para manejo de la obesidad se pueden realizar por vía abierta o Laparoscópica. Sin embargo la vía Laparoscópica, ofrece todos los beneficios de la cirugía mínimamente invasiva, es decir menos dolor y rápida recuperación. Además la gran ventaja de la laparoscopia para la obesidad es la de una drástica disminución de las tasas de hernia incisional y bajo índice de infecciones de la herida",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "image",
+                          "text": "",
+                          "images": [
+                            {
+                              "src": "/media/2024/08/Cirugia-Laparoscopica.png",
+                              "alt": "Ilustración de dos cirujanos realizando una cirugía laparoscópica asistida por cámaras."
+                            }
+                          ],
+                          "links": []
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "text-editor",
+                          "text": "Manga gástrica. Este procedimiento provoca un efecto restrictivo al disminuir la capacidad del estomago en aproximadamente un 70%, el estomago toma la forma de un tubo o banano, mediante la resección longitudinal de la parte mas distensible del estomago (Fondo gástrico). La recuperación es muy rápida, requiere solo dos días de hospitalización y el reinicio laboral se puede llevar a cabo a partir 2 semanas del postoperatorio.",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "image",
+                          "text": "",
+                          "images": [
+                            {
+                              "src": "/media/2024/07/OIP.webp",
+                              "alt": "Diagrama de la cirugía de manga gástrica mostrando la parte removida del estómago."
+                            }
+                          ],
+                          "links": []
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "text-editor",
+                          "text": "Bypass Gástrico. Este procedimiento provoca tanto un efecto restrictivo al disminuir la capacidad del estomago como también un efecto mal absortivo al no permitir el paso de los alimentos por las primeras porciones del intestino delgado. La técnica consiste en reducir la capacidad gástrica formando un estomago mas pequeño (pauch gástrico), y luego subir y unir a una asa de aproximadamente dos metros del intestino inicial ( Yeyuno) se llama ASA ALIMENTARIA, de aquí se miden dos metros más( asa biliopancreatica ) y se une nuevamente al intestino delgado en lo que se llama Y DE ROUX de esta manera en la parte final se forma un camino conjunto que es el ASA COMÚN",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "image",
+                          "text": "",
+                          "images": [
+                            {
+                              "src": "/media/2024/07/salud-bariatrica-bypass-gastrico.webp",
+                              "alt": "Diagrama del bypass gástrico mostrando el nuevo estómago y el intestino delgado."
+                            }
+                          ],
+                          "links": []
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    }
+                  ]
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "text-editor",
+                          "text": "Balón Gástrico. Es un balón de silicona suave y expansible que se introduce en el estómago a través de la boca sin necesidad de cirugía y bajo sedación. El médico realiza un examen inicial del estómago a través de un gastroscopio y si no observa ninguna anormalidad procede a la colocación del balón.",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "image",
+                          "text": "",
+                          "images": [
+                            {
+                              "src": "/media/2024/07/balon-gastrico_49340_l.webp",
+                              "alt": "Ilustración de un balón gástrico vacío y lleno en el estómago."
+                            }
+                          ],
+                          "links": []
+                        }
+                      ],
+                      "paddingTop": "0px",
+                      "paddingBottom": "0px"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Pregunta general",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "Pregunta Frecuente",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_accordion",
+                  "text": "¿Qué especialistas participan en el tratamiento?\nCirujano, psicólogo, nutricionista, clínico internista, endocrinólogo y fisiatra. En algunas ocasiones se requiere la participación de otras especialidades. El contar con un equipo multidisciplinario de apoyo durante todo el proceso, otorga seguridad, confianza y eleva las expectativas de éxito\n¿Por qué es importante la participación de un nutricionista?\nPorque realizamos una evaluación completa del estado nutricional y de los hábitos alimentarios de cada paciente, es fundamental para alcanzar la meta planeada mediante la elaboración de diversos tipos de dietas equilibradas\n¿En qué consiste la dieta después de una cirugía?\nNuestro programa asistencial pre-quirurgico esta diseñado para enseñarle cómo alimentarse correctamente para todo el resto de su vida con un régimen alimentación sano. Lo más importante de este régimen de alimentación, es que se puede comer todo tipo de alimentos, pero se orientará acerca de las cantidades, la forma correcta de prepararlos y de combinarlos, así como la mejor manera de distribuir las comidas durante el día. La dieta restrictiva post-cirugía bariátrica se desarrolla en varias etapas. La primera fase tras la cirugía consiste en la administración de líquidos claros, durante 2-3 días, para seguir con una dieta líquida completa, baja en grasa y con alto contenido de proteínas durante un periodo de 2 a 3 semanas dependiendo la tolerancia del paciente. Una dieta picada o blanda está indicada a las 4-6 semanas tras el alta. La dieta normal se puede empezar hacia las 12 semanas de la cirugía aproximadamente.\n¿Cuál es la cirugía que más me conviene?\nEn una cirugía de obesidad es importante lograr tres objetivos fundamentales: a)La pérdida de peso de manera progresiva. b)No adquirir de nuevo el peso perdido. c)Mejorar su calidad de vida. Existen muchos tipos de cirugías de obesidad, las más frecuentes son: banda gástrica ajustable, manga gástrica y bypass gástrico. Los procedimientos mencionados con anterioridad son realizados por vía laparoscópica, la elección del tipo de cirugía a realizar dependerá del tipo de paciente y el grado de obesidad que presente. Esta decisión es tomada por el cirujano y el paciente, después de realizar una evaluación completa de los hábitos de alimentación y el estado de salud. Cabe la posibilidad que durante la cirugía haya que realizar modificaciones del procedimiento por posibles hallazgos intra-operatorios y para proporcionarle el tratamiento más adecuado.\n¿En cuánto tiempo voy a poder regresar a trabajar después de la cirugía?\nNormalmente el periodo de incapacidad es de 7 días, a partir del día del alta hospitalaria. La idea es que el paciente esté activo lo más pronto posible y evitar el reposo en cama.\n¿Cuántos días tengo que estar hospitalizado?\nCuando se realiza una Manga gástrica la hospitalización es de 1 día, para el bypass gástrico la hospitalización es de 2 – 3 días.\n¿Qué tan seguro es embarazarse después de la cirugía?\nLo recomendable es esperar un año después de la cirugía, es un periodo considerable donde ya se ha estabilizado la pérdida de peso, y se ha suplementado con vitaminas, minerales calcio de manera continua. La perdida de peso ayudara a aquellas mujeres que han padecido infertilidad asociado a obesidad mórbida.\n¿La cirugía de manga gástrica ha venido a sustituir al bypass, gástrico?\nLa cirugía de manga gástrica no va a remplazar al bypass gástrico, cada una tiene su indicación. La manga es utilizada para pacientes con una obesidad menos severa o en casos de súper obesidad como cirugía de primer paso antes de realizar un bypass gástrico.\n¿Es permanente la pérdida de peso luego de realizada la cirugía ó volveré adquirir el peso perdido?\nEl mejor tratamiento para la obesidad severa o mórbida en la pérdida de peso es la cirugía bariátrica. Sin embargo no es infalible. Es probable un aumento de peso con el tiempo si el paciente no sigue las indicaciones necesarias respecto a los cambios de hábitos y alimentación. La ingesta frecuente de golosinas, helados, malteadas, chocolates y licor pueden producir que se vuelva a adquirir peso o detener la pérdida de peso antes de lo esperado.\n¿Se puede ingerir alcohol una vez realizadas la cirugía?\nNo es recomendable, ya que el alcohol contiene lo que se denomina calorías vacías, eso quiere decir que es una fuente concentrada de calorías pero su aporte nutricional no es ninguno. Esto puede frenar la pérdida de peso.\n¿Qué es el síndrome de Dumping?\nCuando se efectúa una cirugía de bypass gástrico, algunos pacientes desarrollan un grado moderado de intolerancia a los dulces y a los alimentos que contienen azúcar. A esto se le conoce como Síndrome Dumping, que se presenta cuando el paciente ingiere azúcar. Los síntomas son mareos, sudoración, temblor y sensación de debilidad. Estos síntomas son incómodos y la forma de evitarlos es no comer azúcar o alimentos dulces.\n¿Cuánta proteína voy a consumir al día?\nSe necesita consumir entre 40 a 70 gramos de proteína al día, sobre todo durante los primeros 6 a 12 meses.\n¿Tendré que tomar suplementos de por vida?\nEn algunos casos es necesario, después de este tipo de cirugía, complementar la dieta con suplementos vitamínicos, minerales y de nutrición para evitar posibles déficit alimentarios.\n¿Perderé cabello?\nMuchos pacientes presentan perdida de cabello lo cual se debe a la perdida de grasa en el folículo piloso (raíz del cabello), pero jamás llegará a una calvicie total. La cantidad de cabello se normaliza gradualmente al estabilizarse su peso. También, la pedida de cabello es el resultado de tener malos hábitos de alimentación. Esto se puede prevenir introduciendo a su dieta alimentos ricos en nutrientes, incluyendo la proteína necesaria y suplementos vitamínicos.\n¿De que tamaño son las incisiones?\nSe realizan 5 incisiones que varían entre 0.5 cm, y 1.5 cm. dependiendo del tipo de cirugía.\n¿Utilizaran anestésicos durante la cirugía?\nEl procedimiento requiere la administración de anestesia y muy ocasionalmente, es posible que durante después de la intervención sea necesaria la utilización de sangre y/o hemo derivados.\n¿Cuando puedo nadar?\nUsted puede nadar a las 4 o 6 semanas después de la cirugía, antes de ello inicie con algo de caminata y aumente paulatinamente el tiempo y distancia.\n¿Qué cambios tendrá mi vida?\nSu vida cambiará , al perder por lo menos el 50 % de su sobrepeso o bien cuando pueda realizar cosas que antes podía realizar. cambiará su condición física, la presión arterial, el nivel de azúcar en la sangre, la función respiratoria, tendrá menos dolores corporales, dormirá mejor. Mejorará su estado sociológico, disminuirá la depresión, mejora la autoestima, su confianza y fe en el futuro. Cambiará sus relaciones familiares , y con sus compañeros de trabajo. En general todos estos cambios son positivos y excitantes, cambiaran sus prioridades.Cambiará su imagen corporal, su vestimenta. Pero también el cambio es en su estilo de alimentación, tanto en la calidad como en la cantidad, el grupo de apoyo; nutricionista y psicólogo le ayudaran para que este cambio no sea dramático",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "divider",
+              "text": "",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Doctores que tratan esta condición",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "image",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2025/02/DSC5046-scaled.webp",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                },
+                {
+                  "type": "row",
+                  "children": [
+                    {
+                      "type": "jkit_heading",
+                      "text": "Dr. Raúl Santamaría\nEpecialidades: Cirujano Laparoscopista Bariatrico",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "star-rating",
+                      "text": "★★★★★ Rated 5 out of 5",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "row",
+                      "children": [
+                        {
+                          "type": "icon-list",
+                          "text": "Hospital Santamaria",
+                          "images": [],
+                          "links": []
+                        },
+                        {
+                          "type": "icon-list",
+                          "text": "098 089 2296",
+                          "images": [],
+                          "links": [
+                            {
+                              "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                              "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t098 089 2296\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                            }
+                          ]
+                        }
+                      ],
+                      "paddingTop": "13px",
+                      "paddingBottom": "13px"
+                    },
+                    {
+                      "type": "row",
+                      "children": [
+                        {
+                          "type": "jkit_button",
+                          "text": "Programar cita",
+                          "images": [],
+                          "links": [
+                            {
+                              "href": "/website_5ce0ed14/contactanos/",
+                              "text": "Programar cita\t\t\t\t\n\t\t\t\t"
+                            }
+                          ]
+                        },
+                        {
+                          "type": "jkit_button",
+                          "text": "Ver perfil",
+                          "images": [],
+                          "links": [
+                            {
+                              "href": "/website_5ce0ed14/dr-raul-santamaria/",
+                              "text": "Ver perfil\t\t\t\t\n\t\t\t\t"
+                            }
+                          ]
+                        }
+                      ],
+                      "paddingTop": "10px",
+                      "paddingBottom": "10px"
+                    }
+                  ],
+                  "paddingTop": "0px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "20px"
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_heading",
+                  "text": "INFORMACIÓN DE CONTACTO\nHospital Santamaria",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "button",
+                  "text": "098 089 2296",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+                      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t098 089 2296\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "heading",
+                      "text": "Calcula tu IMC",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "column",
+                      "children": [
+                        {
+                          "type": "metform",
+                          "text": "",
+                          "images": [],
+                          "links": []
+                        }
+                      ]
+                    }
+                  ],
+                  "minHeight": "28vh",
+                  "paddingTop": "20px",
+                  "paddingBottom": "0px"
+                }
+              ],
+              "background": "/media/2024/08/Perfil-Medico.webp",
+              "minHeight": "50vh",
+              "paddingTop": "20px",
+              "paddingBottom": "20px"
+            }
+          ],
+          "background": "/media/2024/08/Perfil-Medico.webp"
+        }
+      ],
+      "paddingTop": "0em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

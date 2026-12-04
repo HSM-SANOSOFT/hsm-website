@@ -409,5 +409,978 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Especilidades & servicios",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "Especialidades Médicas\nServicios de Emergencia y Diagnósticos",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Servicios-y-especialidades.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "heading",
+          "text": "Especialidades & servicios",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2025/01/Nuevo-logo-Bureau-Veritas-2.webp",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Centros de Excelencia en\nCirugía Mínimamente Invasiva",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/AMIS.webp",
+                      "alt": "Certificación AIMIS Latin America otorgada al Hospital Santamaria por excelencia en servicios médicos."
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "0em",
+          "paddingBottom": "2em"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Cirugía\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Cirugía Bariatrica\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/servicios/cirguia-bariatrica/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Maternidad\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Radiología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Neurocirugía\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Gastroenterología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Urología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Traumatología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_heading",
+              "text": "Explorar todas las especialidades y servicios\nExplorar de la A a la Z",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "jkit_button",
+                  "text": "A",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "C",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "E",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "F",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "G",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "H",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "L",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "M",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "N",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "O",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "P",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "R",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "T",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "U",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "V",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "A",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Anestesiología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tAnestesiología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Ambulancia",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tAmbulancia \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Apéndice",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tApéndice \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "020px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "C",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Cirugía Bariátrica",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/servicios/cirguia-bariatrica/",
+                      "text": "\n\t\t\t\t\t\t\tCirugía Bariátrica\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Cirugía General",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tCirugía General\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Cirugía Vascular",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tCirugía Vascular\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "E",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Endocrinología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tEndocrinología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Endoscopia",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tEndoscopia\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Emergencias",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tEmergencias \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "F",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Farmacia",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tFarmacia\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "G",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Gastroenterología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tGastroenterología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Ginecología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tGinecología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "H",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Hospitalización",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tHospitalización\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Hospital del Dia",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tHospital del Dia\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "L",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Laboratorio Clínico",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tLaboratorio Clínico\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Laboratorio Patología",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "M",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Medicina General",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Medicina Interna",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tMedicina Interna\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Maternidad",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tMaternidad\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "N",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Nefrología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNefrología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Neumología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNeumología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Neurología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNeurología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Nutrición",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNutrición \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Neonatología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNeonatología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Neurocirugía",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tNeurocirugía \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "O",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Odontología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tOdontología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Otorrinolaringología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tOtorrinolaringología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Oncológicas",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tOncológicas\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "P",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Pediatría",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tPediatría\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "R",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Radiología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tRadiología\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Rayos X",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tRayos X\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "T",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Traumatología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tTraumatología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Tomografía",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tTomografía\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "menu-anchor",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "heading",
+                  "text": "U",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Urología",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tUrología \t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "icon-box",
+                  "text": "Unidad de Cuidado Intensivos [UCI]",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\tUnidad de Cuidado Intensivos [UCI]\t\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\n\t\t\t\n\t\t\t\n\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "paddingTop": "20px",
+              "paddingBottom": "10px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

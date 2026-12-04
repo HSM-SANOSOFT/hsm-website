@@ -84,5 +84,333 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Inicio\nContáctanos",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/website_5ce0ed14/home-page/",
+                      "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tInicio\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\tContáctanos\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "¿Cómo podemos ayudarte?",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260701_165843-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Obtener atención\nExplora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Obtén atención ahora",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Directorio telefónico\nBusca en el directorio telefónico los contactos de programas y servicios.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Ver directorio telefónico",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Facturación y seguros\nContáctanos para asistencia con facturación, seguros y preguntas frecuentes.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Ver facturación y seguros",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Contáctenos",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "metform",
+              "text": "",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0em",
+          "paddingBottom": "0em"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Información",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de oficina:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "7:30am - 5:00pm\n042404650",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+59342404650",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t042404650\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de atención:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "24 horas\n0983342724",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+539983342724",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t0983342724\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Ubicación:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Email:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "info@hospitalsantamaria.com.ec",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "mailto:info@hospitalsantamaria.com.ec",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tinfo@hospitalsantamaria.com.ec\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "minHeight": "0px",
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Redes Sociales",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nJki-instagram-1-light\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "05px",
+      "paddingBottom": "5px"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "google_maps",
+              "text": "",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

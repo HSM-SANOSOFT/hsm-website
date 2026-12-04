@@ -6,5 +6,21 @@
   "images": [],
   "links": [],
   "iframe": "https://hospitalsm.org/sanosoft/HAS/ADM%20ADMISION/Formatos_externos/",
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "bdt-iframe",
+          "text": "",
+          "images": [],
+          "links": [],
+          "iframe": "https://hospitalsm.org/sanosoft/HAS/ADM%20ADMISION/Formatos_externos/"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

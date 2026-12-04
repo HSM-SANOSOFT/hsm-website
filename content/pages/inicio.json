@@ -393,5 +393,946 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "elementskit-heading",
+              "text": "Liderando la Atención Médica con Tecnología de Punta en Guayaquil\nCentro de Excelencia en Cirugía Bariátrica",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Pedir una cita",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tPedir una cita\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "button",
+                  "text": "Emergencia",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0em",
+              "paddingBottom": "0em"
+            }
+          ],
+          "minHeight": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "video",
+              "text": "",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "2em",
+      "paddingBottom": "0em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "jkit_client_logo",
+          "text": "",
+          "images": [
+            {
+              "src": "/media/2025/01/6.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-3.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-42.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/4.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/03/Imagen-de-WhatsApp-2025-02-05-a-las-10.10.08_8f4b23c6.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-31.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-32.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/03/LOGO-PRINCIPAL.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/03/Logo-Horizontal.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/3.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/2.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-3144.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-44.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-35.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/03/Privilegio_ilustrator_-01-scaled.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/01/10.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-2.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-53.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-56.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/04/Recurso-54.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-1.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2026/09/Recurso-4.webp",
+              "alt": ""
+            }
+          ],
+          "links": []
+        }
+      ],
+      "minHeight": "0px",
+      "paddingTop": "3em",
+      "paddingBottom": "0em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "elementskit-heading",
+              "text": "Citas",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_button",
+              "text": "Saca una cita",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "Saca una cita\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "elementskit-heading",
+              "text": "Encuentra un doctor",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_button",
+              "text": "Encuentra doctores",
+              "images": [],
+              "links": [
+                {
+                  "href": "/encuentra-a-un-doctor/",
+                  "text": "Encuentra doctores\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "elementskit-heading",
+              "text": "Pacientes y visitantes",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "jkit_button",
+              "text": "Mas información",
+              "images": [],
+              "links": [
+                {
+                  "href": "/pacientes-y-visitantes/",
+                  "text": "Mas información\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "30px",
+          "paddingBottom": "30px"
+        }
+      ],
+      "paddingTop": "0em",
+      "paddingBottom": "0em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "elementskit-heading",
+                  "text": "Consulta Externa",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "Mas información",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "Mas información \t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "background": "/media/2026/09/20260703_110547.jpg",
+              "minHeight": "325px",
+              "paddingTop": "0px",
+              "paddingBottom": "20px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "elementskit-heading",
+                  "text": "Hospitalización",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "Mas información",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "Mas información \t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "background": "/media/2026/09/20260701_170231-2.webp",
+              "minHeight": "250px",
+              "paddingTop": "0px",
+              "paddingBottom": "20px"
+            }
+          ],
+          "background": "/media/2026/09/20260703_110547.jpg",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "elementskit-heading",
+                  "text": "Emergencia",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "Mas información",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "Mas información \t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "background": "/media/2026/09/dfbdfvf.webp",
+              "minHeight": "250px",
+              "paddingTop": "0px",
+              "paddingBottom": "20px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "elementskit-heading",
+                  "text": "Especialidades",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_button",
+                  "text": "Mas información",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/contactanos/",
+                      "text": "Mas información \t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ],
+              "background": "/media/2026/09/7.webp",
+              "minHeight": "300px",
+              "paddingTop": "0px",
+              "paddingBottom": "20px"
+            }
+          ],
+          "background": "/media/2026/09/dfbdfvf.webp",
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "heading",
+          "text": "Especialidades & servicios",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2025/01/Nuevo-logo-Bureau-Veritas-2.webp",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Centros de Excelencia en\nCirugía Mínimamente Invasiva",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/AMIS.webp",
+                      "alt": "Certificación AIMIS Latin America otorgada al Hospital Santamaria por excelencia en servicios médicos."
+                    }
+                  ],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "0em",
+          "paddingBottom": "2em"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Cirugía\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Cirugía Bariatrica\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/servicios/cirguia-bariatrica/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Maternidad\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Radiología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Neurocirugía\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Gastroenterología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Urología\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            },
+            {
+              "type": "jkit_icon_box",
+              "text": "Ortopedia\nMÁS INFORMACIÓN",
+              "images": [],
+              "links": [
+                {
+                  "href": "/contactanos/",
+                  "text": "MÁS INFORMACIÓN\n                \n            \n            \n            \n            \t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/FOTO-DE-ESCALERA-AL-INICIO-1.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Nuestros doctores se especializan en ti.",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "text-editor",
+                  "text": "En el Hospital Santamaria de Guayaquil, nuestro equipo de médicos expertos está comprometido con tu salud, utilizando las más recientes innovaciones médicas para ofrecer tratamientos personalizados. Nuestra dedicación se refleja en cada consulta, asegurando que recibas un cuidado detallado y adaptado a tus necesidades. Confiamos en la combinación de experiencia y tecnología para brindarte una atención médica de primer nivel que promueva tu bienestar integral.",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "button",
+                  "text": "Elige por especialidad",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/servicios/",
+                      "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tElige por especialidad\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "jkit_fun_fact",
+                  "text": "0\nK+\nPacientes atendidos",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_fun_fact",
+                  "text": "0\nCamas Hospitalarias",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_fun_fact",
+                  "text": "0\n+\nProfesionales de la salud",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "05em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Testimonio de nuestro paciente",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "jkit_heading",
+                  "text": "Especialistas en resolver los casos médicos más desafiantes",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "text-editor",
+                  "text": "En el Hospital Santamaria, nuestros especialistas se enfrentan a los retos médicos más complejos con la ayuda de tecnología avanzada y un enfoque centrado en el ser humano. Nos dedicamos a ofrecer atención de calidad y a comprometernos con tu recuperación en Guayaquil, abordando cada caso con el máximo cuidado y profesionalismo.",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "button",
+                  "text": "Más historias de pacientes",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "video",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2024/07/Asset-018.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    },
+                    {
+                      "type": "heading",
+                      "text": "Desafiando lo Imposible",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "background": "/media/2024/11/PORTADA-DE-CIRUGIA-BARIATRICA.jpg",
+                  "minHeight": "61vh"
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "video",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2024/07/Asset-018.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    },
+                    {
+                      "type": "heading",
+                      "text": "Compromiso con el futuro: Hospital Santamaría y el Pacto Global",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "background": "/media/2024/08/Portada-Infraestructura-copy.webp",
+                  "minHeight": "55vh"
+                }
+              ],
+              "background": "/media/2024/11/PORTADA-DE-CIRUGIA-BARIATRICA.jpg",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "video",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2024/07/Asset-018.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    },
+                    {
+                      "type": "heading",
+                      "text": "Un nuevo comienzo para una vida saludable",
+                      "images": [],
+                      "links": []
+                    }
+                  ],
+                  "background": "/media/2025/01/Testimonio-Reina-Cover.jpg",
+                  "minHeight": "44vh"
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "video",
+                      "text": "",
+                      "images": [
+                        {
+                          "src": "/media/2024/07/Asset-018.png",
+                          "alt": ""
+                        }
+                      ],
+                      "links": []
+                    }
+                  ],
+                  "background": "/media/2025/01/Portada-para-Santi-4.jpg",
+                  "minHeight": "44vh"
+                }
+              ],
+              "background": "/media/2025/01/Testimonio-Reina-Cover.jpg",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "background": "/media/2024/11/PORTADA-DE-CIRUGIA-BARIATRICA.jpg"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "heading",
+          "text": "¿Por qué elegirnos?",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "heading",
+          "text": "¿Por qué elegir Hospital Santamaria?",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/Asset-030.png",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                },
+                {
+                  "type": "jkit_heading",
+                  "text": "Atención centrada en el paciente:\nEn el Hospital Santamaria, cada paciente es único. Nuestro enfoque personalizado asegura que recibas la atención y el cuidado que mereces, con un equipo dedicado a tu bienestar y recuperación.",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/Asset-033.png",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                },
+                {
+                  "type": "jkit_heading",
+                  "text": "Líderes en atención médica:\nNos destacamos en Guayaquil por nuestra excelencia médica, brindando tratamientos de alta calidad respaldados por especialistas experimentados y las últimas tecnologías en salud.",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/Asset-032.png",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                },
+                {
+                  "type": "jkit_heading",
+                  "text": "Alianzas para tu salud:\nTe ofrecemos acceso a una red extensa de seguros médicos en Guayaquil, facilitando un servicio integral y asequible que cuida de ti en cada etapa de tu tratamiento.",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "image",
+                  "text": "",
+                  "images": [
+                    {
+                      "src": "/media/2024/07/Asset-031.png",
+                      "alt": ""
+                    }
+                  ],
+                  "links": []
+                },
+                {
+                  "type": "jkit_heading",
+                  "text": "Pioneros en nuevas tecnologías médicas:\nAdoptamos las más recientes innovaciones tecnológicas para ofrecer tratamientos efectivos y vanguardistas, posicionándonos a la cabeza del cuidado médico en Guayaquil.",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "heading",
+          "text": "Avances y noticias de última hora",
+          "images": [],
+          "links": []
+        },
+        {
+          "type": "jkit_post_block",
+          "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n27 de October de 2025\nCUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n6 de October de 2025\nPEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS\n18 de August de 2025\nCADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ\n11 de August de 2025",
+          "images": [
+            {
+              "src": "/media/2025/10/Portada-paginas-web-noticia-1.png",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/10/Portada-paginas-web-noticia.png",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/08/Portada-paginas-web-noticia-1.webp",
+              "alt": ""
+            },
+            {
+              "src": "/media/2025/08/Portada-paginas-web-noticia.webp",
+              "alt": ""
+            }
+          ],
+          "links": [
+            {
+              "href": "/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/",
+              "text": "UNA FRACTURA VERTEBRAL QUE PUDO DEJARLO INMÓVIL: LA CIRUGÍA QUE LE DEVOLVIÓ LA ESTABILIDAD.\n\t\t\t\t\t\t27 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+            },
+            {
+              "href": "/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/",
+              "text": "CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES\n\t\t\t\t\t\t6 de October de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+            },
+            {
+              "href": "/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/",
+              "text": "PEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS\n\t\t\t\t\t\t18 de August de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n                    "
+            },
+            {
+              "href": "/cada-inhalacion-era-dolor-el-cambio-que-le-devolvio-el-aire-y-la-paz/",
+              "text": "CADA INHALACIÓN ERA DOLOR: EL CAMBIO QUE LE DEVOLVIÓ EL AIRE Y LA PAZ\n\t\t\t\t\t\t11 de August de 2025\n\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n                \n        \t\t\t\t\n\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "3em"
+    },
+    {
+      "type": "column",
+      "children": []
+    }
+  ]
 }

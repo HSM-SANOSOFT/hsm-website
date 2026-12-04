@@ -6,5 +6,21 @@
   "images": [],
   "links": [],
   "iframe": "https://hospitalsm.org/sanosoft/has/adm%20admision/autoadmision//",
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "bdt-iframe",
+          "text": "",
+          "images": [],
+          "links": [],
+          "iframe": "https://hospitalsm.org/sanosoft/has/adm%20admision/autoadmision//"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

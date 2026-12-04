@@ -53,5 +53,62 @@
     }
   ],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "shortcode",
+          "text": "Revistas RSE\nImage\nTitle\nRSE 2016\nRSE 2017\nRSE 2018\nRSE 2021\nRSE 2023",
+          "images": [
+            {
+              "src": "/media/2024/07/RSE-2016-pdf.jpg",
+              "alt": "thumbnail of RSE 2016"
+            },
+            {
+              "src": "/media/2024/07/RSE-2017-pdf.jpg",
+              "alt": "thumbnail of RSE 2017"
+            },
+            {
+              "src": "/media/2024/07/RSE-2018-pdf.jpg",
+              "alt": "thumbnail of RSE 2018"
+            },
+            {
+              "src": "/media/2024/07/RSE-2021-pdf.jpg",
+              "alt": "thumbnail of RSE 2021"
+            },
+            {
+              "src": "/media/2024/07/RSE-2023-pdf.jpg",
+              "alt": "thumbnail of RSE 2023"
+            }
+          ],
+          "links": [
+            {
+              "href": "/wp-content/uploads/2024/07/RSE-2016.pdf",
+              "text": "RSE 2016\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/wp-content/uploads/2024/07/RSE-2017.pdf",
+              "text": "RSE 2017\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/wp-content/uploads/2024/07/RSE-2018.pdf",
+              "text": "RSE 2018\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/wp-content/uploads/2024/07/RSE-2021.pdf",
+              "text": "RSE 2021\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/wp-content/uploads/2024/07/RSE-2023.pdf",
+              "text": "RSE 2023\n\t\t\t\n\t\t\t\n\t\t\t\t\t \n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\n\n\n\t\t\t\t\t\t\n\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ]
 }

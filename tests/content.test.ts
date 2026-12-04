@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 
 const root = resolve(import.meta.dirname, '..')
 function records(kind: 'pages' | 'doctors') {
-  return readdirSync(resolve(root, 'content', kind)).map(file => JSON.parse(readFileSync(resolve(root, 'content', kind, file), 'utf8')) as { path: string; sections?: Array<{ heading?: string; text?: string; images?: Array<{ src: string }> }>; portrait?: string; iframe?: string })
+  return readdirSync(resolve(root, 'content', kind)).map(file => JSON.parse(readFileSync(resolve(root, 'content', kind, file), 'utf8')) as { path: string; sections?: Array<{ heading?: string; text?: string; images?: Array<{ src: string }> }>; portrait?: string; iframe?: string; layout?: Array<{ type: string; children?: unknown[]; background?: string }> })
 }
 
 describe('offline publishing', () => {
@@ -36,5 +36,14 @@ describe('offline publishing', () => {
         expect(() => readFileSync(resolve(root, 'public', `.${src}`))).not.toThrow()
       }
     }
+  })
+
+  it('retains section composition and background association for the homepage', () => {
+    const home = records('pages').find(page => page.path === '/')!
+    expect(home.layout?.length).toBeGreaterThan(5)
+    expect(home.layout?.[0]?.type).toBe('row')
+    expect(home.layout?.[0]?.children?.length).toBeGreaterThan(1)
+    expect(home.layout?.some(block => JSON.stringify(block).includes('/media/2026/09/20260703_110547.jpg'))).toBe(true)
+    expect(JSON.stringify(home.layout)).not.toMatch(/<script|<form|data-elementor|wp-json/i)
   })
 })

@@ -11,5 +11,45 @@
   "images": [],
   "links": [],
   "iframe": null,
-  "kind": "page"
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "row",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon",
+                  "text": "",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Error: Reservación De Cita Expirada",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "text-editor",
+                  "text": "El tiempo límite para realizar el pago y validar tu reserva era de 12 horas. Lamentablemente, este tiempo ha expirado y no podemos proceder con la agendación de tu cita.\nPara no perder tu cupo, por favor, reagenda tu cita nuevamente en el chatbot siguiendo estos pasos:\nVe al menú principal del chatbot.\nSelecciona la opción 6. Citas.\nElige la opción 3. Reagendamiento.",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ]
 }
