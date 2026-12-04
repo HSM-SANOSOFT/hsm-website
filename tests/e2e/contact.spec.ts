@@ -19,7 +19,7 @@ test('valid input reaches the unavailable stub, not an external destination', as
 test('contact form exposes fields and client-side validation without sending invalid data', async ({ page }) => {
   await page.goto('/contactanos/')
   await expect(page.getByLabel('Documento de Identidad')).toBeVisible()
-  await expect(page.getByLabel('Servicios')).toBeVisible()
+  await expect(page.getByRole('listbox', { name: 'Servicios' })).toBeVisible()
   await page.waitForLoadState('networkidle')
   await page.getByRole('button', { name: 'Enviar' }).click()
   await expect(page.getByText('Completa los campos obligatorios')).toBeVisible()

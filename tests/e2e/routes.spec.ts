@@ -40,3 +40,11 @@ test('home associates source headings with their own image panels and action lin
   await expect(section.getByRole('link', { name: /m[aá]s información/i })).toBeVisible()
   await expect(page.locator('main .source-layout > .layout-panel')).toHaveCount(10)
 })
+
+test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Autoadmision' })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Resultados' })).toBeVisible()
+  await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Atención al Paciente' })).toBeVisible()
+  await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Políticas' })).toBeVisible()
+})
