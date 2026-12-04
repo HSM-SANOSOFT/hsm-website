@@ -1,0 +1,46 @@
+<script setup lang="ts">
+import type { ContentBlock } from '../domain/page'
+
+const props = defineProps<{ block: ContentBlock; level: number }>()
+const isPanel = computed(() => props.block.type === 'row' || props.block.type === 'column')
+const lines = computed(() => props.block.text?.split('\n').filter(Boolean) ?? [])
+const allowedHeight = computed(() => /^\d+(px|vh|em|rem)$/.test(props.block.minHeight ?? '') ? props.block.minHeight : undefined)
+const allowedPadding = (value?: string) => /^\d+(px|em|rem)$/.test(value ?? '') ? value : undefined
+const external = (href: string) => /^https:\/\//.test(href)
+const safeLink = (href: string) => href.startsWith('/') && !href.includes('/wp-content/') && !href.includes('/website_') || external(href) || /^mailto:|^tel:/.test(href)
+const cards = computed(() => props.block.type === 'column' && (props.block.children?.length ?? 0) > 2 && props.block.children?.every(child => ['icon-box', 'jkit_icon_box'].includes(child.type)))
+</script>
+
+<template>
+  <div v-if="isPanel" class="layout-panel" :class="[`layout-${block.type}`, { 'layout-top': level === 0, 'layout-cards': cards }]" :style="{ backgroundImage: block.background ? `url('${block.background}')` : undefined, minHeight: allowedHeight, paddingTop: allowedPadding(block.paddingTop), paddingBottom: allowedPadding(block.paddingBottom) }">
+    <LayoutBlock v-for="(child, index) in block.children" :key="index" :block="child" :level="level + 1" />
+  </div>
+  <div v-else-if="['heading', 'elementskit-heading', 'jkit_heading', 'jkit_post_title'].includes(block.type)" class="widget-heading">
+    <h2 v-if="lines[0]">{{ lines[0] }}</h2>
+    <p v-for="(line, index) in lines.slice(1)" :key="index" class="widget-subtitle">{{ line }}</p>
+  </div>
+  <div v-else-if="['button', 'jkit_button'].includes(block.type)" class="widget-action">
+    <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href" class="action-link">{{ link.text.trim() || lines[0] }}</NuxtLink>
+  </div>
+  <div v-else-if="['image', 'jkit_post_featured_image'].includes(block.type)" class="widget-image">
+    <img v-for="image in block.images" :key="image.src" :src="image.src" :alt="image.alt" loading="lazy">
+  </div>
+  <div v-else-if="block.type === 'bdt-iframe' && block.iframe" class="widget-iframe"><iframe :src="block.iframe" :title="lines[0] || 'Aplicación de pacientes'" class="patient-frame" loading="lazy" /></div>
+  <div v-else-if="['jkit_client_logo', 'jkit_post_block', 'jkit_product_carousel', 'bdt-image-accordion'].includes(block.type)" class="widget-gallery">
+    <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" :aria-label="block.links?.[index]?.text || image.alt || 'Ver imagen'"><img :src="image.src" :alt="image.alt" loading="lazy"></NuxtLink>
+  </div>
+  <div v-else-if="['icon-box', 'jkit_icon_box', 'elementskit-icon-box'].includes(block.type)" class="widget-icon-box">
+    <h3 v-if="lines[0]">{{ lines[0] }}</h3>
+    <p v-for="(line, index) in lines.slice(1)" :key="index">{{ line }}</p>
+    <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text || 'Más información' }}</NuxtLink>
+  </div>
+  <div v-else-if="block.type === 'jkit_accordion'" class="widget-accordion">
+    <details v-for="(line, index) in lines" :key="index"><summary>{{ line }}</summary></details>
+  </div>
+  <div v-else-if="block.type === 'text-editor' || block.type === 'theme-post-content' || block.type === 'icon-list'" class="widget-copy">
+    <p v-for="(line, index) in lines" :key="index">{{ line }}</p>
+    <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text }}</NuxtLink>
+  </div>
+  <div v-else-if="block.type === 'video' && block.images?.length" class="widget-image"><img v-for="image in block.images" :key="image.src" :src="image.src" :alt="image.alt" loading="lazy"></div>
+  <div v-else-if="lines.length && !['menu-anchor', 'divider', 'metform', 'google_maps', 'shortcode'].includes(block.type)" class="widget-copy"><p v-for="(line, index) in lines" :key="index">{{ line }}</p></div>
+</template>

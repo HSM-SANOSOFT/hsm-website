@@ -32,3 +32,11 @@ test('fixes the five documented source overflow cases', async ({ page }) => {
     expect(documentWidth, `${path} at ${width}px`).toBeLessThanOrEqual(width)
   }
 })
+
+test('home associates source headings with their own image panels and action links', async ({ page }) => {
+  await page.goto('/')
+  const section = page.locator('main .layout-panel', { has: page.getByRole('heading', { name: 'Consulta Externa', exact: true }) }).last()
+  await expect(section).toHaveCSS('background-image', /20260703_110547\.jpg/)
+  await expect(section.getByRole('link', { name: /m[aá]s información/i })).toBeVisible()
+  await expect(page.locator('main .source-layout > .layout-panel')).toHaveCount(10)
+})
