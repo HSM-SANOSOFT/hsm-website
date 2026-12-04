@@ -39,6 +39,6 @@ Captured 2026-12-04 from the target installation at `bluehost:public_html`, usin
 - Published page/post REST responses, sitemap, robots, and rendered HTML: `/root/import/site/`.
 - Full uploads mirror: `/root/import/uploads/` (4,459 regular files; 1,296,138,579 bytes; rsync dry-run found zero missing transfers). Do not add this folder to Git.
 - Opaque database disaster-recovery archive: `/root/import/db/hsm-wp-2026-12-04.sql.gz` (mode 600; `gzip -t` passed; 24 table names counted separately). Archive may contain private form entries: **do not read, extract, list or publish them**. No database is planned for the new site.
-- Screenshots: `/root/import/screens/<slug>-{375,768,1440}.png` (capture status must be verified before declaring complete).
+- Screenshots: `/root/import/screens/<slug>-{375,768,1440}.png` (150 PNGs verified; see `screenshots.md` for five horizontally overflowing layouts).
 
 The sitemap index also advertises product and template URL types. Products and WooCommerce/ShopEngine behavior are outside the page/post capture; decide their fate before switching off Bluehost.
