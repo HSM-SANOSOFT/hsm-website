@@ -1,0 +1,34 @@
+import { test, expect } from '@playwright/test'
+import { readFileSync } from 'node:fs'
+
+const inventory = [readFileSync('docs/inventory/pages.md', 'utf8'), readFileSync('docs/inventory/doctors.md', 'utf8')].join('\n')
+const routes = [...new Set([...inventory.matchAll(/https:\/\/hospitalsantamaria\.com\.ec(\/[^\s|)]*)/g)].map(match => match[1]))].filter(path => !path.includes('{'))
+
+test('serves all 82 source URLs with the original canonical URL', async ({ request }) => {
+  expect(routes).toHaveLength(82)
+  for (const path of routes) {
+    const response = await request.get(path)
+    expect(response.status(), path).toBe(200)
+    expect(await response.text(), path).toContain(`https://hospitalsantamaria.com.ec${path}`)
+  }
+})
+
+test('rejects unknown paths with 404', async ({ request }) => {
+  expect((await request.get('/definitely-not-a-published-page/')).status()).toBe(404)
+})
+
+test('lists doctors and categories', async ({ page }) => {
+  await page.goto('/encuentra-a-un-medico/')
+  await expect(page.getByRole('heading', { name: /encuentra un especialista/i })).toBeVisible()
+  await expect(page.locator('.doctor-card')).toHaveCount(32)
+  await expect(page.getByRole('button', { name: /cardiología/i })).toBeVisible()
+})
+
+test('fixes the five documented source overflow cases', async ({ page }) => {
+  for (const [path, width] of [['/lopd-2/', 375], ['/encuentra-a-un-medico/', 768], ['/noticia/', 1440], ['/nosotros/investigacion-y-docencia/', 375], ['/', 768]] as const) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto(path)
+    const documentWidth = await page.evaluate(() => document.documentElement.scrollWidth)
+    expect(documentWidth, `${path} at ${width}px`).toBeLessThanOrEqual(width)
+  }
+})

@@ -1,0 +1,24 @@
+<script setup lang="ts">
+import type { Page } from '../domain/page'
+import type { Doctor, Specialty } from '../domain/doctor'
+
+const route = useRoute()
+const { data } = await useFetch<{ page: Page | null; doctor: Doctor | null; doctors: Doctor[]; specialties: Specialty[] }>('/api/content', { query: { path: route.path } })
+if (!data.value) throw createError({ statusCode: 404, statusMessage: 'Página no encontrada' })
+const record = data.value
+const title = record.page?.title ?? `${record.doctor?.name} - Hospital Santamaria`
+useSeoMeta({ title, description: record.page?.description || `Hospital Santamaria · ${title}` })
+useHead({ link: [{ rel: 'canonical', href: `https://hospitalsantamaria.com.ec${route.path.endsWith('/') ? route.path : `${route.path}/`}` }] })
+</script>
+
+<template>
+  <div>
+    <SiteHeader />
+    <main>
+      <DoctorDirectory v-if="record.page?.path === '/encuentra-a-un-medico/'" :doctors="record.doctors" :specialties="record.specialties" />
+      <DoctorProfile v-else-if="record.doctor" :doctor="record.doctor" />
+      <PageBody v-else-if="record.page" :page="record.page" />
+    </main>
+    <SiteFooter />
+  </div>
+</template>

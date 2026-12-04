@@ -4,7 +4,7 @@ import { resolve } from 'node:path'
 
 const root = resolve(import.meta.dirname, '..')
 function records(kind: 'pages' | 'doctors') {
-  return readdirSync(resolve(root, 'content', kind)).map(file => JSON.parse(readFileSync(resolve(root, 'content', kind, file), 'utf8')) as { path: string; sections?: Array<{ text?: string; images?: Array<{ src: string }> }>; portrait?: string; iframe?: string })
+  return readdirSync(resolve(root, 'content', kind)).map(file => JSON.parse(readFileSync(resolve(root, 'content', kind, file), 'utf8')) as { path: string; sections?: Array<{ heading?: string; text?: string; images?: Array<{ src: string }> }>; portrait?: string; iframe?: string })
 }
 
 describe('offline publishing', () => {
