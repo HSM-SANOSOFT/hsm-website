@@ -29,7 +29,13 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
   </div>
   <div v-else-if="block.type === 'bdt-iframe' && block.iframe" class="widget-iframe"><iframe :src="block.iframe" :title="lines[0] || 'Aplicación de pacientes'" class="patient-frame" loading="lazy" /></div>
   <ContactForm v-else-if="block.type === 'metform'" />
-  <div v-else-if="['jkit_client_logo', 'jkit_post_block', 'jkit_product_carousel', 'bdt-image-accordion'].includes(block.type)" class="widget-gallery">
+  <div v-else-if="block.type === 'jkit_post_block'" class="widget-post-grid">
+    <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" class="widget-post-card">
+      <img :src="image.src" :alt="image.alt" loading="lazy">
+      <h3>{{ block.links?.find(link => link.href === block.links?.[index]?.href)?.text.trim().split('\n')[0] || image.alt }}</h3>
+    </NuxtLink>
+  </div>
+  <div v-else-if="['jkit_client_logo', 'jkit_product_carousel', 'bdt-image-accordion'].includes(block.type)" class="widget-gallery">
     <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" :aria-label="block.links?.[index]?.text || image.alt || 'Ver imagen'"><img :src="image.src" :alt="image.alt" loading="lazy"></NuxtLink>
   </div>
   <div v-else-if="['icon-box', 'jkit_icon_box', 'elementskit-icon-box'].includes(block.type)" class="widget-icon-box">
