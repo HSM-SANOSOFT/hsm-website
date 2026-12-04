@@ -92,3 +92,11 @@ test('news article places its original images within the body section', async ({
   await expect(article).toContainText('El equipo médico del Hospital Santamaria')
   await expect(article.locator('img')).not.toHaveCount(0)
 })
+
+test('promotions render their complete source text alongside each promotional image', async ({ page }) => {
+  await page.goto('/promociones/')
+  const first = page.locator('.widget-promotion-grid article').first()
+  await expect(first).toContainText('a cirugía bariátrica puede ser el inicio de una nueva etapa')
+  await expect(first).toContainText('Manga gástrica desde $3.890')
+  await expect(first.locator('img')).toHaveAttribute('src', /BARIATRICA-AGOSTO-2026/)
+})

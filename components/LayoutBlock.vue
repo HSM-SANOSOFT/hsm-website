@@ -39,7 +39,7 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
     <NuxtLink v-for="(image, index) in block.images" :key="image.src" :to="block.links?.[index]?.href ?? '#'" class="widget-post-card" :aria-label="block.links?.[index]?.text.trim() || image.alt"><img :src="image.src" :alt="image.alt" loading="lazy"><h3>{{ block.links?.[index]?.text.trim() }}</h3></NuxtLink>
   </div>
   <div v-else-if="block.type === 'bdt-image-accordion'" class="widget-promotion-grid">
-    <article v-for="(image, index) in block.images" :key="image.src"><img :src="image.src" :alt="image.alt" loading="lazy"><h2>{{ image.alt }}</h2><NuxtLink v-if="block.links?.[index * 2 + 1]?.href" :to="block.links[index * 2 + 1].href">Agenda tu cita</NuxtLink></article>
+    <article v-for="(promotion, index) in block.promotions" :key="promotion.image.src"><img :src="promotion.image.src" :alt="promotion.image.alt" loading="lazy"><h2>{{ promotion.image.alt }}</h2><p>{{ promotion.text }}</p><NuxtLink v-if="block.links?.[index * 2 + 1]?.href" :to="block.links[index * 2 + 1].href">Agenda tu cita</NuxtLink></article>
   </div>
   <div v-else-if="['jkit_client_logo', 'jkit_product_carousel'].includes(block.type)" class="widget-gallery">
     <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" :aria-label="block.links?.[index]?.text || image.alt || 'Ver imagen'"><img :src="image.src" :alt="image.alt" loading="lazy"></NuxtLink>

@@ -158,6 +158,7 @@ class LayoutExtractor(HTMLParser):
         self.skip = 0
         self.accordion_item = None
         self.accordion_field = None
+        self.promotion_item = None
 
     def style(self, element_id):
         # Only properties used by our layout components are translated.
@@ -199,6 +200,8 @@ class LayoutExtractor(HTMLParser):
                 node = {'type': widget, 'text': '', 'images': [], 'links': []}
                 if widget == 'jkit_accordion':
                     node['items'] = []
+                if widget == 'bdt-image-accordion':
+                    node['promotions'] = []
             parent = self.stack[-1][1]['children'] if self.stack and 'children' in self.stack[-1][1] else self.nodes
             parent.append(node)
             self.stack.append((self.depth, node))
@@ -213,11 +216,16 @@ class LayoutExtractor(HTMLParser):
                     self.accordion_field = 'question'
                 if 'card-body' in classes:
                     self.accordion_field = 'answer'
+            if node['type'] == 'bdt-image-accordion' and 'bdt-ep-image-accordion-item' in data.get('class', '').split():
+                self.promotion_item = {'text': '', 'image': None}
+                node['promotions'].append(self.promotion_item)
             if tag == 'img':
                 url = data.get('url') or data.get('data-src') or data.get('src', '')
                 asset = local_asset(url)
                 if asset:
                     node.setdefault('images', []).append({'src': asset, 'alt': data.get('alt', '')})
+                    if node['type'] == 'bdt-image-accordion' and self.promotion_item:
+                        self.promotion_item['image'] = {'src': asset, 'alt': data.get('alt', '')}
             if tag == 'iframe' and (data.get('src') or data.get('data-src') or '').startswith('https://hospitalsm.org/'):
                 node['iframe'] = html.unescape(data.get('src') or data['data-src'])
             if tag == 'a':
@@ -229,6 +237,8 @@ class LayoutExtractor(HTMLParser):
         if self.scope and not self.skip and self.stack and 'text' in self.stack[-1][1]:
             node = self.stack[-1][1]
             node['text'] += data
+            if node['type'] == 'bdt-image-accordion' and self.promotion_item:
+                self.promotion_item['text'] += data
             if node['type'] == 'jkit_accordion' and self.accordion_item and self.accordion_field:
                 self.accordion_item[self.accordion_field] += data
             if node['links']:
@@ -255,6 +265,9 @@ class LayoutExtractor(HTMLParser):
                         for item in node['items']:
                             for field in ('question', 'answer'):
                                 item[field] = ' '.join(item[field].split())
+                    if node['type'] == 'bdt-image-accordion':
+                        for item in node['promotions']:
+                            item['text'] = '\n'.join(' '.join(line.split()) for line in item['text'].splitlines() if line.strip())
             self.depth -= 1
             self.scope -= 1
 
