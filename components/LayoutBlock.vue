@@ -44,7 +44,7 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
     <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text.trim() || 'Más información' }}</NuxtLink>
   </div>
   <div v-else-if="block.type === 'jkit_accordion'" class="widget-accordion">
-    <details v-for="(line, index) in lines" :key="index"><summary>{{ line }}</summary></details>
+    <details v-for="(item, index) in block.items" :key="index"><summary>{{ item.question }}</summary><p>{{ item.answer }}</p></details>
   </div>
   <article v-else-if="block.type === 'theme-post-content'" class="widget-article">
     <p v-for="(line, index) in lines" :key="index">{{ line }}</p>

@@ -147,6 +147,8 @@ class LayoutExtractor(HTMLParser):
         self.stack = []
         self.nodes = []
         self.skip = 0
+        self.accordion_item = None
+        self.accordion_field = None
 
     def style(self, element_id):
         # Only properties used by our layout components are translated.
@@ -186,11 +188,22 @@ class LayoutExtractor(HTMLParser):
             else:
                 widget = data.get('data-widget_type', '').split('.')[0]
                 node = {'type': widget, 'text': '', 'images': [], 'links': []}
+                if widget == 'jkit_accordion':
+                    node['items'] = []
             parent = self.stack[-1][1]['children'] if self.stack and 'children' in self.stack[-1][1] else self.nodes
             parent.append(node)
             self.stack.append((self.depth, node))
         if self.stack:
             node = self.stack[-1][1]
+            if node['type'] == 'jkit_accordion':
+                classes = data.get('class', '').split()
+                if 'card-wrapper' in classes:
+                    self.accordion_item = {'question': '', 'answer': ''}
+                    node['items'].append(self.accordion_item)
+                if 'title' in classes:
+                    self.accordion_field = 'question'
+                if 'card-body' in classes:
+                    self.accordion_field = 'answer'
             if tag == 'img':
                 url = data.get('url') or data.get('data-src') or data.get('src', '')
                 asset = local_asset(url)
@@ -207,6 +220,8 @@ class LayoutExtractor(HTMLParser):
         if self.scope and not self.skip and self.stack and 'text' in self.stack[-1][1]:
             node = self.stack[-1][1]
             node['text'] += data
+            if node['type'] == 'jkit_accordion' and self.accordion_item and self.accordion_field:
+                self.accordion_item[self.accordion_field] += data
             if node['links']:
                 node['links'][-1]['text'] += data
 
@@ -217,12 +232,20 @@ class LayoutExtractor(HTMLParser):
             self.skip -= 1
         if tag in ('p', 'li', 'h1', 'h2', 'h3', 'h4') and self.stack and 'text' in self.stack[-1][1]:
             self.stack[-1][1]['text'] += '\n'
+        if tag == 'span' and self.accordion_field == 'question':
+            self.accordion_field = None
+        if tag == 'p' and self.accordion_field == 'answer':
+            self.accordion_field = None
         if tag == 'div':
             while self.stack and self.stack[-1][0] == self.depth:
                 _, node = self.stack.pop()
                 if 'text' in node:
                     node['text'] = '\n'.join(' '.join(line.split()) for line in node['text'].splitlines() if line.strip())
                     node['links'] = [link for link in node['links'] if link['text'].strip()]
+                    if node['type'] == 'jkit_accordion':
+                        for item in node['items']:
+                            for field in ('question', 'answer'):
+                                item[field] = ' '.join(item[field].split())
             self.depth -= 1
             self.scope -= 1
 

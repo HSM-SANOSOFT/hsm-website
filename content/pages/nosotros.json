@@ -906,7 +906,33 @@
               "type": "jkit_accordion",
               "text": "¿Cómo elijo el hospital adecuado para mis necesidades?\nInvestiga la reputación del hospital y sus especialidades. Consulta opiniones de pacientes y verifica las acreditaciones. Considera la ubicación y la disponibilidad de servicios.\n¿Qué debo llevar al ir al hospital?\nLleva tu identificación, tarjeta de seguro y una lista de medicamentos actuales. Incluye ropa cómoda y artículos de higiene personal. Es útil llevar cualquier documento médico relevante.\n¿Necesito seguro para recibir atención en un hospital?\nNo es obligatorio tener seguro, pero facilita el acceso y reduce costos. Sin seguro, puedes recibir atención de emergencia pero serás responsable de los costos. Verifica opciones de pago y asistencia financiera del hospital.\n¿Cómo se suelen pagar las facturas hospitalarias?\nLas facturas se pagan a través de seguros, pagos directos o planes de financiamiento. Muchos hospitales ofrecen opciones de pago en línea o en persona. Verifica si el hospital ofrece asistencia financiera.\n¿Cuál es el papel de las enfermeras y los doctores en un hospital?\nLos doctores diagnostican y tratan enfermedades, realizando procedimientos médicos. Las enfermeras proporcionan cuidados diarios, administran medicamentos y apoyan a los pacientes. Ambos colaboran para asegurar una atención integral y de calidad.\n¿Puedo elegir a mi doctor en un hospital?\nEn muchos casos, puedes elegir a tu doctor, especialmente para consultas y tratamientos específicos. En situaciones de emergencia, el médico disponible te atenderá. Consulta con el hospital sobre sus políticas de elección de doctores.",
               "images": [],
-              "links": []
+              "links": [],
+              "items": [
+                {
+                  "question": "¿Cómo elijo el hospital adecuado para mis necesidades?",
+                  "answer": "Investiga la reputación del hospital y sus especialidades. Consulta opiniones de pacientes y verifica las acreditaciones. Considera la ubicación y la disponibilidad de servicios."
+                },
+                {
+                  "question": "¿Qué debo llevar al ir al hospital?",
+                  "answer": "Lleva tu identificación, tarjeta de seguro y una lista de medicamentos actuales. Incluye ropa cómoda y artículos de higiene personal. Es útil llevar cualquier documento médico relevante."
+                },
+                {
+                  "question": "¿Necesito seguro para recibir atención en un hospital?",
+                  "answer": "No es obligatorio tener seguro, pero facilita el acceso y reduce costos. Sin seguro, puedes recibir atención de emergencia pero serás responsable de los costos. Verifica opciones de pago y asistencia financiera del hospital."
+                },
+                {
+                  "question": "¿Cómo se suelen pagar las facturas hospitalarias?",
+                  "answer": "Las facturas se pagan a través de seguros, pagos directos o planes de financiamiento. Muchos hospitales ofrecen opciones de pago en línea o en persona. Verifica si el hospital ofrece asistencia financiera."
+                },
+                {
+                  "question": "¿Cuál es el papel de las enfermeras y los doctores en un hospital?",
+                  "answer": "Los doctores diagnostican y tratan enfermedades, realizando procedimientos médicos. Las enfermeras proporcionan cuidados diarios, administran medicamentos y apoyan a los pacientes. Ambos colaboran para asegurar una atención integral y de calidad."
+                },
+                {
+                  "question": "¿Puedo elegir a mi doctor en un hospital?",
+                  "answer": "En muchos casos, puedes elegir a tu doctor, especialmente para consultas y tratamientos específicos. En situaciones de emergencia, el médico disponible te atenderá. Consulta con el hospital sobre sus políticas de elección de doctores."
+                }
+              ]
             }
           ]
         }

@@ -46,4 +46,19 @@ describe('offline publishing', () => {
     expect(home.layout?.some(block => JSON.stringify(block).includes('/media/2026/09/20260703_110547.jpg'))).toBe(true)
     expect(JSON.stringify(home.layout)).not.toMatch(/<script|<form|data-elementor|wp-json/i)
   })
+
+  it('keeps medical FAQ questions paired with their own answers', () => {
+    const bariatric = records('pages').find(page => page.path === '/servicios/cirugia-bariatrica/')!
+    const find = (nodes: Array<{ type: string; children?: unknown[]; items?: Array<{ question: string; answer: string }> }>): Array<{ question: string; answer: string }> => {
+      for (const node of nodes) {
+        if (node.type === 'jkit_accordion') return node.items ?? []
+        const nested = find((node.children ?? []) as typeof nodes)
+        if (nested.length) return nested
+      }
+      return []
+    }
+    const items = find(bariatric.layout as Parameters<typeof find>[0])
+    expect(items[0]?.question).toBe('¿Qué especialistas participan en el tratamiento?')
+    expect(items[0]?.answer).toContain('Cirujano, psicólogo, nutricionista')
+  })
 })
