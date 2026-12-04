@@ -1,6 +1,7 @@
 # UNA DECISIÓN QUE PESÓ MÁS QUE LOS KILOS - Hospital Santamaria
 
 - URL: /una-decision-que-peso-mas-que-los-kilos/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/una-decision-que-peso-mas-que-los-kilos.html
 - Content checklist: **19/19** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -32,10 +33,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6105 | 375×6388 | [Nuxt](new-375.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-375.png |
-| 768 | 768×4150 | 768×3969 | [Nuxt](new-768.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-768.png |
-| 1440 | 1440×4698 | 1440×3499 | [Nuxt](new-1440.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-1440.png |
+| 375 | 375×6105 | 375×6828 | [Nuxt](new-375.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-375.png |
+| 768 | 768×4150 | 768×5023 | [Nuxt](new-768.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-768.png |
+| 1440 | 1440×4698 | 1440×5900 | [Nuxt](new-1440.png) · Source: /root/import/screens/una-decision-que-peso-mas-que-los-kilos-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

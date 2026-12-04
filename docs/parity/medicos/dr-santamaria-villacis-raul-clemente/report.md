@@ -1,8 +1,9 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
-- Content checklist: **48/48** extracted headings/text blocks appear in rendered main.
+- Content checklist: **46/47** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
 - Links extracted: 18. Interactive destinations need manual review.
 
@@ -45,11 +46,10 @@
 - [x] 098 089 2296
 - [x] 04 2404650
 - [x] Especialistas Similares:
-- [x] Related products
+- [ ] Related products
 - [x] DR. CEVALLOS LUIS
-- [x] DR. CEVALLOS LUIS Read more
+- [x] Read more
 - [x] DR. BAHAMON SAMIR
-- [x] DR. BAHAMON SAMIR Read more
 - [x] ¿Necesitas asistencia?
 - [x] Envía una solicitud de asistencia financiera.
 - [x] Consejero financiero
@@ -61,10 +61,12 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 375×5985 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-375.png |
-| 768 | 768×4911 | 768×3783 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-768.png |
-| 1440 | 1440×5656 | 1440×3791 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-1440.png |
+| 375 | 375×7408 | 375×7058 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-375.png |
+| 768 | 768×4911 | 768×5100 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-768.png |
+| 1440 | 1440×5656 | 1440×4190 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dr-santamaria-villacis-raul-clemente-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
+
+**Missing content items:** 1 (see unchecked checklist).

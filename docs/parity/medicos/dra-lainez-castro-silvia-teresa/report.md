@@ -1,6 +1,7 @@
 # DRA. LAINEZ SILVIA
 
 - URL: /encuentra-a-un-medico/medicos/otorrinolaringologia/dra-lainez-castro-silvia-teresa/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/medicos/dra-lainez-castro-silvia-teresa.html
 - Content checklist: **23/23** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images + portrait.
@@ -36,10 +37,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4307 | 375×2599 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-375.png |
-| 768 | 768×2510 | 768×2059 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-768.png |
-| 1440 | 1440×2959 | 1440×2033 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-1440.png |
+| 375 | 375×4307 | 375×3548 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-375.png |
+| 768 | 768×2510 | 768×2377 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-768.png |
+| 1440 | 1440×2959 | 1440×2257 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dra-lainez-castro-silvia-teresa-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

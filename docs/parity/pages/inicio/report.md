@@ -1,6 +1,7 @@
 # Inicio - Hospital Santamaria
 
 - URL: /
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/inicio.html
 - Content checklist: **39/39** extracted headings/text blocks appear in rendered main.
 - Images: 42 local referenced images.
@@ -52,10 +53,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10532 | 375×8337 | [Nuxt](new-375.png) · Source: /root/import/screens/inicio-375.png |
-| 768 | 862×4959 | 768×5722 | [Nuxt](new-768.png) · Source: /root/import/screens/inicio-768.png |
-| 1440 | 1440×6542 | 1440×6219 | [Nuxt](new-1440.png) · Source: /root/import/screens/inicio-1440.png |
+| 375 | 375×10532 | 375×14100 | [Nuxt](new-375.png) · Source: /root/import/screens/inicio-375.png |
+| 768 | 862×4959 | 768×8416 | [Nuxt](new-768.png) · Source: /root/import/screens/inicio-768.png |
+| 1440 | 1440×6542 | 1440×6988 | [Nuxt](new-1440.png) · Source: /root/import/screens/inicio-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

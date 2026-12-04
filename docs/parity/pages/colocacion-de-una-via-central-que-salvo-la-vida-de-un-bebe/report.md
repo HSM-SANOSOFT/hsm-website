@@ -1,6 +1,7 @@
 # COLOCACIÓN DE UNA VÍA CENTRAL QUE SALVO LA VIDA DE UN BEBÉ - Hospital Santamaria
 
 - URL: /colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe.html
 - Content checklist: **20/20** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -33,10 +34,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5954 | 375×7329 | [Nuxt](new-375.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-375.png |
-| 768 | 768×3842 | 768×4512 | [Nuxt](new-768.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-768.png |
-| 1440 | 1440×4516 | 1440×4206 | [Nuxt](new-1440.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-1440.png |
+| 375 | 375×5954 | 375×6957 | [Nuxt](new-375.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-375.png |
+| 768 | 768×3842 | 768×5087 | [Nuxt](new-768.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-768.png |
+| 1440 | 1440×4516 | 1440×5201 | [Nuxt](new-1440.png) · Source: /root/import/screens/colocacion-de-una-via-central-que-salvo-la-vida-de-un-bebe-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

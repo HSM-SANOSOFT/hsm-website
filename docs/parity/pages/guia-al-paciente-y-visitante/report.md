@@ -1,6 +1,7 @@
 # Guia al paciente y visitante - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/guia-al-paciente-y-visitante.html
 - Content checklist: **14/14** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -27,10 +28,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5202 | 375×4203 | [Nuxt](new-375.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-375.png |
-| 768 | 768×2738 | 768×3131 | [Nuxt](new-768.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-768.png |
-| 1440 | 1440×3210 | 1440×2896 | [Nuxt](new-1440.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-1440.png |
+| 375 | 375×5202 | 375×5687 | [Nuxt](new-375.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-375.png |
+| 768 | 768×2738 | 768×3595 | [Nuxt](new-768.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-768.png |
+| 1440 | 1440×3210 | 1440×3437 | [Nuxt](new-1440.png) · Source: /root/import/screens/guia-al-paciente-y-visitante-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

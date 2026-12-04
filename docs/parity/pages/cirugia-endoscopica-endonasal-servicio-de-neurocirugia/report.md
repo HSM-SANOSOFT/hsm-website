@@ -1,6 +1,7 @@
 # CIRUGÍA ENDOSCÓPICA ENDONASAL: SERVICIO DE NEUROCIRUGÍA - Hospital Santamaria
 
 - URL: /cirugia-endoscopica-endonasal-servicio-de-neurocirugia/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/cirugia-endoscopica-endonasal-servicio-de-neurocirugia.html
 - Content checklist: **19/19** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images.
@@ -32,10 +33,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6945 | 375×4638 | [Nuxt](new-375.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-375.png |
-| 768 | 768×5007 | 768×3080 | [Nuxt](new-768.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-768.png |
-| 1440 | 1440×5401 | 1440×3421 | [Nuxt](new-1440.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-1440.png |
+| 375 | 375×6945 | 375×5128 | [Nuxt](new-375.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-375.png |
+| 768 | 768×5007 | 768×3256 | [Nuxt](new-768.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-768.png |
+| 1440 | 1440×5401 | 1440×3004 | [Nuxt](new-1440.png) · Source: /root/import/screens/cirugia-endoscopica-endonasal-servicio-de-neurocirugia-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

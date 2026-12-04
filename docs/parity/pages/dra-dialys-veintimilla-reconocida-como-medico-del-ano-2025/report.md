@@ -1,6 +1,7 @@
 # DRA. DIALYS VEINTIMILLA: RECONOCIDA COMO MÉDICO ECUATORIANO DEL AÑO 2025 - Hospital Santamaria
 
 - URL: /dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025.html
 - Content checklist: **18/18** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -31,10 +32,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5553 | 375×6082 | [Nuxt](new-375.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-375.png |
-| 768 | 768×3586 | 768×4094 | [Nuxt](new-768.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-768.png |
-| 1440 | 1440×4166 | 1440×3592 | [Nuxt](new-1440.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-1440.png |
+| 375 | 375×5553 | 375×6415 | [Nuxt](new-375.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-375.png |
+| 768 | 768×3586 | 768×4584 | [Nuxt](new-768.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-768.png |
+| 1440 | 1440×4166 | 1440×5199 | [Nuxt](new-1440.png) · Source: /root/import/screens/dra-dialys-veintimilla-reconocida-como-medico-del-ano-2025-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

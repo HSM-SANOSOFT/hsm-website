@@ -1,6 +1,7 @@
 # DESPUÉS DE AÑOS DE LUCHA: FINALMENTE PUDO INHALAR SIN DOLOR - Hospital Santamaria
 
 - URL: /despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor.html
 - Content checklist: **20/20** extracted headings/text blocks appear in rendered main.
 - Images: 8 local referenced images.
@@ -33,10 +34,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6744 | 375×7493 | [Nuxt](new-375.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-375.png |
-| 768 | 768×4685 | 768×4766 | [Nuxt](new-768.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-768.png |
-| 1440 | 1440×5271 | 1440×4087 | [Nuxt](new-1440.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-1440.png |
+| 375 | 375×6744 | 375×7591 | [Nuxt](new-375.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-375.png |
+| 768 | 768×4685 | 768×5803 | [Nuxt](new-768.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-768.png |
+| 1440 | 1440×5271 | 1440×6720 | [Nuxt](new-1440.png) · Source: /root/import/screens/despues-de-anos-de-lucha-finalmente-pudo-inhalar-sin-dolor-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

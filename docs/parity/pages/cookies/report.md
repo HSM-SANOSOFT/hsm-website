@@ -1,6 +1,7 @@
 # Cookies - Hospital Santamaria
 
 - URL: /cookies/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/cookies.html
 - Content checklist: **26/26** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -22,7 +23,7 @@
 - [x] Cookies de Preferencias:
 - [x] Función: Estas cookies guardan información sobre tus preferencias en el sitio web. Permiten personalizar tu experiencia de navegación según interacciones previas, como el idioma o las configuraciones del sitio.
 - [x] Función: Ayudan a proteger el sitio web contra posibles ataques y garantizan que las solicitudes provengan de fuentes legítimas, mejorando la seguridad del sitio.
-- [x] Cookies de Seguridad: Función: Ayudan a proteger el sitio web contra posibles ataques y garantizan que las solicitudes provengan de fuentes legítimas, mejorando la seguridad del sitio.
+- [x] Cookies de Seguridad:
 - [x] Cookies de Marketing:
 - [x] Función: Se utilizan para almacenar información relacionada con tu comportamiento y cómo interactúas con anuncios o contenido promocional del sitio.
 - [x] Gestión y Eliminación de Cookies
@@ -39,10 +40,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4587 | 375×4266 | [Nuxt](new-375.png) · Source: /root/import/screens/cookies-375.png |
-| 768 | 768×2069 | 768×2502 | [Nuxt](new-768.png) · Source: /root/import/screens/cookies-768.png |
-| 1440 | 1440×2739 | 1440×2348 | [Nuxt](new-1440.png) · Source: /root/import/screens/cookies-1440.png |
+| 375 | 375×4587 | 375×4543 | [Nuxt](new-375.png) · Source: /root/import/screens/cookies-375.png |
+| 768 | 768×2069 | 768×2727 | [Nuxt](new-768.png) · Source: /root/import/screens/cookies-768.png |
+| 1440 | 1440×2739 | 1440×2467 | [Nuxt](new-1440.png) · Source: /root/import/screens/cookies-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

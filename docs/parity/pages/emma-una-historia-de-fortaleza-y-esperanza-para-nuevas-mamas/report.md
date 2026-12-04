@@ -1,6 +1,7 @@
 # EMMA: UNA HISTORIA DE ESPERANZA - Hospital Santamaria
 
 - URL: /emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas.html
 - Content checklist: **24/24** extracted headings/text blocks appear in rendered main.
 - Images: 5 local referenced images.
@@ -37,10 +38,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5174 | 375×6165 | [Nuxt](new-375.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-375.png |
-| 768 | 768×3276 | 768×4009 | [Nuxt](new-768.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-768.png |
-| 1440 | 1440×3943 | 1440×3771 | [Nuxt](new-1440.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-1440.png |
+| 375 | 375×5174 | 375×6259 | [Nuxt](new-375.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-375.png |
+| 768 | 768×3276 | 768×4420 | [Nuxt](new-768.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-768.png |
+| 1440 | 1440×3943 | 1440×4389 | [Nuxt](new-1440.png) · Source: /root/import/screens/emma-una-historia-de-fortaleza-y-esperanza-para-nuevas-mamas-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

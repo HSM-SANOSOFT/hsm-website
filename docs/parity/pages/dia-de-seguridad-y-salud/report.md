@@ -1,6 +1,7 @@
 # DIA DE SEGURIDAD Y SALUD - Hospital Santamaria
 
 - URL: /dia-de-seguridad-y-salud/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/dia-de-seguridad-y-salud.html
 - Content checklist: **21/21** extracted headings/text blocks appear in rendered main.
 - Images: 4 local referenced images.
@@ -34,10 +35,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5033 | 375×5713 | [Nuxt](new-375.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-375.png |
-| 768 | 768×3095 | 768×3919 | [Nuxt](new-768.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-768.png |
-| 1440 | 1440×3542 | 1440×3814 | [Nuxt](new-1440.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-1440.png |
+| 375 | 375×5033 | 375×5895 | [Nuxt](new-375.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-375.png |
+| 768 | 768×3095 | 768×4080 | [Nuxt](new-768.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-768.png |
+| 1440 | 1440×3542 | 1440×4061 | [Nuxt](new-1440.png) · Source: /root/import/screens/dia-de-seguridad-y-salud-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

@@ -1,8 +1,9 @@
 # LOPD - Hospital Santamaria
 
 - URL: /lopd-2/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/lopd-2.html
-- Content checklist: **75/75** extracted headings/text blocks appear in rendered main.
+- Content checklist: **70/70** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
 - Links extracted: 4. Interactive destinations need manual review.
 
@@ -17,7 +18,6 @@
 - [x] RUC: 0992248556001
 - [x] Domicilio: Lorenzo de Garaicoa 3209 y Argentina, Guayaquil, Ecuador
 - [x] Correo electrónico: delegadolopdp@hospitalsantamaria.com.ec
-- [x] Nombre del responsable: CLINICA SANTAMARIA CLISANTA S.A.RUC: 0992248556001Domicilio: Lorenzo de Garaicoa 3209 y Argentina, Guayaquil, EcuadorCorreo electrónico: delegadolopdp@hospitalsantamaria.com.ec
 - [x] CLINICA SANTAMARIA CLISANTA S.A. perteneciente al GRUPO HOSPITALARIO SANTAMARÍA será quien recolectará, almacenará y tratará sus datos personales de acuerdo con lo establecido en la Ley Orgánica de Protección de Datos Personales (en adelante LOPDP) p
 - [x] El GRUPO HOSPITALARIO SANTAMARIA S.A se encuentra conformado por:
 - [x] Lorenzo de Garaicoa 3209 y Argentina
@@ -32,7 +32,6 @@
 - [x] Atención al paciente y comunicación: Facilitar el contacto con los pacientes para recordatorios de citas, entrega de resultados, seguimiento de tratamientos y atención a consultas o solicitudes.
 - [x] Investigación científica: Los datos personales pueden ser tratados con fines científicos, de acuerdo con lo establecido en el artículo 6 de la Ley Orgánica de Salud.
 - [x] Envío de comunicaciones y publicidad: Enviar información sobre promociones, campañas de prevención, nuevos servicios, eventos médicos y cualquier otra comunicación relacionada con la clínica o sus aliados estratégicos.
-- [x] Prestación de servicios médicos y de diagnóstico: Gestionar la atención médica en distintas especialidades médicas, hospitalización, procedimientos clínicos, seguimiento de pacientes y cualquier otro servicio de salud proporcionado por la clínica.Ges
 - [x] Los tratamientos para los fines antes señalados se fundamentan en el interés legítimo de GRUPO HOSPITALARIO SANTAMARÍA para brindar los servicios de salud requeridos, gestionar la atención médica y cumplir con sus obligaciones legales. Asimismo, en s
 - [x] Por otro lado, el tratamiento de datos con fines de marketing se basa en el consentimiento expreso del TITULAR, otorgado al aceptar recibir información personalizada a través de diversos medios de comunicación, como correo electrónico, mensajería ins
 - [x] El GRUPO HOSPITALARIO SANTAMARÍA tratará los datos personales recopilados con absoluta confidencialidad, garantizando el cumplimiento del deber de secreto y adoptando todas las medidas necesarias para prevenir su alteración, pérdida, tratamiento o ac
@@ -51,13 +50,11 @@
 - [x] Fiscalía.
 - [x] Jueces civiles, laborales o penales.
 - [x] Servicios de emergencia, como ambulancias.
-- [x] Entes de control y autoridades competentes, incluyendo:Autoridad Sanitaria.Fiscalía.Jueces civiles, laborales o penales.Servicios de emergencia, como ambulancias.
+- [x] Entes de control y autoridades competentes, incluyendo:
 - [x] Organismos gubernamentales en el marco de la gestión sanitaria, tales como:
-- [x] Proveedores de servicios médicos de diagnóstico, análisis clínicos, auditoria en nombre de la red pública, como a los seguros privados y medicina pre pagadaEntidades aseguradoras, co/aseguradoras y reaseguradoras, agentes, brokers, asesores, comision
 - [x] Ministerio de Salud Pública (MSP).
 - [x] Comité de Operaciones de Emergencias (COE) Cantonal Guayaquil.
 - [x] Aplicativo PAHO Flu (plataforma OPS/OMS).
-- [x] Ministerio de Salud Pública (MSP).Comité de Operaciones de Emergencias (COE) Cantonal Guayaquil.Aplicativo PAHO Flu (plataforma OPS/OMS).
 - [x] Toda la información proporcionada será tratada con estricta confidencialidad y bajo el cumplimiento de las medidas de seguridad necesarias para prevenir el acceso no autorizado por terceros.
 - [x] Derechos de los Titulares de los Datos Personales
 - [x] El TITULAR tiene los siguientes derechos en relación con sus datos personales:
@@ -69,9 +66,8 @@
 - [x] Cuando el tratamiento sea ilícito, pero prefiera la limitación en lugar de la eliminación de sus datos.
 - [x] Cuando el GRUPO HOSPITALARIO SANTAMARÍA ya no necesite tratar sus datos, pero los requiera para la formulación, ejercicio o defensa de reclamaciones.
 - [x] Mientras se verifica si los motivos legítimos de tratamiento del hospital prevalecen sobre los del TITULAR en caso de oposición.
-- [x] Suspensión del tratamiento: El titular puede solicitar la restricción del uso de sus datos en los siguientes casos:Mientras se verifica la exactitud de los datos personales.Cuando el tratamiento sea ilícito, pero prefiera la limitación en lugar de la
+- [x] Suspensión del tratamiento: El titular puede solicitar la restricción del uso de sus datos en los siguientes casos:
 - [x] Portabilidad: El titular puede solicitar que sus datos personales sean entregados en un formato estructurado y de uso común para ser transmitidos a otro prestador de servicios de salud.
-- [x] Acceso: El titular puede conocer, obtener y solicitar sus datos personales que el GRUPO HOSPITALARIO SANTAMARÍA esta tratando.Rectificación: El titular puede solicitar la modificación de sus datos personales que estén inexactos, incompletos o desactu
 - [x] Para hacer efectivo el ejercicio de sus derechos o actualizar su información, el TITULAR puede ponerse en contacto con el GRUPO HOSPITALARIO SANTAMARÍA a través del correo electrónico: delegadolopdp@hospitalsantamaria.com.ec.
 - [x] Seguridad de los Datos Personales
 - [x] El GRUPO HOSPITALARIO SANTAMARÍA adopta altos estándares de seguridad en el ámbito tecnológico y de ciberseguridad para proteger la confidencialidad, integridad y disponibilidad de los datos personales bajo su responsabilidad, implementando medidas t
@@ -88,10 +84,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 400×10361 | 375×13224 | [Nuxt](new-375.png) · Source: /root/import/screens/lopd-2-375.png |
-| 768 | 768×5813 | 768×6681 | [Nuxt](new-768.png) · Source: /root/import/screens/lopd-2-768.png |
-| 1440 | 1440×6758 | 1440×6467 | [Nuxt](new-1440.png) · Source: /root/import/screens/lopd-2-1440.png |
+| 375 | 400×10361 | 375×17351 | [Nuxt](new-375.png) · Source: /root/import/screens/lopd-2-375.png |
+| 768 | 768×5813 | 768×8777 | [Nuxt](new-768.png) · Source: /root/import/screens/lopd-2-768.png |
+| 1440 | 1440×6758 | 1440×8437 | [Nuxt](new-1440.png) · Source: /root/import/screens/lopd-2-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

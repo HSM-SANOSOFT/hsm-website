@@ -1,8 +1,9 @@
 # Nosotros - Hospital Santamaria
 
 - URL: /nosotros/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/nosotros.html
-- Content checklist: **47/47** extracted headings/text blocks appear in rendered main.
+- Content checklist: **29/47** extracted headings/text blocks appear in rendered main.
 - Images: 37 local referenced images.
 - Links extracted: 16. Interactive destinations need manual review.
 
@@ -31,27 +32,27 @@
 - [x] Nuevas cirugías
 - [x] Conoce al equipo
 - [x] Nuestro Equipo de Expertos Médicos
-- [x] DR. ESPINOZA ALFONSO
-- [x] DR. CARABAJO CARLOS
-- [x] DR. ANDRADE DANNY
-- [x] DRA. LAINEZ SILVIA
-- [x] DRA. SANCHEZ ELIDA
-- [x] DR. BAÑO GUILLERMO
-- [x] DRA. SANTAMARIA DOMÉNICA
-- [x] DRA. VEINTIMILLA DIALYS
-- [x] DR. VENEGAS CARLOS
-- [x] DR. SANTAMARÍA RAÚL
-- [x] DR. CEVALLOS LUIS
-- [x] DRA. CARRASCO TANIA
+- [ ] DR. ESPINOZA ALFONSO
+- [ ] DR. CARABAJO CARLOS
+- [ ] DR. ANDRADE DANNY
+- [ ] DRA. LAINEZ SILVIA
+- [ ] DRA. SANCHEZ ELIDA
+- [ ] DR. BAÑO GUILLERMO
+- [ ] DRA. SANTAMARIA DOMÉNICA
+- [ ] DRA. VEINTIMILLA DIALYS
+- [ ] DR. VENEGAS CARLOS
+- [ ] DR. SANTAMARÍA RAÚL
+- [ ] DR. CEVALLOS LUIS
+- [ ] DRA. CARRASCO TANIA
 - [x] Alianzas para tu salud
 - [x] Pregunta general
 - [x] Pregunta Frecuente
-- [x] Investiga la reputación del hospital y sus especialidades. Consulta opiniones de pacientes y verifica las acreditaciones. Considera la ubicación y la disponibilidad de servicios.
-- [x] Lleva tu identificación, tarjeta de seguro y una lista de medicamentos actuales. Incluye ropa cómoda y artículos de higiene personal. Es útil llevar cualquier documento médico relevante.
-- [x] No es obligatorio tener seguro, pero facilita el acceso y reduce costos. Sin seguro, puedes recibir atención de emergencia pero serás responsable de los costos. Verifica opciones de pago y asistencia financiera del hospital.
-- [x] Las facturas se pagan a través de seguros, pagos directos o planes de financiamiento. Muchos hospitales ofrecen opciones de pago en línea o en persona. Verifica si el hospital ofrece asistencia financiera.
-- [x] Los doctores diagnostican y tratan enfermedades, realizando procedimientos médicos. Las enfermeras proporcionan cuidados diarios, administran medicamentos y apoyan a los pacientes. Ambos colaboran para asegurar una atención integral y de calidad.
-- [x] En muchos casos, puedes elegir a tu doctor, especialmente para consultas y tratamientos específicos. En situaciones de emergencia, el médico disponible te atenderá. Consulta con el hospital sobre sus políticas de elección de doctores.
+- [ ] Investiga la reputación del hospital y sus especialidades. Consulta opiniones de pacientes y verifica las acreditaciones. Considera la ubicación y la disponibilidad de servicios.
+- [ ] Lleva tu identificación, tarjeta de seguro y una lista de medicamentos actuales. Incluye ropa cómoda y artículos de higiene personal. Es útil llevar cualquier documento médico relevante.
+- [ ] No es obligatorio tener seguro, pero facilita el acceso y reduce costos. Sin seguro, puedes recibir atención de emergencia pero serás responsable de los costos. Verifica opciones de pago y asistencia financiera del hospital.
+- [ ] Las facturas se pagan a través de seguros, pagos directos o planes de financiamiento. Muchos hospitales ofrecen opciones de pago en línea o en persona. Verifica si el hospital ofrece asistencia financiera.
+- [ ] Los doctores diagnostican y tratan enfermedades, realizando procedimientos médicos. Las enfermeras proporcionan cuidados diarios, administran medicamentos y apoyan a los pacientes. Ambos colaboran para asegurar una atención integral y de calidad.
+- [ ] En muchos casos, puedes elegir a tu doctor, especialmente para consultas y tratamientos específicos. En situaciones de emergencia, el médico disponible te atenderá. Consulta con el hospital sobre sus políticas de elección de doctores.
 - [x] Misión
 - [x] Visión
 - [x] Valores
@@ -60,10 +61,12 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5988 | 375×6971 | [Nuxt](new-375.png) · Source: /root/import/screens/nosotros-375.png |
-| 768 | 768×4707 | 768×5109 | [Nuxt](new-768.png) · Source: /root/import/screens/nosotros-768.png |
-| 1440 | 1440×6503 | 1440×5431 | [Nuxt](new-1440.png) · Source: /root/import/screens/nosotros-1440.png |
+| 375 | 375×5988 | 375×11797 | [Nuxt](new-375.png) · Source: /root/import/screens/nosotros-375.png |
+| 768 | 768×4707 | 768×6917 | [Nuxt](new-768.png) · Source: /root/import/screens/nosotros-768.png |
+| 1440 | 1440×6503 | 1440×6678 | [Nuxt](new-1440.png) · Source: /root/import/screens/nosotros-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
+
+**Missing content items:** 18 (see unchecked checklist).

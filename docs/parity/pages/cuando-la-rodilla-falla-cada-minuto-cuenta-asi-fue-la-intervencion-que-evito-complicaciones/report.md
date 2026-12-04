@@ -1,6 +1,7 @@
 # CUANDO LA RODILLA FALLA, CADA MINUTO CUENTA: ASÍ FUE LA INTERVENCIÓN QUE EVITÓ COMPLICACIONES - Hospital Santamaria
 
 - URL: /cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones.html
 - Content checklist: **18/18** extracted headings/text blocks appear in rendered main.
 - Images: 5 local referenced images.
@@ -31,10 +32,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5701 | 375×5617 | [Nuxt](new-375.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-375.png |
-| 768 | 768×3738 | 768×3764 | [Nuxt](new-768.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-768.png |
-| 1440 | 1440×4359 | 1440×3244 | [Nuxt](new-1440.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-1440.png |
+| 375 | 375×5701 | 375×6440 | [Nuxt](new-375.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-375.png |
+| 768 | 768×3738 | 768×4609 | [Nuxt](new-768.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-768.png |
+| 1440 | 1440×4359 | 1440×5238 | [Nuxt](new-1440.png) · Source: /root/import/screens/cuando-la-rodilla-falla-cada-minuto-cuenta-asi-fue-la-intervencion-que-evito-complicaciones-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

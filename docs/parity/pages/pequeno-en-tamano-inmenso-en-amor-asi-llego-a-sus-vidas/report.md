@@ -1,6 +1,7 @@
 # PEQUEÑO EN TAMAÑO, INMENSO EN AMOR: ASÍ LLEGÓ A SUS VIDAS - Hospital Santamaria
 
 - URL: /pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas.html
 - Content checklist: **19/19** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -32,10 +33,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6039 | 375×6305 | [Nuxt](new-375.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-375.png |
-| 768 | 768×4037 | 768×4007 | [Nuxt](new-768.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-768.png |
-| 1440 | 1440×4619 | 1440×3591 | [Nuxt](new-1440.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-1440.png |
+| 375 | 375×6039 | 375×6773 | [Nuxt](new-375.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-375.png |
+| 768 | 768×4037 | 768×4991 | [Nuxt](new-768.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-768.png |
+| 1440 | 1440×4619 | 1440×5737 | [Nuxt](new-1440.png) · Source: /root/import/screens/pequeno-en-tamano-inmenso-en-amor-asi-llego-a-sus-vidas-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

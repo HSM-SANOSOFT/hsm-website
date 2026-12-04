@@ -1,6 +1,7 @@
 # {servicio} - Hospital Santamaria
 
 - URL: /servicios-y-especialidades-detallado-servicio/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/servicios-y-especialidades-detallado-servicio.html
 - Content checklist: **15/15** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images.
@@ -28,10 +29,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×3953 | 375×2960 | [Nuxt](new-375.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-375.png |
-| 768 | 768×2270 | 768×2355 | [Nuxt](new-768.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-768.png |
-| 1440 | 1440×2761 | 1440×2815 | [Nuxt](new-1440.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-1440.png |
+| 375 | 375×3953 | 375×3798 | [Nuxt](new-375.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-375.png |
+| 768 | 768×2270 | 768×2529 | [Nuxt](new-768.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-768.png |
+| 1440 | 1440×2761 | 1440×2745 | [Nuxt](new-1440.png) · Source: /root/import/screens/servicios-y-especialidades-detallado-servicio-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

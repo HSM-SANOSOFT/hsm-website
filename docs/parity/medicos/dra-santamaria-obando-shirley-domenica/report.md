@@ -1,6 +1,7 @@
 # DRA. SANTAMARIA DOMÉNICA
 
 - URL: /encuentra-a-un-medico/medicos/pediatria/dra-santamaria-obando-shirley-domenica/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/medicos/dra-santamaria-obando-shirley-domenica.html
 - Content checklist: **21/21** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images + portrait.
@@ -34,10 +35,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4487 | 375×3021 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-375.png |
-| 768 | 768×2585 | 768×2374 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-768.png |
-| 1440 | 1440×2988 | 1440×2151 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-1440.png |
+| 375 | 375×4487 | 375×3880 | [Nuxt](new-375.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-375.png |
+| 768 | 768×2585 | 768×2766 | [Nuxt](new-768.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-768.png |
+| 1440 | 1440×2988 | 1440×2315 | [Nuxt](new-1440.png) · Source: /root/import/screens/medicos/dra-santamaria-obando-shirley-domenica-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

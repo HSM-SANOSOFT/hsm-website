@@ -1,6 +1,7 @@
 # MILAGRO DE VIDA EN EL HOSPITAL SANTAMARÍA - Hospital Santamaria
 
 - URL: /milagro-de-vida-en-el-hospital-santamaria/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/milagro-de-vida-en-el-hospital-santamaria.html
 - Content checklist: **19/19** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -32,10 +33,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5593 | 375×5895 | [Nuxt](new-375.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-375.png |
-| 768 | 768×3596 | 768×3910 | [Nuxt](new-768.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-768.png |
-| 1440 | 1440×4166 | 1440×3476 | [Nuxt](new-1440.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-1440.png |
+| 375 | 375×5593 | 375×6296 | [Nuxt](new-375.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-375.png |
+| 768 | 768×3596 | 768×4461 | [Nuxt](new-768.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-768.png |
+| 1440 | 1440×4166 | 1440×4993 | [Nuxt](new-1440.png) · Source: /root/import/screens/milagro-de-vida-en-el-hospital-santamaria-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

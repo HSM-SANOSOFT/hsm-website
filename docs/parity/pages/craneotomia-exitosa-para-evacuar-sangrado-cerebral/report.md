@@ -1,6 +1,7 @@
 # CRANEOTOMÍA EXITOSA PARA EVACUAR SANGRADO CEREBRAL - Hospital Santamaria
 
 - URL: /craneotomia-exitosa-para-evacuar-sangrado-cerebral/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/craneotomia-exitosa-para-evacuar-sangrado-cerebral.html
 - Content checklist: **19/19** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -32,10 +33,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6268 | 375×6899 | [Nuxt](new-375.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-375.png |
-| 768 | 768×4238 | 768×4243 | [Nuxt](new-768.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-768.png |
-| 1440 | 1440×4798 | 1440×3792 | [Nuxt](new-1440.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-1440.png |
+| 375 | 375×6268 | 375×7088 | [Nuxt](new-375.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-375.png |
+| 768 | 768×4238 | 768×5225 | [Nuxt](new-768.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-768.png |
+| 1440 | 1440×4798 | 1440×5986 | [Nuxt](new-1440.png) · Source: /root/import/screens/craneotomia-exitosa-para-evacuar-sangrado-cerebral-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

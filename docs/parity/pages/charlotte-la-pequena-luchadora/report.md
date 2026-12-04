@@ -1,6 +1,7 @@
 # CHARLOTTE LA PEQUEÑA LUCHADORA - Hospital Santamaria
 
 - URL: /charlotte-la-pequena-luchadora/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/charlotte-la-pequena-luchadora.html
 - Content checklist: **20/20** extracted headings/text blocks appear in rendered main.
 - Images: 5 local referenced images.
@@ -33,10 +34,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5120 | 375×5660 | [Nuxt](new-375.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-375.png |
-| 768 | 768×3188 | 768×3610 | [Nuxt](new-768.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-768.png |
-| 1440 | 1440×3735 | 1440×3415 | [Nuxt](new-1440.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-1440.png |
+| 375 | 375×5120 | 375×6056 | [Nuxt](new-375.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-375.png |
+| 768 | 768×3188 | 768×4175 | [Nuxt](new-768.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-768.png |
+| 1440 | 1440×3735 | 1440×4517 | [Nuxt](new-1440.png) · Source: /root/import/screens/charlotte-la-pequena-luchadora-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.

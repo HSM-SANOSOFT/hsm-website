@@ -1,6 +1,7 @@
 # VICTORIA: TESTIMONIO DE VIDA Y AMOR EN LA UCIN - Hospital Santamaria
 
 - URL: /victoria-testimonio-de-vida-y-amor-en-la-ucin/
+- Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/victoria-testimonio-de-vida-y-amor-en-la-ucin.html
 - Content checklist: **20/20** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -33,10 +34,10 @@
 
 | Viewport | Source size | Nuxt size | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5985 | 375×6962 | [Nuxt](new-375.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-375.png |
-| 768 | 768×4046 | 768×4480 | [Nuxt](new-768.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-768.png |
-| 1440 | 1440×4682 | 1440×3854 | [Nuxt](new-1440.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-1440.png |
+| 375 | 375×5985 | 375×7029 | [Nuxt](new-375.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-375.png |
+| 768 | 768×4046 | 768×5241 | [Nuxt](new-768.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-768.png |
+| 1440 | 1440×4682 | 1440×5818 | [Nuxt](new-1440.png) · Source: /root/import/screens/victoria-testimonio-de-vida-y-amor-en-la-ucin-1440.png |
 
-**Open visual review:** compare screenshots section by section with the source captures. Screen dimensions alone do not prove visual equivalence; current shared templates are not pixel-faithful to Elementor.
+**Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
 **Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
