@@ -20,7 +20,8 @@ test('rejects unknown paths with 404', async ({ request }) => {
 test('lists doctors and categories', async ({ page }) => {
   await page.goto('/encuentra-a-un-medico/')
   await expect(page.getByRole('heading', { name: /encuentra un especialista/i })).toBeVisible()
-  await expect(page.locator('.doctor-card')).toHaveCount(32)
+  await expect(page.locator('.doctor-card')).toHaveCount(12)
+  await expect(page.getByRole('navigation', { name: 'Páginas de médicos' }).getByRole('button')).toHaveCount(3)
   await expect(page.getByRole('button', { name: /cardiología/i })).toBeVisible()
 })
 
@@ -47,4 +48,27 @@ test('shared header has the source online-services bar and footer navigation col
   await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Resultados' })).toBeVisible()
   await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Atención al Paciente' })).toBeVisible()
   await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Políticas' })).toBeVisible()
+})
+
+test('service directory preserves the A–Z grouping and bariatric page FAQ', async ({ page }) => {
+  await page.goto('/servicios/')
+  await expect(page.getByRole('heading', { name: 'Anestesiología' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Traumatología' }).first()).toBeVisible()
+  await page.goto('/servicios/cirugia-bariatrica/')
+  await expect(page.locator('details')).not.toHaveCount(0)
+})
+
+test('doctor profile associates portrait with the detailed specialty and practice location', async ({ page }) => {
+  await page.goto('/encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/')
+  await expect(page.getByRole('heading', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
+  await expect(page.getByRole('img', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Ubicacion de práctica' })).toBeVisible()
+})
+
+test('doctor directory filters by specialty, including profiles in two categories', async ({ page }) => {
+  await page.goto('/encuentra-a-un-medico/')
+  await page.getByRole('button', { name: 'CARDIOLOGÍA', exact: true }).click()
+  await expect(page.locator('.doctor-card')).toHaveCount(3)
+  await page.getByRole('button', { name: 'CIRUGIA GENERAL', exact: true }).click()
+  await expect(page.locator('.doctor-card')).toHaveCount(3)
 })
