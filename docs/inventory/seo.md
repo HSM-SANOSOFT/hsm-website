@@ -60,7 +60,7 @@ Source: rendered HTML and Rank Math sitemaps, 2026-12-04. Source snapshots: `/ro
 ## Discovery and redirect configuration
 
 - Rank Math sitemap index: `https://hospitalsantamaria.com.ec/sitemap_index.xml`; page and post sitemaps are mirrored in `/root/import/site/`. Both together match all 50 published page/post REST URLs.
-- Additional index types advertised: `elementskit_template`, `product`, `shopengine-template`; these are not ordinary published pages/posts and require a separate commerce/template migration decision.
+- Additional index types advertised: `product` (33 URLs: the already captured doctor directory landing page plus 32 doctor profiles to rebuild in Nuxt; see `doctors.md`), `elementskit_template` (two header/footer layouts), and `shopengine-template` (three doctor directory/profile layouts; see `wordpress.md`). These are **not a commerce migration**; the five layouts do not require separate page captures.
 - Robots source: `https://hospitalsantamaria.com.ec/robots.txt` (`/root/import/site/robots.txt`): disallows WordPress admin, WooCommerce logs/uploads and add-to-cart query variants; advertises the sitemap index.
 - Rank Math general option: attachment URLs redirect to site root; default redirection code 301. The Rank Math `redirections` module is not enabled, and no dedicated Rank Math redirection table is present among the 24 WordPress tables; no per-URL Rank Math redirect rules were found. Redirects from other plugins remain unverified.
 
