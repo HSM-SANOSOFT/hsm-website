@@ -9,10 +9,11 @@ const allowedPadding = (value?: string) => /^\d+(px|em|rem)$/.test(value ?? '') 
 const external = (href: string) => /^https:\/\//.test(href)
 const safeLink = (href: string) => href.startsWith('/') && !href.includes('/wp-content/') && !href.includes('/website_') || external(href) || /^mailto:|^tel:/.test(href)
 const cards = computed(() => props.block.type === 'column' && (props.block.children?.length ?? 0) > 2 && props.block.children?.every(child => ['icon-box', 'jkit_icon_box'].includes(child.type)))
+const alphabet = computed(() => props.block.type === 'row' && (props.block.children?.length ?? 0) > 10 && props.block.children?.every(child => child.type === 'column'))
 </script>
 
 <template>
-  <div v-if="isPanel" class="layout-panel" :class="[`layout-${block.type}`, { 'layout-top': level === 0, 'layout-cards': cards }]" :style="{ backgroundImage: block.background ? `url('${block.background}')` : undefined, minHeight: allowedHeight, paddingTop: allowedPadding(block.paddingTop), paddingBottom: allowedPadding(block.paddingBottom) }">
+  <div v-if="isPanel" class="layout-panel" :class="[`layout-${block.type}`, { 'layout-top': level === 0, 'layout-cards': cards, 'layout-alphabet': alphabet }]" :style="{ backgroundImage: block.background ? `url('${block.background}')` : undefined, minHeight: allowedHeight, paddingTop: allowedPadding(block.paddingTop), paddingBottom: allowedPadding(block.paddingBottom) }">
     <LayoutBlock v-for="(child, index) in block.children" :key="index" :block="child" :level="level + 1" />
   </div>
   <div v-else-if="['heading', 'elementskit-heading', 'jkit_heading', 'jkit_post_title'].includes(block.type)" class="widget-heading">
@@ -31,8 +32,8 @@ const cards = computed(() => props.block.type === 'column' && (props.block.child
   </div>
   <div v-else-if="['icon-box', 'jkit_icon_box', 'elementskit-icon-box'].includes(block.type)" class="widget-icon-box">
     <h3 v-if="lines[0]">{{ lines[0] }}</h3>
-    <p v-for="(line, index) in lines.slice(1)" :key="index">{{ line }}</p>
-    <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text || 'Más información' }}</NuxtLink>
+    <p v-for="(line, index) in lines.slice(1).filter((line: string) => !block.links?.some(link => link.text.trim() === line.trim()))" :key="index">{{ line }}</p>
+    <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href">{{ link.text.trim() || 'Más información' }}</NuxtLink>
   </div>
   <div v-else-if="block.type === 'jkit_accordion'" class="widget-accordion">
     <details v-for="(line, index) in lines" :key="index"><summary>{{ line }}</summary></details>
