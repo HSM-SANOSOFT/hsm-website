@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { Page } from '../domain/page'
+import ContactForm from './ContactForm.vue'
 defineProps<{ page: Page }>()
 </script>
 
