@@ -24,3 +24,13 @@ test('contact form exposes fields and client-side validation without sending inv
   await page.getByRole('button', { name: 'Enviar' }).click()
   await expect(page.getByText('Completa los campos obligatorios')).toBeVisible()
 })
+
+test('contact help options precede the form and its page contact information', async ({ page }) => {
+  await page.goto('/contactanos/')
+  await expect(page.getByRole('heading', { name: '¿Cómo podemos ayudarte?' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Directorio telefónico' })).toBeVisible()
+  await expect(page.getByRole('heading', { name: 'Información' })).toBeVisible()
+  await expect(page.locator('.contact-form')).toBeVisible()
+  const formPanel = page.locator('.source-layout .layout-panel', { has: page.getByRole('heading', { name: 'Contáctenos', exact: true }) }).last()
+  await expect(formPanel.locator('.contact-form')).toBeVisible()
+})

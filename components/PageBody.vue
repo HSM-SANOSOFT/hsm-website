@@ -17,7 +17,7 @@ defineProps<{ page: Page }>()
         <p v-if="section.text" class="section-copy">{{ section.text }}</p>
       </section>
     </div>
-    <div v-if="page.path === '/contactanos/'" class="page-content"><ContactForm /></div>
+    <div v-if="page.path === '/contactanos/' && !JSON.stringify(page.layout).includes('metform')" class="page-content"><ContactForm /></div>
     <div v-if="page.iframe && !JSON.stringify(page.layout).includes(page.iframe)" class="page-content"><iframe :src="page.iframe" :title="page.title" class="patient-frame" loading="lazy" /></div>
   </div>
 </template>

@@ -1,5 +1,6 @@
 <script setup lang="ts">
 import type { ContentBlock } from '../domain/page'
+import ContactForm from './ContactForm.vue'
 
 const props = defineProps<{ block: ContentBlock; level: number }>()
 const isPanel = computed(() => props.block.type === 'row' || props.block.type === 'column')
@@ -27,6 +28,7 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
     <img v-for="image in block.images" :key="image.src" :src="image.src" :alt="image.alt" loading="lazy">
   </div>
   <div v-else-if="block.type === 'bdt-iframe' && block.iframe" class="widget-iframe"><iframe :src="block.iframe" :title="lines[0] || 'Aplicación de pacientes'" class="patient-frame" loading="lazy" /></div>
+  <ContactForm v-else-if="block.type === 'metform'" />
   <div v-else-if="['jkit_client_logo', 'jkit_post_block', 'jkit_product_carousel', 'bdt-image-accordion'].includes(block.type)" class="widget-gallery">
     <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" :aria-label="block.links?.[index]?.text || image.alt || 'Ver imagen'"><img :src="image.src" :alt="image.alt" loading="lazy"></NuxtLink>
   </div>

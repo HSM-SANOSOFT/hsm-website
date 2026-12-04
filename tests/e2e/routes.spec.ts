@@ -72,3 +72,16 @@ test('doctor directory filters by specialty, including profiles in two categorie
   await page.getByRole('button', { name: 'CIRUGIA GENERAL', exact: true }).click()
   await expect(page.locator('.doctor-card')).toHaveCount(3)
 })
+
+test('patient application frames retain the exact source destinations', async ({ page }) => {
+  const destinations = [
+    ['/guia-al-paciente-y-visitante/autoadmision/', 'https://hospitalsm.org/sanosoft/has/adm%20admision/autoadmision//'],
+    ['/guia-al-paciente-y-visitante/resultados/', 'https://hospitalsm.org/sanosoft/his/LABORATORIO/Resultados_Examenes/#no-back-button'],
+    ['/guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/', 'https://hospitalsm.org/sanosoft/HAS/ADM%20ADMISION/Formatos_externos/']
+  ]
+  for (const [path, src] of destinations) {
+    await page.goto(path)
+    await expect(page.locator('main iframe')).toHaveAttribute('src', src)
+    await expect(page.locator('main iframe')).toHaveCount(1)
+  }
+})
