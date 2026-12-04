@@ -3,7 +3,7 @@
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
 - Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
-- Content checklist: **46/47** extracted headings/text blocks appear in rendered main.
+- Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
 - Links extracted: 18. Interactive destinations need manual review.
 
@@ -46,7 +46,6 @@
 - [x] 098 089 2296
 - [x] 04 2404650
 - [x] Especialistas Similares:
-- [ ] Related products
 - [x] DR. CEVALLOS LUIS
 - [x] Read more
 - [x] DR. BAHAMON SAMIR
@@ -67,6 +66,4 @@
 
 **Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
-**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
-
-**Missing content items:** 1 (see unchecked checklist).
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms and WooCommerce-only “Related products” heading removed.

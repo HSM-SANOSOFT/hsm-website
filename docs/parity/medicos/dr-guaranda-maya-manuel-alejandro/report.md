@@ -3,7 +3,7 @@
 - URL: /encuentra-a-un-medico/medicos/gastroenterologia/dr-guaranda-maya-manuel-alejandro/
 - Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/medicos/dr-guaranda-maya-manuel-alejandro.html
-- Content checklist: **24/25** extracted headings/text blocks appear in rendered main.
+- Content checklist: **24/24** extracted headings/text blocks appear in rendered main.
 - Images: 2 local referenced images + portrait.
 - Links extracted: 6. Interactive destinations need manual review.
 
@@ -25,7 +25,6 @@
 - [x] 098 089 2296
 - [x] 04 2404650
 - [x] Especialistas Similares:
-- [ ] Related products
 - [x] DRA. ANDRADE EVELYN
 - [x] Read more
 - [x] ¿Necesitas asistencia?
@@ -45,6 +44,4 @@
 
 **Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
-**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
-
-**Missing content items:** 1 (see unchecked checklist).
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms and WooCommerce-only “Related products” heading removed.

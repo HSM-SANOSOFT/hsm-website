@@ -3,7 +3,7 @@
 - URL: /servicios/cirugia-bariatrica/
 - Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/cirugia-bariatrica.html
-- Content checklist: **38/55** extracted headings/text blocks appear in rendered main.
+- Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
 - Links extracted: 4. Interactive destinations need manual review.
 
@@ -41,23 +41,23 @@
 - [x] Balón Gástrico. Es un balón de silicona suave y expansible que se introduce en el estómago a través de la boca sin necesidad de cirugía y bajo sedación. El médico realiza un examen inicial del estómago a través de un gastroscopio y si no observa ning
 - [x] Pregunta general
 - [x] Pregunta Frecuente
-- [ ] Porque realizamos una evaluación completa del estado nutricional y de los hábitos alimentarios de cada paciente, es fundamental para alcanzar la meta planeada mediante la elaboración de diversos tipos de dietas equilibradas
-- [ ] Nuestro programa asistencial pre-quirurgico esta diseñado para enseñarle cómo alimentarse correctamente para todo el resto de su vida con un régimen alimentación sano. Lo más importante de este régimen de alimentación, es que se puede comer todo tipo
-- [ ] En una cirugía de obesidad es importante lograr tres objetivos fundamentales: a)La pérdida de peso de manera progresiva. b)No adquirir de nuevo el peso perdido. c)Mejorar su calidad de vida. Existen muchos tipos de cirugías de obesidad, las más frecu
-- [ ] Normalmente el periodo de incapacidad es de 7 días, a partir del día del alta hospitalaria. La idea es que el paciente esté activo lo más pronto posible y evitar el reposo en cama.
-- [ ] Cuando se realiza una Manga gástrica la hospitalización es de 1 día, para el bypass gástrico la hospitalización es de 2 – 3 días.
-- [ ] Lo recomendable es esperar un año después de la cirugía, es un periodo considerable donde ya se ha estabilizado la pérdida de peso, y se ha suplementado con vitaminas, minerales calcio de manera continua. La perdida de peso ayudara a aquellas mujeres
-- [ ] La cirugía de manga gástrica no va a remplazar al bypass gástrico, cada una tiene su indicación. La manga es utilizada para pacientes con una obesidad menos severa o en casos de súper obesidad como cirugía de primer paso antes de realizar un bypass g
-- [ ] El mejor tratamiento para la obesidad severa o mórbida en la pérdida de peso es la cirugía bariátrica. Sin embargo no es infalible. Es probable un aumento de peso con el tiempo si el paciente no sigue las indicaciones necesarias respecto a los cambio
-- [ ] No es recomendable, ya que el alcohol contiene lo que se denomina calorías vacías, eso quiere decir que es una fuente concentrada de calorías pero su aporte nutricional no es ninguno. Esto puede frenar la pérdida de peso.
-- [ ] Cuando se efectúa una cirugía de bypass gástrico, algunos pacientes desarrollan un grado moderado de intolerancia a los dulces y a los alimentos que contienen azúcar. A esto se le conoce como Síndrome Dumping, que se presenta cuando el paciente ingie
-- [ ] Se necesita consumir entre 40 a 70 gramos de proteína al día, sobre todo durante los primeros 6 a 12 meses.
-- [ ] En algunos casos es necesario, después de este tipo de cirugía, complementar la dieta con suplementos vitamínicos, minerales y de nutrición para evitar posibles déficit alimentarios.
-- [ ] Muchos pacientes presentan perdida de cabello lo cual se debe a la perdida de grasa en el folículo piloso (raíz del cabello), pero jamás llegará a una calvicie total. La cantidad de cabello se normaliza gradualmente al estabilizarse su peso. También,
-- [ ] Se realizan 5 incisiones que varían entre 0.5 cm, y 1.5 cm. dependiendo del tipo de cirugía.
-- [ ] El procedimiento requiere la administración de anestesia y muy ocasionalmente, es posible que durante después de la intervención sea necesaria la utilización de sangre y/o hemo derivados.
-- [ ] Usted puede nadar a las 4 o 6 semanas después de la cirugía, antes de ello inicie con algo de caminata y aumente paulatinamente el tiempo y distancia.
-- [ ] Su vida cambiará , al perder por lo menos el 50 % de su sobrepeso o bien cuando pueda realizar cosas que antes podía realizar. cambiará su condición física, la presión arterial, el nivel de azúcar en la sangre, la función respiratoria, tendrá menos d
+- [x] Porque realizamos una evaluación completa del estado nutricional y de los hábitos alimentarios de cada paciente, es fundamental para alcanzar la meta planeada mediante la elaboración de diversos tipos de dietas equilibradas
+- [x] Nuestro programa asistencial pre-quirurgico esta diseñado para enseñarle cómo alimentarse correctamente para todo el resto de su vida con un régimen alimentación sano. Lo más importante de este régimen de alimentación, es que se puede comer todo tipo
+- [x] En una cirugía de obesidad es importante lograr tres objetivos fundamentales: a)La pérdida de peso de manera progresiva. b)No adquirir de nuevo el peso perdido. c)Mejorar su calidad de vida. Existen muchos tipos de cirugías de obesidad, las más frecu
+- [x] Normalmente el periodo de incapacidad es de 7 días, a partir del día del alta hospitalaria. La idea es que el paciente esté activo lo más pronto posible y evitar el reposo en cama.
+- [x] Cuando se realiza una Manga gástrica la hospitalización es de 1 día, para el bypass gástrico la hospitalización es de 2 – 3 días.
+- [x] Lo recomendable es esperar un año después de la cirugía, es un periodo considerable donde ya se ha estabilizado la pérdida de peso, y se ha suplementado con vitaminas, minerales calcio de manera continua. La perdida de peso ayudara a aquellas mujeres
+- [x] La cirugía de manga gástrica no va a remplazar al bypass gástrico, cada una tiene su indicación. La manga es utilizada para pacientes con una obesidad menos severa o en casos de súper obesidad como cirugía de primer paso antes de realizar un bypass g
+- [x] El mejor tratamiento para la obesidad severa o mórbida en la pérdida de peso es la cirugía bariátrica. Sin embargo no es infalible. Es probable un aumento de peso con el tiempo si el paciente no sigue las indicaciones necesarias respecto a los cambio
+- [x] No es recomendable, ya que el alcohol contiene lo que se denomina calorías vacías, eso quiere decir que es una fuente concentrada de calorías pero su aporte nutricional no es ninguno. Esto puede frenar la pérdida de peso.
+- [x] Cuando se efectúa una cirugía de bypass gástrico, algunos pacientes desarrollan un grado moderado de intolerancia a los dulces y a los alimentos que contienen azúcar. A esto se le conoce como Síndrome Dumping, que se presenta cuando el paciente ingie
+- [x] Se necesita consumir entre 40 a 70 gramos de proteína al día, sobre todo durante los primeros 6 a 12 meses.
+- [x] En algunos casos es necesario, después de este tipo de cirugía, complementar la dieta con suplementos vitamínicos, minerales y de nutrición para evitar posibles déficit alimentarios.
+- [x] Muchos pacientes presentan perdida de cabello lo cual se debe a la perdida de grasa en el folículo piloso (raíz del cabello), pero jamás llegará a una calvicie total. La cantidad de cabello se normaliza gradualmente al estabilizarse su peso. También,
+- [x] Se realizan 5 incisiones que varían entre 0.5 cm, y 1.5 cm. dependiendo del tipo de cirugía.
+- [x] El procedimiento requiere la administración de anestesia y muy ocasionalmente, es posible que durante después de la intervención sea necesaria la utilización de sangre y/o hemo derivados.
+- [x] Usted puede nadar a las 4 o 6 semanas después de la cirugía, antes de ello inicie con algo de caminata y aumente paulatinamente el tiempo y distancia.
+- [x] Su vida cambiará , al perder por lo menos el 50 % de su sobrepeso o bien cuando pueda realizar cosas que antes podía realizar. cambiará su condición física, la presión arterial, el nivel de azúcar en la sangre, la función respiratoria, tendrá menos d
 - [x] Doctores que tratan esta condición
 - [x] Dr. Raúl Santamaría
 - [x] Epecialidades: Cirujano Laparoscopista Bariatrico
@@ -75,6 +75,4 @@
 
 **Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
-**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
-
-**Missing content items:** 17 (see unchecked checklist).
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms and WooCommerce-only “Related products” heading removed.

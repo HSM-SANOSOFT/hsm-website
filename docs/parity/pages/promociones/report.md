@@ -3,30 +3,30 @@
 - URL: /promociones/
 - Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/promociones.html
-- Content checklist: **4/18** extracted headings/text blocks appear in rendered main.
+- Content checklist: **18/18** extracted headings/text blocks appear in rendered main.
 - Images: 4 local referenced images.
 - Links extracted: 4. Interactive destinations need manual review.
 
 ## Checklist
 
 - [x] Cirugía Bariátrica
-- [ ] a cirugía bariátrica puede ser el inicio de una nueva etapa: alcanzar un peso más saludable, mejorar tu bienestar y recuperar calidad de vida.
-- [ ] En Hospital Santamaría contamos con un Plan Bariátrico integral, que incluye evaluación médica, procedimiento y acompañamiento nutricional y bariátrico durante 1 año. 🩺
-- [ ] 💰 Manga gástrica desde $3.890💰 Bypass gástrico desde $4.890
-- [ ] Cada paciente es diferente, por eso la técnica ideal se determina mediante valoración médica especializada.Reserva tu evaluación ahora.
+- [x] a cirugía bariátrica puede ser el inicio de una nueva etapa: alcanzar un peso más saludable, mejorar tu bienestar y recuperar calidad de vida.
+- [x] En Hospital Santamaría contamos con un Plan Bariátrico integral, que incluye evaluación médica, procedimiento y acompañamiento nutricional y bariátrico durante 1 año. 🩺
+- [x] 💰 Manga gástrica desde $3.890💰 Bypass gástrico desde $4.890
+- [x] Cada paciente es diferente, por eso la técnica ideal se determina mediante valoración médica especializada.Reserva tu evaluación ahora.
 - [x] Plan de Maternidad
-- [ ] 🌸 Cuidamos de ti y de tu bebé 💙👶
-- [ ] Queremos que lo vivas este momento con amor, seguridad y tranquilidad, por eso hemos diseñado el Plan de Maternidad “Bienvenido Bebé”, con un Equipo Médico Especializado que estará contigo en cada paso. 🤰✨
-- [ ] 🌸 Reserva hoy mismo y congela el precio 🌸
+- [x] 🌸 Cuidamos de ti y de tu bebé 💙👶
+- [x] Queremos que lo vivas este momento con amor, seguridad y tranquilidad, por eso hemos diseñado el Plan de Maternidad “Bienvenido Bebé”, con un Equipo Médico Especializado que estará contigo en cada paso. 🤰✨
+- [x] 🌸 Reserva hoy mismo y congela el precio 🌸
 - [x] TUS CONSULTAS A $30
-- [ ] n pequeño síntoma hoy puede convertirse en un gran problema mañana.
-- [ ] En Hospital Santamaría encontrarás especialistas listos para brindarte la atención que necesitas, con la calidad y el compromiso que mereces.
-- [ ] ✨ Todas nuestras especialidades de segundo nivel están a solo $30
+- [x] n pequeño síntoma hoy puede convertirse en un gran problema mañana.
+- [x] En Hospital Santamaría encontrarás especialistas listos para brindarte la atención que necesitas, con la calidad y el compromiso que mereces.
+- [x] ✨ Todas nuestras especialidades de segundo nivel están a solo $30
 - [x] Promo Medicina General
-- [ ] Podría ser el peor error para tu salud. Un medicamento puede aliviar un síntoma, pero también puede ocultar una enfermedad o empeorar tu condición.
-- [ ] ⚠️ No pongas tu salud en riesgo por una solución momentánea.
-- [ ] En Hospital Santamaría, nuestros médicos de Medicina General están listos para evaluar tu caso y brindarte el tratamiento que realmente necesitas.
-- [ ] 💙 Consulta de Medicina General por solo $8
+- [x] Podría ser el peor error para tu salud. Un medicamento puede aliviar un síntoma, pero también puede ocultar una enfermedad o empeorar tu condición.
+- [x] ⚠️ No pongas tu salud en riesgo por una solución momentánea.
+- [x] En Hospital Santamaría, nuestros médicos de Medicina General están listos para evaluar tu caso y brindarte el tratamiento que realmente necesitas.
+- [x] 💙 Consulta de Medicina General por solo $8
 
 ## Visual comparison
 
@@ -38,6 +38,4 @@
 
 **Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
-**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
-
-**Missing content items:** 14 (see unchecked checklist).
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms and WooCommerce-only “Related products” heading removed.

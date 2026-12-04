@@ -11,6 +11,8 @@ const external = (href: string) => /^https:\/\//.test(href)
 const safeLink = (href: string) => href.startsWith('/') && !href.includes('/wp-content/') && !href.includes('/website_') || external(href) || /^mailto:|^tel:/.test(href)
 const cards = computed(() => props.block.type === 'column' && (props.block.children?.length ?? 0) > 2 && props.block.children?.every(child => ['icon-box', 'jkit_icon_box'].includes(child.type)))
 const alphabet = computed(() => props.block.type === 'row' && (props.block.children?.length ?? 0) > 10 && props.block.children?.every(child => child.type === 'column'))
+const postTitle = (index: number) => props.block.text?.split('\n').filter(line => line && line !== 'Leer más')[index * 2] ?? ''
+const postHref = (index: number) => props.block.links?.find(link => link.text.trim().split('\n')[0] === postTitle(index))?.href ?? '#'
 </script>
 
 <template>
@@ -18,8 +20,8 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
     <LayoutBlock v-for="(child, index) in block.children" :key="index" :block="child" :level="level + 1" />
   </div>
   <div v-else-if="['heading', 'elementskit-heading', 'jkit_heading', 'jkit_post_title'].includes(block.type)" class="widget-heading">
-    <h2 v-if="lines[0]">{{ lines[0] }}</h2>
-    <p v-for="(line, index) in lines.slice(1)" :key="index" class="widget-subtitle">{{ line }}</p>
+    <h2 v-if="lines[0]">{{ block.type === 'heading' ? lines.join(' ') : lines[0] }}</h2>
+    <p v-for="(line, index) in block.type === 'heading' ? [] : lines.slice(1)" :key="index" class="widget-subtitle">{{ line }}</p>
   </div>
   <div v-else-if="['button', 'jkit_button'].includes(block.type)" class="widget-action">
     <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href" class="action-link">{{ link.text.trim() || lines[0] }}</NuxtLink>
@@ -30,9 +32,9 @@ const alphabet = computed(() => props.block.type === 'row' && (props.block.child
   <div v-else-if="block.type === 'bdt-iframe' && block.iframe" class="widget-iframe"><iframe :src="block.iframe" :title="lines[0] || 'Aplicación de pacientes'" class="patient-frame" loading="lazy" /></div>
   <ContactForm v-else-if="block.type === 'metform'" />
   <div v-else-if="block.type === 'jkit_post_block'" class="widget-post-grid">
-    <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="block.links?.[index]?.href && safeLink(block.links[index].href) ? block.links[index].href : '#'" class="widget-post-card">
+    <NuxtLink v-for="(image, index) in block.images" :key="image.src + index" :to="postHref(index)" class="widget-post-card">
       <img :src="image.src" :alt="image.alt" loading="lazy">
-      <h3>{{ block.links?.find(link => link.href === block.links?.[index]?.href)?.text.trim().split('\n')[0] || image.alt }}</h3>
+      <h3>{{ postTitle(index) || image.alt }}</h3>
     </NuxtLink>
   </div>
   <div v-else-if="block.type === 'shortcode'" class="widget-post-grid">

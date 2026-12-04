@@ -3,13 +3,13 @@
 - URL: /nosotros/responsabilidad-social-empresarial-rse/
 - Verdict: **major diffs** (provisional; section-by-section visual review pending)
 - Capture: /root/import/site/responsabilidad-social-empresarial-rse.html
-- Content checklist: **0/1** extracted headings/text blocks appear in rendered main.
+- Content checklist: **1/1** extracted headings/text blocks appear in rendered main.
 - Images: 5 local referenced images.
 - Links extracted: 5. Interactive destinations need manual review.
 
 ## Checklist
 
-- [ ] Revistas RSE
+- [x] Revistas RSE
 
 ## Visual comparison
 
@@ -21,6 +21,4 @@
 
 **Open visual review:** compare screenshots section by section with the source captures. The verdict remains major diffs until a reviewer checks section composition at 375, 768 and 1440; matching dimensions or content do not prove visual equivalence.
 
-**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms removed.
-
-**Missing content items:** 1 (see unchecked checklist).
+**Deliberate changes:** contact submissions disabled pending later adapter; documented horizontal overflow corrected; WordPress-dependent scripts/forms and WooCommerce-only “Related products” heading removed.

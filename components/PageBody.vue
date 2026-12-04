@@ -7,6 +7,7 @@ defineProps<{ page: Page }>()
 
 <template>
   <div class="page-body" :class="{ 'page-home': page.path === '/', 'page-article': page.kind === 'post' }">
+    <div v-if="page.layout?.length && page.layout.every(block => block.children?.every(child => child.type === 'shortcode'))" class="page-content"><h1>{{ page.sections.find(section => section.heading)?.heading }}</h1></div>
     <div v-if="page.layout?.length" class="source-layout">
       <LayoutBlock v-for="(block, index) in page.layout" :key="index" :block="block" :level="0" />
     </div>
