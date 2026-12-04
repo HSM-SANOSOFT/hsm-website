@@ -1,0 +1,152 @@
+{
+  "path": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+  "name": "DR. BAÑO GUILLERMO",
+  "specialties": [
+    "NEUROCIRUGÍA"
+  ],
+  "portrait": "/media/2024/08/Staff-Medico.webp",
+  "details": [
+    {
+      "label": "DR. BAÑO GUILLERMO",
+      "value": ""
+    },
+    {
+      "label": "Ubicacion de práctica",
+      "value": "Hospital Santamaria\nLorenzo de Garaycoa 3209, Guayaquil, EC\n098 089 2296\n04 2404650"
+    },
+    {
+      "label": "Especialistas Similares:",
+      "value": ""
+    },
+    {
+      "label": "Related products",
+      "value": ""
+    },
+    {
+      "label": "VALAREZO ALBERTO",
+      "value": "VALAREZO ALBERTO Read more"
+    },
+    {
+      "label": "DR. VELASQUEZ JAIME",
+      "value": "DR. VELASQUEZ JAIME Read more"
+    },
+    {
+      "label": "DR. NAVARRETE OSCAR",
+      "value": "DR. NAVARRETE OSCAR Read more"
+    },
+    {
+      "label": "¿Necesitas asistencia?",
+      "value": "Envía una solicitud de asistencia financiera."
+    },
+    {
+      "label": "Consejero financiero",
+      "value": "Discute las opciones que mejor se adapten a tus necesidades."
+    },
+    {
+      "label": "Paga tu factura",
+      "value": "Realiza un pago por teléfono, correo, en persona o en línea."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "DR. BAÑO GUILLERMO",
+      "text": ""
+    },
+    {
+      "heading": "Ubicacion de práctica",
+      "text": "Hospital Santamaria\nLorenzo de Garaycoa 3209, Guayaquil, EC\n098 089 2296\n04 2404650"
+    },
+    {
+      "heading": "Especialistas Similares:",
+      "text": ""
+    },
+    {
+      "heading": "Related products",
+      "text": ""
+    },
+    {
+      "heading": "VALAREZO ALBERTO",
+      "text": "VALAREZO ALBERTO Read more"
+    },
+    {
+      "heading": "DR. VELASQUEZ JAIME",
+      "text": "DR. VELASQUEZ JAIME Read more"
+    },
+    {
+      "heading": "DR. NAVARRETE OSCAR",
+      "text": "DR. NAVARRETE OSCAR Read more"
+    },
+    {
+      "heading": "¿Necesitas asistencia?",
+      "text": "Envía una solicitud de asistencia financiera."
+    },
+    {
+      "heading": "Consejero financiero",
+      "text": "Discute las opciones que mejor se adapten a tus necesidades."
+    },
+    {
+      "heading": "Paga tu factura",
+      "text": "Realiza un pago por teléfono, correo, en persona o en línea."
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/08/Staff-Medico.webp",
+      "alt": "DR. BAÑO GUILLERMO"
+    },
+    {
+      "src": "/media/2024/08/valare.webp",
+      "alt": "VALAREZO ALBERTO"
+    },
+    {
+      "src": "/media/2024/08/26.webp",
+      "alt": "DR. VELASQUEZ JAIME"
+    },
+    {
+      "src": "/media/2024/08/25.webp",
+      "alt": "DR. NAVARRETE OSCAR"
+    }
+  ],
+  "links": [
+    {
+      "href": "/product-category/medicos/neurocirugia/",
+      "text": "NEUROCIRUGÍA"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Solicite una cita"
+    },
+    {
+      "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+      "text": "Lorenzo de Garaycoa 3209, Guayaquil, EC"
+    },
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+      "text": "098 089 2296"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/",
+      "text": "VALAREZO ALBERTO"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/",
+      "text": "Read more"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-jaime-velasquez/",
+      "text": "DR. VELASQUEZ JAIME"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-jaime-velasquez/",
+      "text": "Read more"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/",
+      "text": "DR. NAVARRETE OSCAR"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/",
+      "text": "Read more"
+    }
+  ]
+}
