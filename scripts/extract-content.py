@@ -127,8 +127,10 @@ class Extractor(HTMLParser):
 
     def handle_data(self, data):
         if self.selected and not self.skip:
-            for _, chunks in self.tag_stack:
-                chunks.append(data)
+            if self.tag_stack:
+                # Only the innermost text block owns this text. Otherwise a
+                # parent <li> receives all nested <li> text and emits it twice.
+                self.tag_stack[-1][1].append(data)
             if self.link:
                 self.link[1].append(data)
 

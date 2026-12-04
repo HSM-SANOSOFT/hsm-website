@@ -20,6 +20,11 @@ describe('offline publishing', () => {
     expect(doctors.filter(item => item.sections?.length).length).toBeGreaterThanOrEqual(30)
     expect(pages.find(item => item.path === '/')?.sections?.[0]?.heading).toContain('Liderando la Atención Médica')
     expect(pages.filter(item => item.iframe).length).toBe(4)
+    const policy = pages.find(item => item.path === '/lopd-2/')!
+    const policyLines = policy.sections!.flatMap(section => section.text?.split('\n') ?? [])
+    expect(policyLines).toContain('RUC: 0992248556001')
+    expect(policyLines.some(line => line.includes('Nombre del responsable: CLINICA SANTAMARIA CLISANTA S.A.RUC:'))).toBe(false)
+    expect(policyLines.some((line, index) => index > 0 && line === policyLines[index - 1])).toBe(false)
   })
 
   it('keeps media local and never publishes scripts, forms or WordPress form destinations', () => {
