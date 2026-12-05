@@ -58,3 +58,5 @@
 - **Verdict: major diffs.** Pixelmatch: 375 **30.98%**, 768 **3.81%**, 1440 **7.18%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 The live MetForm wrapper is empty in these captures. Nuxt deliberately presents the local form to visitors instead of hiding it for a better screenshot; submissions return an unavailable message and never forward or store patient/contact data. This visible form causes the largest mobile height difference.
+
+- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Excluding the entire form section from both pages and re-aligning the following content yields 375 **21.83%**, 768 **21.69%**, 1440 **30.24%**. Unmasked scores above remain the page-level verdict.
