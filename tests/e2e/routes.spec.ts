@@ -89,6 +89,8 @@ test('doctor profile associates portrait with the detailed specialty and practic
   await expect(page.getByRole('heading', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
   await expect(page.getByRole('img', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Ubicacion de práctica' })).toBeVisible()
+  await expect(page.locator('.related-doctors a')).toHaveCount(2)
+  await expect(page.locator('.related-doctors img').first()).toHaveAttribute('alt', 'DRA. CARRASCO TANIA')
 })
 
 test('doctor directory filters by specialty, including profiles in two categories', async ({ page }) => {
