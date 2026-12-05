@@ -163,3 +163,11 @@ test('promotions render their complete source text alongside each promotional im
   await expect(first).toContainText('Manga gástrica desde $3.890')
   await expect(first.locator('img')).toHaveAttribute('src', /BARIATRICA-AGOSTO-2026/)
 })
+
+test('about-page FAQ answers stay collapsed until clicked', async ({ page }) => {
+  await page.goto('/nosotros/')
+  const faq = page.locator('.elementor-298 .jkit-accordion')
+  await expect(faq.locator('.card-expand').first()).toBeHidden()
+  await faq.locator('.card-header-button').first().click()
+  await expect(faq.locator('.card-expand').first()).toBeVisible()
+})

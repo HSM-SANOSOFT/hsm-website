@@ -7,9 +7,9 @@
     "verdict": "major diffs"
   },
   {
-    "375": 33.49,
-    "768": 14.98,
-    "1440": 16.97,
+    "375": 17.5,
+    "768": 7.59,
+    "1440": 9.02,
     "slug": "nosotros",
     "verdict": "major diffs"
   },
@@ -21,9 +21,9 @@
     "verdict": "matches"
   },
   {
-    "375": 24.03,
-    "768": 11.17,
-    "1440": 13.93,
+    "375": 27.58,
+    "768": 12.6,
+    "1440": 16.82,
     "slug": "cirugia-bariatrica",
     "verdict": "major diffs"
   },

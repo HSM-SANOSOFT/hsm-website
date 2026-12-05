@@ -1,7 +1,7 @@
 # Cirugia Bariatrica - Hospital Santamaria
 
 - URL: /servicios/cirugia-bariatrica/
-- Verdict: **major diffs** (pixelmatch 375: 24.03%, 768: 11.17%, 1440: 13.93%; threshold 0.1)
+- Verdict: **major diffs** (pixelmatch 375: 27.58%, 768: 12.6%, 1440: 16.82%; threshold 0.1)
 - Capture: /root/import/site/cirugia-bariatrica.html
 - Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -84,8 +84,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10831 | 375×18356 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×6930 | 768×10911 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×7117 | 1440×13017 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×10831 | 477×8070 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×6930 | 768×5241 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×7117 | 1440×5237 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **24.03%**, 768 **11.17%**, 1440 **13.93%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: major diffs.** Pixelmatch: 375 **27.58%**, 768 **12.6%**, 1440 **16.82%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
