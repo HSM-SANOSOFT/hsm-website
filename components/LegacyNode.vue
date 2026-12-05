@@ -6,6 +6,7 @@ const props = defineProps<{ node: LegacyNode | string; doctors?: import('../doma
 const element = computed(() => typeof props.node === 'string' ? null : props.node)
 const className = computed(() => element.value?.attrs.class ?? '')
 const isForm = computed(() => element.value?.attrs['data-id'] === '480437f4' && className.value.includes('elementor-widget-metform'))
+const isBmi = computed(() => element.value?.attrs['data-id'] === '78593aa' && className.value.includes('elementor-widget-metform'))
 const isSearch = computed(() => className.value === 'shopengine-advanced-search')
 const isAccordion = computed(() => className.value.includes('jkit-accordion'))
 const attributes = computed(() => {
@@ -24,6 +25,7 @@ const attributes = computed(() => {
 <template>
   <template v-if="typeof node === 'string'">{{ node }}</template>
   <ContactForm v-else-if="isForm" />
+  <LegacyBmiCalculator v-else-if="isBmi" />
   <LegacyDoctorSearch v-else-if="isSearch" :doctors="doctors ?? []" />
   <LegacyAccordion v-else-if="isAccordion" :node="element!" />
   <component :is="element!.tag" v-else v-bind="attributes">

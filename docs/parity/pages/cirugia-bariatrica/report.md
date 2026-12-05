@@ -1,7 +1,7 @@
 # Cirugia Bariatrica - Hospital Santamaria
 
 - URL: /servicios/cirugia-bariatrica/
-- Verdict: **major diffs** (pixelmatch 375: 11.41%, 768: 7.46%, 1440: 6.87%; threshold 0.1)
+- Verdict: **major diffs** (pixelmatch 375: 11.2%, 768: 7.46%, 1440: 7.32%; threshold 0.1)
 - Capture: /root/import/site/cirugia-bariatrica.html
 - Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -84,10 +84,10 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10831 | 375×10788 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
+| 375 | 375×10831 | 375×10814 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
 | 768 | 768×6930 | 768×6887 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×7117 | 1440×7074 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **11.41%**, 768 **7.46%**, 1440 **6.87%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: major diffs.** Pixelmatch: 375 **11.2%**, 768 **7.46%**, 1440 **7.32%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-The saved DOM now includes all 18 FAQ rows (a malformed source `<p />` previously nested 17 of them in the first answer). The responsive Vue accordion wraps questions, but the original icon and spacing still differ. The MetForm widget here is a BMI calculator, **not** the contact form: its original WordPress implementation is deliberately inactive; a safe calculator replacement remains open.
+The saved DOM includes all 18 FAQ rows. The Vue accordion wraps questions; its icon/spacing still differ from the live widget. The original MetForm wrapper for the BMI calculator is empty in the live capture. Nuxt intentionally provides a visible client-only calculator (altura cm, peso kg → IMC), without storage or network submission.

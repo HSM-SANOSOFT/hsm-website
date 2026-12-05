@@ -40,3 +40,19 @@ test('bariatric calculator never presents the unrelated contact form', async ({ 
   await expect(page.locator('.elementor-widget-metform .contact-form')).toHaveCount(0)
   await expect(page.getByLabel('Documento de Identidad')).toHaveCount(0)
 })
+
+test('BMI calculator works locally without submitting a request', async ({ page }) => {
+  const posts: string[] = []
+  page.on('request', request => { if (request.method() === 'POST') posts.push(request.url()) })
+  await page.goto('/servicios/cirugia-bariatrica/')
+  await page.waitForLoadState('networkidle')
+  const calculator = page.locator('.elementor-element-78593aa')
+  await calculator.getByRole('spinbutton', { name: 'Altura (cm)' }).fill('170')
+  await calculator.getByRole('spinbutton', { name: 'Peso (kg)' }).fill('70')
+  await calculator.getByRole('button', { name: 'Calcula tu IMC' }).click()
+  await expect(calculator.getByRole('status')).toContainText('24.2')
+  await calculator.getByRole('spinbutton', { name: 'Altura (cm)' }).fill('0')
+  await calculator.getByRole('button', { name: 'Calcula tu IMC' }).click()
+  await expect(calculator.getByRole('status')).toContainText('altura')
+  expect(posts).toHaveLength(0)
+})
