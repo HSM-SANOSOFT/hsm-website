@@ -77,6 +77,15 @@ test('home uses the saved Elementor node tree with locally hosted CSS and media'
   expect(remoteResources).toBe(0)
 })
 
+test('home carousel band maintains source height and positions following sections', async ({ page }) => {
+  for (const [width, bandHeight] of [[375, 155], [768, 250], [1440, 317]]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/')
+    const band = page.locator('main .elementor-182 > .e-con[data-id="48f9f088"]')
+    expect(Math.round((await band.boundingBox())!.height), `${width}px`).toBe(bandHeight)
+  }
+})
+
 test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {
   await page.goto('/')
   await expect(page.locator('.legacy-site-header a', { hasText: 'Autoadmision' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/autoadmision/')
