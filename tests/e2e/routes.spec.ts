@@ -85,6 +85,7 @@ test('doctor directory filters by specialty, including profiles in two categorie
 })
 
 test('patient application frames retain the exact source destinations', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
   const destinations = [
     ['/guia-al-paciente-y-visitante/autoadmision/', 'https://hospitalsm.org/sanosoft/has/adm%20admision/autoadmision//'],
     ['/guia-al-paciente-y-visitante/resultados/', 'https://hospitalsm.org/sanosoft/his/LABORATORIO/Resultados_Examenes/#no-back-button'],
@@ -94,6 +95,11 @@ test('patient application frames retain the exact source destinations', async ({
     await page.goto(path)
     await expect(page.locator('main iframe')).toHaveAttribute('src', src)
     await expect(page.locator('main iframe')).toHaveCount(1)
+    if (path.includes('autoadmision')) {
+      const rect = await page.locator('main iframe').boundingBox()
+      expect(rect?.height).toBeGreaterThanOrEqual(890)
+      expect(rect?.width).toBeGreaterThan(1300)
+    }
   }
 })
 

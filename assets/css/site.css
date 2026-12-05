@@ -155,6 +155,8 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
 .footer-bottom a { color: white; font-weight: 700; }
 @media (max-width: 800px) { .footer-cta { flex-wrap: wrap; } .footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 @media (max-width: 430px) { .footer-inner { grid-template-columns: 1fr; } }
+.widget-iframe .patient-frame { display: block; width: 100%; min-height: 900px; }
+.source-layout:has(.widget-iframe) > .layout-top { padding-inline: 3.6%; }
 .layout-alphabet { gap: 35px; }
 .layout-alphabet > .layout-column { border: 1px solid var(--blue); padding: 16px; min-height: 180px; }
 .layout-alphabet > .layout-column > .widget-heading h2 { display: inline-block; color: white; background: var(--blue); font-size: 1.25rem; padding: 4px 12px; margin: 0 0 8px; }
