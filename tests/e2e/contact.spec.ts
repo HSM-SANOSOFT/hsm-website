@@ -56,3 +56,16 @@ test('BMI calculator works locally without submitting a request', async ({ page 
   await expect(calculator.getByRole('status')).toContainText('altura')
   expect(posts).toHaveLength(0)
 })
+
+test('contact keeps the source map area without navigating to Google Maps', async ({ page }) => {
+  const mapRequests: string[] = []
+  page.on('request', request => { if (request.url().includes('maps.google.com')) mapRequests.push(request.url()) })
+  for (const width of [375, 768, 1440]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/contactanos/')
+    const map = page.locator('.elementor-490 [data-id="64ac3f4b"]')
+    expect(Math.round((await map.boundingBox())!.height)).toBe(405)
+    await expect(map).toHaveAttribute('role', 'img')
+  }
+  expect(mapRequests).toHaveLength(0)
+})

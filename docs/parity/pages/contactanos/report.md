@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **major diffs** (pixelmatch 375: 30.98%, 768: 3.81%, 1440: 7.18%; threshold 0.1)
+- Verdict: **major diffs** (pixelmatch 375: 37.52%, 768: 16.34%, 1440: 15.88%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -51,12 +51,10 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4432 | 375×5178 | [Live baseline](/root/import/screens-live/contactanos-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3096 | 768×3072 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3414 | 1440×3304 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×4432 | 375×5583 | [Live baseline](/root/import/screens-live/contactanos-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3096 | 768×3477 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3414 | 1440×3709 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **30.98%**, 768 **3.81%**, 1440 **7.18%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: major diffs.** Pixelmatch: 375 **37.52%**, 768 **16.34%**, 1440 **15.88%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-The live MetForm wrapper is empty in these captures. Nuxt deliberately presents the local form to visitors instead of hiding it for a better screenshot; submissions return an unavailable message and never forward or store patient/contact data. This visible form causes the largest mobile height difference.
-
-- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Excluding the entire form section from both pages and re-aligning the following content yields 375 **21.83%**, 768 **21.69%**, 1440 **30.24%**. Unmasked scores above remain the page-level verdict.
+- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Masking only the local form's inner area and aligning the info card and following section yields 375 **6.18%**, 768 **0.77%**, 1440 **0.44%**. The raw scores above include the intentional form and remain published.
