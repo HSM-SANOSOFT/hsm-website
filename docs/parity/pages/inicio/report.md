@@ -68,8 +68,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10710 | 375×13750 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
-| 768 | 862×4914 | 768×8540 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6431 | 1440×6633 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×10710 | 375×10895 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
+| 768 | 862×4914 | 768×4976 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×6431 | 1440×6542 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** The insurer carousel, service tiles, testimonials and news imagery/typography still differ; tablet layout is substantially taller.

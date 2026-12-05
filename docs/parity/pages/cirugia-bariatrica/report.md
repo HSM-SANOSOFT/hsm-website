@@ -84,8 +84,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10831 | 375×10878 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×6930 | 768×8710 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×7117 | 1440×7205 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×10831 | 375×18356 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×6930 | 768×10911 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×7117 | 1440×13017 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** The sidebar renders as an oversized background and the FAQ/treatment content differs in layout and vertical rhythm.

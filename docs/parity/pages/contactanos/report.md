@@ -51,8 +51,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4432 | 375×6384 | [Live baseline](/root/import/screens-live/contactanos-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3096 | 768×3851 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3414 | 1440×3340 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×4432 | 375×5178 | [Live baseline](/root/import/screens-live/contactanos-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3096 | 768×3072 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3414 | 1440×3304 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Hero is similar but service cards, contact information sidebar and active form differ in scale and placement; submit intentionally unavailable.

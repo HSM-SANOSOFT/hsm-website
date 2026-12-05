@@ -43,8 +43,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5202 | 375×5774 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×2738 | 768×3776 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3210 | 1440×3435 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×5202 | 375×5202 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×2738 | 768×2738 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3210 | 1440×3210 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Images and text exist, but the guide hero, visit-time panel and patient resource cards differ in proportions.

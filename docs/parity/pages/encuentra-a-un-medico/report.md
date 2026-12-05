@@ -30,8 +30,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×9000 | 375×9598 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-375.png) · [Nuxt](new-375.png) |
-| 768 | 1623×11200 | 768×5379 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×2705 | 1440×2453 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×9000 | 375×10989 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-375.png) · [Nuxt](new-375.png) |
+| 768 | 1623×11200 | 768×12208 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×2705 | 1440×12434 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Doctor order now matches, but search/filter controls, portrait scale and footer spacing still differ; source tablet overflows.

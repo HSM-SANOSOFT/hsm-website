@@ -30,8 +30,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×2614 | 375×2550 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×1655 | 768×2095 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×1843 | 1440×1685 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×2614 | 375×2614 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×1655 | 768×1655 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×1843 | 1440×1843 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** External iframe URL is preserved, but header/footer and responsive framing still differ; embedded app is intentionally not inspected.

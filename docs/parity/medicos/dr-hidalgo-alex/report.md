@@ -54,8 +54,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4842 | 375×3836 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3042 | 768×2866 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3495 | 1440×2579 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×4842 | 1928×10971 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3042 | 1928×8250 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3495 | 1928×8746 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Profile portrait appears in the hero instead of the source blank hero; related-doctor carousel and help cards differ.

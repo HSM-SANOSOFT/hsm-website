@@ -86,8 +86,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7857 | 375×7736 | [Live baseline](/root/import/screens-live/servicios-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3786 | 768×4565 | [Live baseline](/root/import/screens-live/servicios-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3979 | 1440×3875 | [Live baseline](/root/import/screens-live/servicios-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×7857 | 375×7857 | [Live baseline](/root/import/screens-live/servicios-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3786 | 768×3786 | [Live baseline](/root/import/screens-live/servicios-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3979 | 1440×3979 | [Live baseline](/root/import/screens-live/servicios-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Certification row and A–Z cards differ in image/icon scale, typography and spacing at desktop; tablet height still differs.

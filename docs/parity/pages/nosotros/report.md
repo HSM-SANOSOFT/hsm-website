@@ -76,8 +76,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5989 | 375×8269 | [Live baseline](/root/import/screens-live/nosotros-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×4649 | 768×6646 | [Live baseline](/root/import/screens-live/nosotros-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6461 | 1440×7041 | [Live baseline](/root/import/screens-live/nosotros-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×5989 | 375×6871 | [Live baseline](/root/import/screens-live/nosotros-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×4649 | 768×5216 | [Live baseline](/root/import/screens-live/nosotros-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×6461 | 1440×7311 | [Live baseline](/root/import/screens-live/nosotros-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Hero imagery matches, but metrics, doctor carousel, FAQ and team cards differ in size, spacing and composition.

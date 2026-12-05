@@ -31,6 +31,6 @@ test('contact help options precede the form and its page contact information', a
   await expect(page.getByRole('heading', { name: 'Directorio telefónico' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Información' })).toBeVisible()
   await expect(page.locator('.contact-form')).toBeVisible()
-  const formPanel = page.locator('.source-layout .layout-panel', { has: page.getByRole('heading', { name: 'Contáctenos', exact: true }) }).last()
+  const formPanel = page.locator('.elementor-490 .e-con', { has: page.getByRole('heading', { name: 'Contáctenos', exact: true }) }).last()
   await expect(formPanel.locator('.contact-form')).toBeVisible()
 })

@@ -32,8 +32,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×6961 | 375×2277 | [Live baseline](/root/import/screens-live/convenios-seguros-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3629 | 768×1649 | [Live baseline](/root/import/screens-live/convenios-seguros-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3020 | 1440×1403 | [Live baseline](/root/import/screens-live/convenios-seguros-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×6961 | 375×6961 | [Live baseline](/root/import/screens-live/convenios-seguros-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3629 | 768×3629 | [Live baseline](/root/import/screens-live/convenios-seguros-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3020 | 1440×3020 | [Live baseline](/root/import/screens-live/convenios-seguros-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Hero placement and insurer logo grid are differently sized and spaced.

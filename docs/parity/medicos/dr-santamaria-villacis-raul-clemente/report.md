@@ -75,8 +75,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 375×7143 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×4911 | 768×5359 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×5656 | 1440×4297 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×7408 | 1928×11122 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×4911 | 1928×10896 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×5656 | 1928×9586 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Biography, portrait, related-doctor carousel and help-card sections differ substantially in composition.

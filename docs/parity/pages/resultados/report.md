@@ -30,8 +30,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×2504 | 375×2400 | [Live baseline](/root/import/screens-live/resultados-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×1550 | 768×1945 | [Live baseline](/root/import/screens-live/resultados-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×1680 | 1440×1535 | [Live baseline](/root/import/screens-live/resultados-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×2504 | 375×2504 | [Live baseline](/root/import/screens-live/resultados-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×1550 | 768×1550 | [Live baseline](/root/import/screens-live/resultados-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×1680 | 1440×1680 | [Live baseline](/root/import/screens-live/resultados-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** External iframe URL is preserved, but header/footer and responsive framing still differ; embedded app is intentionally not inspected.
