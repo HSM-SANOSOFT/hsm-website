@@ -44,10 +44,19 @@ test('home associates source headings with their own image panels and action lin
 
 test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Autoadmision' })).toBeVisible()
-  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Resultados' })).toBeVisible()
+  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Autoadmision' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/autoadmision/')
+  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Resultados' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/resultados/')
   await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Atención al Paciente' })).toBeVisible()
   await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Políticas' })).toBeVisible()
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.reload()
+  const metrics = await page.evaluate(() => ({ header: Math.round(document.querySelector('.site-header')!.getBoundingClientRect().height), logoX: Math.round(document.querySelector('.site-logo')!.getBoundingClientRect().x), logoWidth: Math.round(document.querySelector('.site-logo')!.getBoundingClientRect().width) }))
+  expect(metrics.header).toBeGreaterThan(145)
+  expect(metrics.logoX).toBeLessThan(35)
+  expect(metrics.logoWidth).toBeGreaterThan(220)
+  const footer = await page.evaluate(() => ({ band: document.querySelector('.footer-cta')?.getBoundingClientRect().height ?? 0, columns: document.querySelector('.footer-inner')?.getBoundingClientRect().height ?? 0 }))
+  expect(footer.band).toBeGreaterThan(120)
+  expect(footer.columns).toBeLessThan(390)
 })
 
 test('service directory preserves the A–Z grouping and bariatric page FAQ', async ({ page }) => {

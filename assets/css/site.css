@@ -128,3 +128,30 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
 @media (max-width: 430px) { .layout-cards { grid-template-columns: 1fr; } }
 @media (max-width: 430px) { .layout-alphabet { grid-template-columns: 1fr; } }
 @media (max-width: 430px) { .widget-post-grid { grid-template-columns: 1fr; } }
+/* Shared source chrome: a taller utility strip, left-aligned large logo,
+   and the main navigation below it (not alongside the logo). */
+@media (min-width: 801px) {
+  .site-topline { min-height: 48px; padding-inline: 16px; }
+  .site-topline nav:first-child > a { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; }
+  .site-topline nav:first-child:focus-within > a, .site-topline nav:first-child:hover > a { position: static; width: auto; height: auto; margin: 0; overflow: visible; clip-path: none; }
+  .site-topline nav:first-child > span { font-size: .92rem; font-weight: 600; text-transform: uppercase; }
+  .header-inner { max-width: none; min-height: 125px; padding: 8px 16px 12px; display: flex; flex-direction: column; align-items: stretch; gap: 0; }
+  .header-inner > a { align-self: flex-start; }
+  .site-logo { width: 260px; }
+  .header-inner nav { justify-content: space-around; width: 100%; }
+  .header-inner nav a { text-transform: uppercase; color: var(--blue); font-size: 1rem; font-weight: 600; }
+}
+.footer-cta { min-height: 175px; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 22px max(30px, calc((100vw - 1320px)/2)); color: var(--blue); }
+.footer-cta h2 { font-size: 1.4rem; margin: 0 0 10px; }
+.footer-cta p { margin: 0; color: var(--text); }
+.footer-cta > a { white-space: nowrap; background: var(--blue); color: white; text-decoration: none; padding: 8px 14px; }
+.footer-cta img { width: 100px; max-height: 105px; object-fit: contain; }
+.site-footer { padding: 50px max(20px, calc((100vw - 1320px) / 2)) 16px; }
+.footer-inner { max-width: none; grid-template-columns: repeat(5, minmax(0, 1fr)); gap: 25px; }
+.footer-inner nav a { text-decoration: none; }
+.footer-shortcuts a { display: block; padding: 18px; border: 1px solid #ffffff55; text-decoration: none; margin-bottom: 15px; }
+.footer-bottom { display: flex; align-items: center; justify-content: space-between; margin-top: 26px; }
+.footer-bottom > div { display: flex; gap: 14px; }
+.footer-bottom a { color: white; font-weight: 700; }
+@media (max-width: 800px) { .footer-cta { flex-wrap: wrap; } .footer-inner { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 430px) { .footer-inner { grid-template-columns: 1fr; } }
