@@ -1,0 +1,9 @@
+.git
+.nuxt
+.output
+node_modules
+.superpowers
+docs/parity/**/new-*.png
+test-results
+playwright-report
+scripts/__pycache__

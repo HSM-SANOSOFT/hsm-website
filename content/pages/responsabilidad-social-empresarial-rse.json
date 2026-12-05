@@ -1,0 +1,407 @@
+{
+  "path": "/nosotros/responsabilidad-social-empresarial-rse/",
+  "title": "RSE - Hospital Santamaria",
+  "description": "Descubre cómo el Hospital Santamaria en Guayaquil promueve la Responsabilidad Social Empresarial (RSE) a través de proyectos que benefician a la comunidad y el medio ambiente.",
+  "sections": [
+    {
+      "heading": "Revistas RSE",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/07/RSE-2016-pdf.jpg",
+      "alt": "thumbnail of RSE 2016"
+    },
+    {
+      "src": "/media/2024/07/RSE-2017-pdf.jpg",
+      "alt": "thumbnail of RSE 2017"
+    },
+    {
+      "src": "/media/2024/07/RSE-2018-pdf.jpg",
+      "alt": "thumbnail of RSE 2018"
+    },
+    {
+      "src": "/media/2024/07/RSE-2021-pdf.jpg",
+      "alt": "thumbnail of RSE 2021"
+    },
+    {
+      "src": "/media/2024/07/RSE-2023-pdf.jpg",
+      "alt": "thumbnail of RSE 2023"
+    }
+  ],
+  "links": [
+    {
+      "href": "/media/2024/07/RSE-2016.pdf",
+      "text": "RSE 2016"
+    },
+    {
+      "href": "/media/2024/07/RSE-2017.pdf",
+      "text": "RSE 2017"
+    },
+    {
+      "href": "/media/2024/07/RSE-2018.pdf",
+      "text": "RSE 2018"
+    },
+    {
+      "href": "/media/2024/07/RSE-2021.pdf",
+      "text": "RSE 2021"
+    },
+    {
+      "href": "/media/2024/07/RSE-2023.pdf",
+      "text": "RSE 2023"
+    }
+  ],
+  "iframe": null,
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "shortcode",
+          "text": "Revistas RSE\nImage\nTitle\nRSE 2016\nRSE 2017\nRSE 2018\nRSE 2021\nRSE 2023",
+          "images": [
+            {
+              "src": "/media/2024/07/RSE-2016-pdf.jpg",
+              "alt": "thumbnail of RSE 2016"
+            },
+            {
+              "src": "/media/2024/07/RSE-2017-pdf.jpg",
+              "alt": "thumbnail of RSE 2017"
+            },
+            {
+              "src": "/media/2024/07/RSE-2018-pdf.jpg",
+              "alt": "thumbnail of RSE 2018"
+            },
+            {
+              "src": "/media/2024/07/RSE-2021-pdf.jpg",
+              "alt": "thumbnail of RSE 2021"
+            },
+            {
+              "src": "/media/2024/07/RSE-2023-pdf.jpg",
+              "alt": "thumbnail of RSE 2023"
+            }
+          ],
+          "links": [
+            {
+              "href": "/media/2024/07/RSE-2016.pdf",
+              "text": "RSE 2016\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/RSE-2017.pdf",
+              "text": "RSE 2017\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/RSE-2018.pdf",
+              "text": "RSE 2018\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/RSE-2021.pdf",
+              "text": "RSE 2021\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/RSE-2023.pdf",
+              "text": "RSE 2023\n\t\t\t\n\t\t\t\n\t\t\t\t\t \n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\n\n\n\t\t\t\t\t\t\n\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-1047",
+      "data-elementor-id": "1047",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-0c84f49 e-con-full e-flex e-con e-parent",
+          "data-id": "0c84f49",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-d406c8b elementor-widget elementor-widget-shortcode",
+              "data-id": "d406c8b",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-shortcode"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "cf-app",
+                          "id": "cf-app"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "cf-main"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "cf-container"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h1",
+                                    "attrs": {
+                                      "class": "cf-title"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": ""
+                                        },
+                                        "children": []
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Revistas RSE"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "cf-table-my-wrap"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Image"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Title"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of RSE 2016",
+                                              "src": "/media/2024/07/RSE-2016-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/RSE-2016.pdf"
+                                            },
+                                            "children": [
+                                              "RSE 2016"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of RSE 2017",
+                                              "src": "/media/2024/07/RSE-2017-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/RSE-2017.pdf"
+                                            },
+                                            "children": [
+                                              "RSE 2017"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of RSE 2018",
+                                              "src": "/media/2024/07/RSE-2018-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/RSE-2018.pdf"
+                                            },
+                                            "children": [
+                                              "RSE 2018"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of RSE 2021",
+                                              "src": "/media/2024/07/RSE-2021-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/RSE-2021.pdf"
+                                            },
+                                            "children": [
+                                              "RSE 2021"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of RSE 2023",
+                                              "src": "/media/2024/07/RSE-2023-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/RSE-2023.pdf"
+                                            },
+                                            "children": [
+                                              "RSE 2023"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-1047.css"
+  ]
+}

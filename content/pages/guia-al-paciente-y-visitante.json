@@ -1,0 +1,1853 @@
+{
+  "path": "/guia-al-paciente-y-visitante/",
+  "title": "Guia al paciente y visitante - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "inicio\nPaciente y visitante"
+    },
+    {
+      "heading": "Guía para Pacientes y Visitantes",
+      "text": ""
+    },
+    {
+      "heading": "Bienvenido alHospital Santamaria",
+      "text": "El ingreso de pacientes para consulta externa es por Lorenzo de Garaycoa 3208 y San Martín. El ingreso de emergencia es por Rumichaca y San Martín. Si usted cuenta con algún seguro privado, favor mencionarlo a la asesora para brindarle la información respectiva. Recuerde presentar la tarjeta de identificación del seguro que posee. Si usted tiene una Orden de Derivación del IESS, ISSFA, ISSPOL o MSP, la admisión es anticipadamente vía WhatsApp."
+    },
+    {
+      "heading": "Horarios de visita",
+      "text": ""
+    },
+    {
+      "heading": "En Piso",
+      "text": "De 8h00 a 19h00"
+    },
+    {
+      "heading": "En UCI",
+      "text": "De 13h00 a 13h30"
+    },
+    {
+      "heading": "Recursos para pacientes",
+      "text": ""
+    },
+    {
+      "heading": "Preguntas frecuentes",
+      "text": ""
+    },
+    {
+      "heading": "Departamentos de emergencia",
+      "text": ""
+    },
+    {
+      "heading": "Quejas y comentarios",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2025/01/Mision-2.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Foto-del-hospital-en-pacientes-actualizar.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2026/09/20260701_171032-2.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Recursos-para-pacientess.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2026/09/20260702_155502-scaled.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Departamento-de-emergencia.webp",
+      "alt": ""
+    },
+    {
+      "src": "/media/2025/02/Quejas-y-comentarios-en-pacientes.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+      "text": "Mapas y Direcciones"
+    }
+  ],
+  "iframe": null,
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "icon-list",
+              "text": "inicio\nPaciente y visitante",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "heading",
+              "text": "Guía para Pacientes y Visitantes",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "button",
+              "text": "Mapas y Direcciones",
+              "images": [],
+              "links": [
+                {
+                  "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+                  "text": "\n\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\tMapas y Direcciones\n\t\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t"
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/01/Mision-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "3em",
+      "paddingBottom": "3em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_heading",
+              "text": "Bienvenido alHospital Santamaria",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "text-editor",
+              "text": "El ingreso de pacientes para consulta externa es por Lorenzo de Garaycoa 3208 y San Martín. El ingreso de emergencia es por Rumichaca y San Martín.\nSi usted cuenta con algún seguro privado, favor mencionarlo a la asesora para brindarle la información respectiva. Recuerde presentar la tarjeta de identificación del seguro que posee.\nSi usted tiene una Orden de Derivación del IESS, ISSFA, ISSPOL o MSP, la admisión es anticipadamente vía WhatsApp.",
+              "images": [],
+              "links": []
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Foto-del-hospital-en-pacientes-actualizar.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260701_171032-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Horarios de visita",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "row",
+              "children": [
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-box",
+                      "text": "En Piso\nDe 8h00 a 19h00",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-box",
+                      "text": "En UCI\nDe 13h00 a 13h30",
+                      "images": [],
+                      "links": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Recursos-para-pacientess.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Recursos para pacientes\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260702_155502-scaled.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Preguntas frecuentes\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Departamento-de-emergencia.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Departamentos de emergencia\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2025/02/Quejas-y-comentarios-en-pacientes.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "jkit_icon_box",
+                  "text": "Quejas y comentarios\nMás información",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "35px",
+              "paddingBottom": "25px"
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-687",
+      "data-elementor-id": "687",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-1f696755 e-con-full e-flex e-con e-parent",
+          "data-id": "1f696755",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-520aa6d6 e-con-full e-flex e-con e-child",
+              "data-id": "520aa6d6",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-5abb0f73 elementor-icon-list--layout-inline elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                  "data-id": "5abb0f73",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "ul",
+                        "attrs": {
+                          "class": "elementor-icon-list-items elementor-inline-items"
+                        },
+                        "children": [
+                          {
+                            "tag": "li",
+                            "attrs": {
+                              "class": "elementor-icon-list-item elementor-inline-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "elementor-icon-list-text"
+                                    },
+                                    "children": [
+                                      "inicio"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "li",
+                            "attrs": {
+                              "class": "elementor-icon-list-item elementor-inline-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "a",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "elementor-icon-list-text"
+                                    },
+                                    "children": [
+                                      "Paciente y visitante"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-52e3cc87 elementor-widget elementor-widget-heading",
+                  "data-id": "52e3cc87",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "h3",
+                        "attrs": {
+                          "class": "elementor-heading-title elementor-size-default"
+                        },
+                        "children": [
+                          "Guía para Pacientes y Visitantes"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-144193e2 elementor-mobile-align-center elementor-align-left elementor-widget elementor-widget-button",
+                  "data-id": "144193e2",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-button-wrapper"
+                        },
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "elementor-button elementor-button-link elementor-size-sm",
+                              "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8"
+                            },
+                            "children": [
+                              {
+                                "tag": "span",
+                                "attrs": {
+                                  "class": "elementor-button-content-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "elementor-button-text"
+                                    },
+                                    "children": [
+                                      "Mapas y Direcciones"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-1b5f26b1 e-con-full e-flex e-con e-child",
+              "data-id": "1b5f26b1",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-2b98c573 elementor-widget elementor-widget-image",
+                  "data-id": "2b98c573",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-full size-full wp-image-4733",
+                          "alt": "",
+                          "src": "/media/2025/01/Mision-2.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-616dcba5 e-con-full e-flex e-con e-parent",
+          "data-id": "616dcba5",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-84d372d e-con-full e-flex e-con e-child",
+              "data-id": "84d372d",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-69eca79c elementor-widget elementor-widget-jkit_heading",
+                  "data-id": "69eca79c",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-heading align- align-tablet- align-mobile- jeg_module_687_2_6b12fac8e2d58"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "heading-section-title display-inline-block"
+                            },
+                            "children": [
+                              {
+                                "tag": "h4",
+                                "attrs": {
+                                  "class": "heading-title"
+                                },
+                                "children": [
+                                  "Bienvenido al",
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Hospital Santamaria"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-93cfded elementor-widget__width-initial elementor-widget elementor-widget-text-editor",
+                  "data-id": "93cfded",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "p",
+                        "attrs": {},
+                        "children": [
+                          "El ingreso de pacientes para ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "consulta externa"
+                            ]
+                          },
+                          " es por ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "Lorenzo de Garaycoa 3208 y San Martín"
+                            ]
+                          },
+                          ". El ingreso de ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "emergencia"
+                            ]
+                          },
+                          " es por ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "Rumichaca y San Martín"
+                            ]
+                          },
+                          ".\n\nSi usted cuenta con algún ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "seguro privado"
+                            ]
+                          },
+                          ", favor mencionarlo a la asesora para brindarle la información respectiva. Recuerde presentar la ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "tarjeta de identificación del seguro"
+                            ]
+                          },
+                          " que posee.\n\nSi usted tiene una ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "Orden de Derivación del IESS, ISSFA, ISSPOL o MSP"
+                            ]
+                          },
+                          ", la admisión es anticipadamente vía ",
+                          {
+                            "tag": "strong",
+                            "attrs": {},
+                            "children": [
+                              "WhatsApp"
+                            ]
+                          },
+                          "."
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-8d28e53 e-con-full e-flex e-con e-child",
+              "data-id": "8d28e53",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-3c58160c elementor-widget elementor-widget-image",
+                  "data-id": "3c58160c",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-full size-full wp-image-5001",
+                          "alt": "",
+                          "src": "/media/2025/02/Foto-del-hospital-en-pacientes-actualizar.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-ff21b10 e-con-full e-flex e-con e-parent",
+          "data-id": "ff21b10",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-395fa98 e-con-full e-flex e-con e-child",
+              "data-id": "395fa98",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-ef677fb elementor-widget elementor-widget-image",
+                  "data-id": "ef677fb",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-large size-large wp-image-5878",
+                          "alt": "",
+                          "src": "/media/2026/09/20260701_171032-2.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-db74d53 e-con-full e-flex e-con e-child",
+              "data-id": "db74d53",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-fd4316d elementor-widget elementor-widget-heading",
+                  "data-id": "fd4316d",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "h2",
+                        "attrs": {
+                          "class": "elementor-heading-title elementor-size-default"
+                        },
+                        "children": [
+                          "Horarios de visita "
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-95f2980 e-con-full e-flex e-con e-child",
+                  "data-id": "95f2980",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-22d3ef3 e-con-full e-flex e-con e-child",
+                      "data-id": "22d3ef3",
+                      "data-element_type": "container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-6cb42ef elementor-view-default elementor-position-block-start elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box",
+                          "data-id": "6cb42ef",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-icon-box-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-icon-box-icon"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-icon"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "svg",
+                                            "attrs": {
+                                              "id": "Layer_1",
+                                              "viewbox": "0 0 512 512",
+                                              "xmlns": "http://www.w3.org/2000/svg"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "d": "m467.818 211.441c-14.57 0-26.424 11.853-26.424 26.424v9.784c-8.09-9.17-19.133-15.666-31.63-17.993v-31.145c0-24.904-16.59-45.998-39.301-52.848 12.232-9.764 20.091-24.786 20.091-41.618 0-6.957-1.334-13.707-3.933-20.101v-51.474c0-3.084-2.021-5.803-4.974-6.692-14.13-4.252-29.048-6.407-44.338-6.407-15.277 0-30.203 2.155-44.361 6.406-2.955.887-4.979 3.608-4.979 6.693v51.545c-2.58 6.372-3.904 13.1-3.904 20.032 0 16.829 7.857 31.849 20.086 41.613-22.707 6.845-39.295 27.943-39.295 52.852v30.187h-40.259-30.122l-43.297-42.108c-2.926-2.837-6.281-4.964-9.849-6.399 5.402-6.907 8.635-15.592 8.635-25.023 0-4.112-.619-8.082-1.76-11.826h102.788c8.346 0 15.136-6.803 15.136-15.164v-112.515c0-8.362-6.79-15.164-15.136-15.164h-218.098c-8.362 0-15.164 6.803-15.164 15.164v112.515c0 8.362 6.802 15.164 15.164 15.164h37.52c-1.141 3.744-1.76 7.714-1.76 11.826 0 19.403 13.648 35.667 31.839 39.709l-4.772 4.904c-6.957-3.913-15.275-4.44-22.959-1.175-.732.308-1.437.652-2.127 1.015v-15.764c0-14.57-11.867-26.424-26.453-26.424s-26.452 11.854-26.452 26.424v168.985c0 14.586 11.866 26.452 26.452 26.452h12.477v76.579c-12.552 2.842-21.954 14.079-21.954 27.477 0 15.522 12.64 28.15 28.178 28.15 15.522 0 28.15-12.628 28.15-28.15 0-12.846-8.635-23.704-20.398-27.083v-34.479h370.76v34.085c-12.552 2.842-21.954 14.079-21.954 27.477 0 15.522 12.64 28.15 28.178 28.15 15.522 0 28.15-12.628 28.15-28.15 0-12.846-8.635-23.704-20.398-27.083v-76.973h12.448c14.586 0 26.452-11.866 26.452-26.452v-114.978c-.001-14.57-11.867-26.424-26.453-26.424zm-165.873-173.669c11.361-2.939 23.233-4.426 35.364-4.426 12.138 0 23.999 1.486 35.336 4.423v38.557c-11.384-2.654-23.232-3.995-35.336-3.995-12.115 0-23.971 1.344-35.364 4.001zm-3.904 66.275c0-4.415.728-8.714 2.145-12.828 11.841-3.245 24.309-4.911 37.124-4.911 12.814 0 25.282 1.665 37.123 4.91 1.417 4.115 2.145 8.414 2.145 12.829 0 21.653-17.616 39.268-39.269 39.268s-39.268-17.616-39.268-39.268zm-19.21 94.465c0-22.729 18.491-41.221 41.22-41.221h34.488c22.745 0 41.249 18.492 41.249 41.221v30.187h-16.268v-18.107c0-3.859-3.129-6.988-6.988-6.988s-6.988 3.129-6.988 6.988v18.107h-52.17v-18.107c0-3.859-3.129-6.988-6.988-6.988s-6.988 3.129-6.988 6.988v18.107h-20.568v-30.187zm120.691 44.163c.528 0 1.051.02 1.574.04.357.015.707.033 1.05.051 21.869 1.36 39.247 19.575 39.247 41.781v41.872h-209.81v-83.743h167.939zm-212.757-1.978c1.304 1.269 3.052 1.978 4.872 1.978h25.971v29.565h-46.023l-65.207-63.369 11.59-11.908c1.423-1.463 3.059-2.589 4.805-3.413.807-.284 1.605-.585 2.387-.918 5.565-1.637 11.834-.326 16.282 3.987zm-153.871-111.329c-.644 0-1.188-.544-1.188-1.189v-112.515c0-.644.544-1.189 1.188-1.189h218.099c.629 0 1.16.544 1.16 1.189v112.515c0 .644-.531 1.189-1.16 1.189h-110.29c-7.463-9.063-18.764-14.853-31.394-14.853s-23.931 5.789-31.394 14.853zm49.736 25.801c0-14.711 11.968-26.679 26.679-26.679s26.679 11.968 26.679 26.679c0 10.856-6.508 20.214-15.821 24.386-.902.3-1.792.643-2.668 1.029-2.582.836-5.333 1.293-8.19 1.293-14.711 0-26.679-11.981-26.679-26.708zm-4.426 56.31c4.719-2.002 9.73-1.056 13.419 2.54l72.256 70.219c1.304 1.268 3.051 1.977 4.87 1.977h48.86v40.203h-146.974v-103.547c0-5.139 2.821-9.394 7.569-11.392zm-1.147 271.871c0 7.815-6.359 14.174-14.174 14.174-7.831 0-14.202-6.359-14.202-14.174 0-7.831 6.371-14.203 14.202-14.203 7.815 0 14.174 6.372 14.174 14.203zm384.735 0c0 7.815-6.359 14.174-14.174 14.174-7.831 0-14.202-6.359-14.202-14.174 0-7.831 6.371-14.203 14.202-14.203 7.815 0 14.174 6.372 14.174 14.203zm-20.398-75.538h-370.759v-28.518h370.76v28.518zm38.901-54.97c0 6.879-5.597 12.476-12.477 12.476h-423.636c-6.879 0-12.476-5.597-12.476-12.476v-168.985c0-6.864 5.597-12.448 12.476-12.448 6.88 0 12.477 5.584 12.477 12.448v149.549c0 3.859 3.129 6.988 6.988 6.988h384.735c3.859 0 6.988-3.129 6.988-6.988v-95.54c0-6.864 5.584-12.448 12.448-12.448 6.88 0 12.477 5.584 12.477 12.448zm-372.118-269.137h-35.732c-3.859 0-6.988-3.129-6.988-6.988s3.129-6.988 6.988-6.988h31.154l18.569-42.626c1.132-2.599 3.728-4.248 6.556-4.195 2.834.06 5.35 1.827 6.37 4.472l26.049 67.531 8.396-20.808c1.067-2.643 3.631-4.373 6.481-4.373h35.421c3.859 0 6.988 3.129 6.988 6.988s-3.129 6.988-6.988 6.988h-30.705l-13.258 32.858c-1.067 2.644-3.633 4.373-6.48 4.373-.018 0-.036 0-.054 0-2.869-.022-5.433-1.796-6.466-4.473l-26.296-68.17-13.599 31.215c-1.11 2.548-3.625 4.196-6.406 4.196zm103.519-53.81c0-3.859 3.129-6.988 6.988-6.988h17.23c3.859 0 6.988 3.129 6.988 6.988s-3.129 6.988-6.988 6.988h-17.23c-3.86-.001-6.988-3.129-6.988-6.988zm0 20.794c0-3.859 3.129-6.988 6.988-6.988h17.23c3.859 0 6.988 3.129 6.988 6.988s-3.129 6.988-6.988 6.988h-17.23c-3.86 0-6.988-3.129-6.988-6.988z"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-icon-box-content"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "elementor-icon-box-title"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {},
+                                            "children": [
+                                              "\n\t\t\t\t\t\t\tEn Piso\t\t\t\t\t\t"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "elementor-icon-box-description"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\tDe 8h00 a 19h00\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-9d07cd0 e-con-full e-flex e-con e-child",
+                      "data-id": "9d07cd0",
+                      "data-element_type": "container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-42487a2 elementor-view-default elementor-position-block-start elementor-mobile-position-block-start elementor-widget elementor-widget-icon-box",
+                          "data-id": "42487a2",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-icon-box-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-icon-box-icon"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-icon"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "svg",
+                                            "attrs": {
+                                              "width": "512",
+                                              "height": "512",
+                                              "viewbox": "0 0 1.70666 1.70666",
+                                              "xmlns": "http://www.w3.org/2000/svg"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063944",
+                                                  "d": "m1.60395 1.60877h-1.50124c-.0110394 0-.02-.00897244-.02-.02v-1.14009c0-.0110394.00896063-.02.02-.02h1.50124c.0110394 0 .02.00896063.02.02v1.14007c0 .0110433-.00895276.0200157-.02.0200157zm-1.48124-.0400157h1.46124v-1.10007h-1.46124z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394064520",
+                                                  "d": "m1.46471 1.60877h-1.22276c-.0110394 0-.02-.00897244-.02-.02v-1.00084c0-.0110394.00896063-.02.02-.02h1.22276c.0110394 0 .02.00896063.02.02v1.00084c.00001575.0110276-.00895276.02-.02.02zm-1.20276-.0400157h1.18276v-.960827h-1.18276z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394064424",
+                                                  "d": "m1.46471 1.48474h-1.22276c-.0110394 0-.02-.0089685-.02-.0199961v-.121831c0-.0110394.00896063-.02.02-.02l1.22276-.00000394c.0110394 0 .02.00897244.02.02v.121827c.00001575.0110276-.00895276.0200039-.02.0200039zm-1.20276-.0400118h1.18276v-.0818307h-1.18276z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394064400",
+                                                  "d": "m.853331 1.60877c-.0110394 0-.02-.00897244-.02-.02v-1.00084c0-.0110394.00896063-.02.02-.02.0110394 0 .0199961.00896063.0199961.02v1.00084c0 .0110276-.00894094.02-.0199961.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063848",
+                                                  "d": "m.547646 1.01915c-.0980118 0-.177744-.0797441-.177744-.17776 0-.0980118.0797362-.17774.177744-.17774.0980039 0 .17774.0797362.17774.17774 0 .0980079-.0797283.17776-.17774.17776zm0-.315508c-.0759567 0-.137744.0617874-.137744.137744 0 .0759567.0617874.137744.137744.137744.0759528 0 .13774-.0617874.13774-.137744 0-.0759567-.0617874-.137744-.13774-.137744z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394064448",
+                                                  "d": "m1.15902 1.01915c-.0980118 0-.177756-.0797441-.177756-.17776 0-.0980118.0797441-.17774.177756-.17774.0980118 0 .17776.0797362.17776.17774 0 .0980079-.0797638.17776-.17776.17776zm0-.315508c-.0759528 0-.13774.0617874-.13774.137744 0 .0759567.0617874.137744.13774.137744.0759567 0 .137744-.0617874.137744-.137744 0-.0759567-.0617992-.137744-.137744-.137744z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063248",
+                                                  "d": "m.763528 1.26985h-.10387c-.0110394 0-.02-.00897244-.02-.02v-.157665c0-.0110394.00896063-.02.02-.02h.10387c.0110394 0 .02.00897244.02.02v.157665c0 .0110394-.00894488.02-.02.02zm-.0838701-.0400157h.0638701v-.11765h-.0638701z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063104",
+                                                  "d": "m1.04702 1.26985h-.10387c-.0110394 0-.02-.00897244-.02-.02v-.157665c0-.0110394.0089685-.02.02-.02h.10387c.0110394 0 .0199961.00897244.0199961.02v.157665c.00001181.0110394-.00895669.02-.0199961.02zm-.0838622-.0400157h.0638622v-.11765h-.0638622z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063704",
+                                                  "d": "m1.09967.896984c-.00511024 0-.0102323-.00195669-.0141496-.0058622-.00782283-.00782283-.00782283-.0204882 0-.0282913l.0949252-.0949291c.00782283-.0078189.0204882-.0078189.0282953 0 .0078189.00780709.0078189.0204724 0 .0282795l-.0949291.0949409c-.00388976.00390551-.00902756.0058622-.0141417.0058622z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063536",
+                                                  "d": "m1.16472.920748c-.00511417 0-.0102362-.00195669-.0141535-.0058622-.00780315-.00782283-.0078189-.0204882 0-.0282953l.0536535-.0536496c.00782283-.00782283.0204882-.00782283.0282913 0 .00780709.00780315.00782283.0204724 0 .0282756l-.0536496.0536693c-.00390551.00391339-.00902756.0058622-.0141417.0058622z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063488",
+                                                  "d": "m.488287.896984c-.00512205 0-.0102362-.00195669-.0141378-.0058622-.0078189-.00782283-.0078189-.0204882 0-.0282913l.0949252-.0949291c.00782283-.0078189.0204724-.0078189.0282795 0 .00782283.00780709.00782283.0204724 0 .0282795l-.0949252.0949409c-.00390551.00390551-.00901969.0058622-.0141417.0058622z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063224",
+                                                  "d": "m.553339.920748c-.00512205 0-.0102362-.00195669-.0141339-.0058622-.00782283-.00782283-.00782283-.0204882 0-.0282953l.0536496-.0536496c.00780709-.00782283.0204724-.00782283.0282795 0 .0078189.00780315.0078189.0204724 0 .0282756l-.0536535.0536693c-.00388976.00391339-.00901575.0058622-.0141417.0058622z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063560",
+                                                  "d": "m.241949 1.42383h-.139244c-.0110394 0-.02-.00897244-.02-.02 0-.0110315.00896063-.02.02-.02h.139244c.0110394 0 .02.0089685.02.02 0 .0110276-.00894488.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062624",
+                                                  "d": "m1.60397 1.42383h-.139244c-.0110394 0-.02-.00897244-.02-.02 0-.0110315.00897244-.02.02-.02h.139244c.0110394 0 .02.0089685.02.02 0 .0110276-.00896063.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062504",
+                                                  "d": "m.241949.747118h-.139244c-.0110394 0-.02-.00896063-.02-.02 0-.0110394.00896063-.02.02-.02h.139244c.0110394 0 .02.00896063.02.02 0 .0110394-.00894488.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062936",
+                                                  "d": "m1.60397.747118h-.139244c-.0110394 0-.02-.00896063-.02-.02 0-.0110394.00897244-.02.02-.02h.139244c.0110394 0 .02.00896063.02.02 0 .0110394-.00896063.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063008",
+                                                  "d": "m1.20424.468681h-.701783c-.0110354 0-.0199961-.00896063-.0199961-.02v-.330791c0-.0110394.00896063-.02.0199961-.02h.701783c.0110394 0 .02.00896063.02.02v.33078c0 .0110512-.00896063.0200118-.02.0200118zm-.681799-.04h.661783v-.290795h-.661783z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062984",
+                                                  "d": "m.888205.381988h-.0205551c-.0381496 0-.0691811-.0310354-.0691811-.0691772v-.0590276c0-.0381496.0310315-.0691929.0691811-.0691929h.0205551c.0110394 0 .02.00896063.02.0199961 0 .0110394-.00897244.02-.02.02h-.0205551c-.0160984 0-.0291811.0130984-.0291811.0291969v.0590276c0 .0160984.0130827.0291969.0291811.0291969l.0205551-.00000787c.0110394 0 .02.00896063.02.02 0 .0110394-.00896063.0199882-.02.0199882z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394063032",
+                                                  "d": "m.646839.381988c-.0110394 0-.02-.00896063-.02-.02v-.157402c0-.0110354.00896063-.0199961.02-.0199961.0110394 0 .02.00896063.02.0199961v.157398c0 .0110433-.00896063.0200039-.02.0200039z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062384",
+                                                  "d": "m.707638.224587h-.121606c-.0110394 0-.02-.00896063-.02-.02 0-.0110354.00896063-.0199961.02-.0199961h.121606c.0110394 0 .02.00896063.02.0199961 0 .0110394-.00895276.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394061664",
+                                                  "d": "m.707638.381988h-.121606c-.0110394 0-.02-.00896063-.02-.02 0-.0110354.00896063-.0199961.02-.0199961h.121606c.0110394 0 .02.00896063.02.0199961 0 .0110394-.00895276.02-.02.02z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394061616",
+                                                  "d": "m1.05495.381626c-.0227756 0-.0439724-.0091811-.0597047-.0258622-.0118622-.0125669-.0259803-.0353307-.0259803-.0724843v-.0787087c0-.0110354.0089685-.0199961.0199961-.0199961.0110315 0 .02.00896063.02.0199961v.0787087c0 .0403031.0229449.0583425.0456811.0583425.022748 0 .0456929-.0180394.0456929-.0583425v-.0787087c0-.0110354.0089685-.0199961.02-.0199961.0110276 0 .0199961.00896063.0199961.0199961v.0787087c.00002362.0645709-.0430984.0983465-.0856811.0983465z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394062024",
+                                                  "d": "m1.37519.468681h-.170965c-.0110394 0-.02-.00896063-.02-.02v-.165398c0-.0110394.00897244-.02.02-.02h.0534685c.0611614 0 .0852205.057122.101118.0949252l.0348031.0827087c.00261024.00617717.00194094.013248-.00177953.0188189-.00368504.00558268-.00993701.00894488-.0166457.00894488zm-.150949-.04h.120839l-.023122-.0549449c-.0196693-.0467205-.0350118-.0704528-.0642598-.0704528h-.0334567v.125398zm-.721799.04h-.170965c-.00669291 0-.0129606-.0033622-.0166654-.00894488-.00370472-.00558661-.0043622-.0126535-.00176378-.0188189l.0348031-.0827087c.0158976-.0378031.0399409-.0949252.101118-.0949252h.0534724c.0110394 0 .02.00896063.02.02v.165398c0 .0110394-.00894488.02-.02.02zm-.140839-.04h.120858v-.125398h-.0334764c-.0292638 0-.0445945.0237205-.0642598.0704528l-.023122.0549449z"
+                                                },
+                                                "children": []
+                                              },
+                                              {
+                                                "tag": "path",
+                                                "attrs": {
+                                                  "id": "_394061808",
+                                                  "d": "m1.68663 1.60877h-1.66661c-.0110394 0-.0199961-.00897244-.0199961-.02 0-.0110276.00895669-.02.0199961-.02h1.66661c.0110394 0 .02.00897244.02.02 0 .0110276-.00896063.02-.02.02z"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-icon-box-content"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "h3",
+                                        "attrs": {
+                                          "class": "elementor-icon-box-title"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {},
+                                            "children": [
+                                              "\n\t\t\t\t\t\t\tEn UCI\t\t\t\t\t\t"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "elementor-icon-box-description"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\tDe 13h00 a 13h30\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-9ae8a4c e-con-full e-flex e-con e-parent",
+          "data-id": "9ae8a4c",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-6361fff7 e-con-full e-flex e-con e-child",
+              "data-id": "6361fff7",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-d1dd3cb elementor-widget elementor-widget-image",
+                  "data-id": "d1dd3cb",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-large size-large wp-image-4957",
+                          "alt": "",
+                          "src": "/media/2025/02/Recursos-para-pacientess.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-6e770a92 e-flex e-con-boxed e-con e-child",
+                  "data-id": "6e770a92",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-18acd67f jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                          "data-id": "18acd67f",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "jeg-elementor-kit jkit-icon-box icon-position-right elementor-animation- jeg_module_687_3_6b12fac8e96af"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "jkit-icon-box-wrapper hover-from-left"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "icon-box icon-box-body"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "h4",
+                                            "attrs": {
+                                              "class": "title"
+                                            },
+                                            "children": [
+                                              "Recursos para pacientes"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "icon-box-button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "btn-wrapper icon-position-after"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "icon-box-link",
+                                                      "aria-label": "Más información"
+                                                    },
+                                                    "children": [
+                                                      "Más información",
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": {
+                                                          "class": "icon icon-right-arrow",
+                                                          "aria-hidden": "true"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-7129004f e-con-full e-flex e-con e-child",
+              "data-id": "7129004f",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-37529e13 elementor-widget elementor-widget-image",
+                  "data-id": "37529e13",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-large size-large wp-image-5879",
+                          "alt": "",
+                          "src": "/media/2026/09/20260702_155502-scaled.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-7541771b e-flex e-con-boxed e-con e-child",
+                  "data-id": "7541771b",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-2e81afdd jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                          "data-id": "2e81afdd",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "jeg-elementor-kit jkit-icon-box icon-position-right elementor-animation- jeg_module_687_4_6b12fac8ea3b7"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "jkit-icon-box-wrapper hover-from-left"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "icon-box icon-box-body"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "h4",
+                                            "attrs": {
+                                              "class": "title"
+                                            },
+                                            "children": [
+                                              "Preguntas frecuentes"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "icon-box-button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "btn-wrapper icon-position-after"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "icon-box-link",
+                                                      "aria-label": "Más información"
+                                                    },
+                                                    "children": [
+                                                      "Más información",
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": {
+                                                          "class": "icon icon-right-arrow",
+                                                          "aria-hidden": "true"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-b550d05 e-con-full e-flex e-con e-child",
+              "data-id": "b550d05",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-99b5514 elementor-widget elementor-widget-image",
+                  "data-id": "99b5514",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-large size-large wp-image-4955",
+                          "alt": "",
+                          "src": "/media/2025/02/Departamento-de-emergencia.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-5fd9a22f e-flex e-con-boxed e-con e-child",
+                  "data-id": "5fd9a22f",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-72626799 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                          "data-id": "72626799",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "jeg-elementor-kit jkit-icon-box icon-position-right elementor-animation- jeg_module_687_5_6b12fac8eadb6"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "jkit-icon-box-wrapper hover-from-left"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "icon-box icon-box-body"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "h4",
+                                            "attrs": {
+                                              "class": "title"
+                                            },
+                                            "children": [
+                                              "Departamentos de emergencia"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "icon-box-button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "btn-wrapper icon-position-after"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "icon-box-link",
+                                                      "aria-label": "Más información"
+                                                    },
+                                                    "children": [
+                                                      "Más información",
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": {
+                                                          "class": "icon icon-right-arrow",
+                                                          "aria-hidden": "true"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-5f5dfb09 e-con-full e-flex e-con e-child",
+              "data-id": "5f5dfb09",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-29161986 elementor-widget elementor-widget-image",
+                  "data-id": "29161986",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-large size-large wp-image-4958",
+                          "alt": "",
+                          "src": "/media/2025/02/Quejas-y-comentarios-en-pacientes.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-3a14911c e-flex e-con-boxed e-con e-child",
+                  "data-id": "3a14911c",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-ddf681d jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                          "data-id": "ddf681d",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "jeg-elementor-kit jkit-icon-box icon-position-right elementor-animation- jeg_module_687_6_6b12fac8eb75e"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "jkit-icon-box-wrapper hover-from-left"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "icon-box icon-box-body"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "h4",
+                                            "attrs": {
+                                              "class": "title"
+                                            },
+                                            "children": [
+                                              "Quejas y comentarios"
+                                            ]
+                                          },
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "icon-box-button"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "div",
+                                                "attrs": {
+                                                  "class": "btn-wrapper icon-position-after"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "icon-box-link",
+                                                      "aria-label": "Más información"
+                                                    },
+                                                    "children": [
+                                                      "Más información",
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": {
+                                                          "class": "icon icon-right-arrow",
+                                                          "aria-hidden": "true"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-687.css"
+  ]
+}

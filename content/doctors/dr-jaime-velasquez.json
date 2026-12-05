@@ -1,0 +1,1921 @@
+{
+  "path": "/encuentra-a-un-medico/medicos/neurocirugia/dr-jaime-velasquez/",
+  "name": "DR. VELASQUEZ JAIME",
+  "specialties": [
+    "NEUROCIRUGÍA"
+  ],
+  "portrait": "/media/2024/08/26.webp",
+  "details": [
+    {
+      "label": "DR. VELASQUEZ JAIME",
+      "value": "Especialidades:\nInterés Clínico:\nGenero:\nAños de experiencia:\nEducación\nTítulo\nMedico:\nPost Grado:\nMembresía, instituciones y fundaciones:"
+    },
+    {
+      "label": "Ubicacion de práctica",
+      "value": "Hospital Santamaria\nLorenzo de Garaycoa 3209, Guayaquil, EC\n098 089 2296\n04 2404650"
+    },
+    {
+      "label": "Especialistas Similares:",
+      "value": ""
+    },
+    {
+      "label": "Related products",
+      "value": ""
+    },
+    {
+      "label": "VALAREZO ALBERTO",
+      "value": "Read more"
+    },
+    {
+      "label": "DR. NAVARRETE OSCAR",
+      "value": ""
+    },
+    {
+      "label": "DR. BAÑO GUILLERMO",
+      "value": ""
+    },
+    {
+      "label": "¿Necesitas asistencia?",
+      "value": "Envía una solicitud de asistencia financiera."
+    },
+    {
+      "label": "Consejero financiero",
+      "value": "Discute las opciones que mejor se adapten a tus necesidades."
+    },
+    {
+      "label": "Paga tu factura",
+      "value": "Realiza un pago por teléfono, correo, en persona o en línea."
+    }
+  ],
+  "sections": [
+    {
+      "heading": "DR. VELASQUEZ JAIME",
+      "text": "Especialidades:\nInterés Clínico:\nGenero:\nAños de experiencia:\nEducación\nTítulo\nMedico:\nPost Grado:\nMembresía, instituciones y fundaciones:"
+    },
+    {
+      "heading": "Ubicacion de práctica",
+      "text": "Hospital Santamaria\nLorenzo de Garaycoa 3209, Guayaquil, EC\n098 089 2296\n04 2404650"
+    },
+    {
+      "heading": "Especialistas Similares:",
+      "text": ""
+    },
+    {
+      "heading": "Related products",
+      "text": ""
+    },
+    {
+      "heading": "VALAREZO ALBERTO",
+      "text": "Read more"
+    },
+    {
+      "heading": "DR. NAVARRETE OSCAR",
+      "text": ""
+    },
+    {
+      "heading": "DR. BAÑO GUILLERMO",
+      "text": ""
+    },
+    {
+      "heading": "¿Necesitas asistencia?",
+      "text": "Envía una solicitud de asistencia financiera."
+    },
+    {
+      "heading": "Consejero financiero",
+      "text": "Discute las opciones que mejor se adapten a tus necesidades."
+    },
+    {
+      "heading": "Paga tu factura",
+      "text": "Realiza un pago por teléfono, correo, en persona o en línea."
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/08/26.webp",
+      "alt": "DR. VELASQUEZ JAIME"
+    },
+    {
+      "src": "/media/2024/08/valare.webp",
+      "alt": "VALAREZO ALBERTO"
+    },
+    {
+      "src": "/media/2024/08/25.webp",
+      "alt": "DR. NAVARRETE OSCAR"
+    },
+    {
+      "src": "/media/2024/08/Staff-Medico.webp",
+      "alt": "DR. BAÑO GUILLERMO"
+    }
+  ],
+  "links": [
+    {
+      "href": "/product-category/medicos/neurocirugia/",
+      "text": "NEUROCIRUGÍA"
+    },
+    {
+      "href": "/contactanos/",
+      "text": "Solicite una cita"
+    },
+    {
+      "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8",
+      "text": "Lorenzo de Garaycoa 3209, Guayaquil, EC"
+    },
+    {
+      "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0",
+      "text": "098 089 2296"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/",
+      "text": "VALAREZO ALBERTO"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/",
+      "text": "Read more"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/",
+      "text": "DR. NAVARRETE OSCAR"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/",
+      "text": "Read more"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+      "text": "DR. BAÑO GUILLERMO"
+    },
+    {
+      "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/",
+      "text": "Read more"
+    }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-3485",
+      "data-elementor-id": "3485",
+      "data-elementor-type": "wp-post"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-8bf4a83 e-con-full e-flex e-con e-parent",
+          "data-id": "8bf4a83",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-670fde3 e-con-full e-flex e-con e-child",
+              "data-id": "670fde3",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-32577e4 shopengine_product_title_h2 shopengine-product-title-align-left elementor-widget elementor-widget-shopengine-product-title",
+                  "data-id": "32577e4",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "shopengine shopengine-widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "shopengine-product-title"
+                            },
+                            "children": [
+                              {
+                                "tag": "h2",
+                                "attrs": {
+                                  "class": "product-title"
+                                },
+                                "children": [
+                                  "DR. VELASQUEZ JAIME"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-d71ef52 shopengine-layout-block elementor-widget elementor-widget-shopengine-product-meta",
+                  "data-id": "d71ef52",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "shopengine shopengine-widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "shopengine-product-meta"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "product_meta"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "span",
+                                    "attrs": {
+                                      "class": "posted_in"
+                                    },
+                                    "children": [
+                                      "Category: ",
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "/product-category/medicos/neurocirugia/"
+                                        },
+                                        "children": [
+                                          "NEUROCIRUGÍA"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-4bb272e elementor-widget elementor-widget-jkit_button",
+                  "data-id": "4bb272e",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-button icon-position-before jeg_module_3281_2_6b1311d953090"
+                        },
+                        "children": [
+                          {
+                            "tag": "a",
+                            "attrs": {
+                              "class": "jkit-button-wrapper",
+                              "href": "/contactanos/"
+                            },
+                            "children": [
+                              "Solicite una cita"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-f9e936c e-con-full e-flex e-con e-child",
+              "data-id": "f9e936c",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-acbbef6 e-con-full e-flex e-con e-child",
+                  "data-id": "acbbef6",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-481742e elementor-widget__width-inherit shopengine_image_gallery_position_bottom elementor-widget elementor-widget-shopengine-single-product-images",
+                      "data-id": "481742e",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "shopengine shopengine-widget"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "shopengine-product-image shopengine-gallery-slider-no"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "button",
+                                    "attrs": {
+                                      "class": "shopengine-product-image-toggle position-top-left",
+                                      "title": "Product Thumbnail"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "svg",
+                                        "attrs": {
+                                          "class": "e-font-icon-svg e-fas-expand-alt",
+                                          "aria-hidden": "true",
+                                          "viewbox": "0 0 448 512",
+                                          "xmlns": "http://www.w3.org/2000/svg"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "path",
+                                            "attrs": {
+                                              "d": "M212.686 315.314L120 408l32.922 31.029c15.12 15.12 4.412 40.971-16.97 40.971h-112C10.697 480 0 469.255 0 456V344c0-21.382 25.803-32.09 40.922-16.971L72 360l92.686-92.686c6.248-6.248 16.379-6.248 22.627 0l25.373 25.373c6.249 6.248 6.249 16.378 0 22.627zm22.628-118.628L328 104l-32.922-31.029C279.958 57.851 290.666 32 312.048 32h112C437.303 32 448 42.745 448 56v112c0 21.382-25.803 32.09-40.922 16.971L376 152l-92.686 92.686c-6.248 6.248-16.379 6.248-22.627 0l-25.373-25.373c-6.249-6.248-6.249-16.378 0-22.627z"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "woocommerce-product-gallery woocommerce-product-gallery--with-images woocommerce-product-gallery--columns-4 images"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "woocommerce-product-gallery__wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "div",
+                                            "attrs": {
+                                              "class": "woocommerce-product-gallery__image"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "https://i0.wp.com/hospitalsantamaria.com.ec/wp-content/uploads/2024/08/26.webp?fit=600%2C800&ssl=1"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "img",
+                                                    "attrs": {
+                                                      "class": "wp-post-image",
+                                                      "alt": "DR. VELASQUEZ JAIME",
+                                                      "src": "/media/2024/08/26.webp"
+                                                    },
+                                                    "children": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-0b465ef e-con-full e-flex e-con e-parent",
+          "data-id": "0b465ef",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-925ae1a e-con-full e-flex e-con e-child",
+              "data-id": "925ae1a",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-60533e2 elementor-widget elementor-widget-shopengine-product-description",
+                  "data-id": "60533e2",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "shopengine shopengine-widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "shopengine-product-description"
+                            },
+                            "children": [
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Especialidades:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Interés Clínico:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  " "
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Genero:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Años de experiencia:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  " "
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Educación "
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Título"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Medico:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Post Grado:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  " "
+                                ]
+                              },
+                              {
+                                "tag": "p",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "strong",
+                                    "attrs": {},
+                                    "children": [
+                                      "Membresía, instituciones y fundaciones:"
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {},
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {},
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-2ca0e44 e-con-full e-flex e-con e-child",
+              "data-id": "2ca0e44",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-bf3a143 e-flex e-con-boxed e-con e-child",
+                  "data-id": "bf3a143",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-e1ad8ae elementor-widget elementor-widget-heading",
+                          "data-id": "e1ad8ae",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "h2",
+                                "attrs": {
+                                  "class": "elementor-heading-title elementor-size-default"
+                                },
+                                "children": [
+                                  "Ubicacion de práctica"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-cb7eaf2 e-flex e-con-boxed e-con e-child",
+                          "data-id": "cb7eaf2",
+                          "data-element_type": "container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "e-con-inner"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-f2256db elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "f2256db",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-icon"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-far-hospital",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 448 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M128 244v-40c0-6.627 5.373-12 12-12h40c6.627 0 12 5.373 12 12v40c0 6.627-5.373 12-12 12h-40c-6.627 0-12-5.373-12-12zm140 12h40c6.627 0 12-5.373 12-12v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12zm-76 84v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm76 12h40c6.627 0 12-5.373 12-12v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12zm180 124v36H0v-36c0-6.627 5.373-12 12-12h19.5V85.035C31.5 73.418 42.245 64 55.5 64H144V24c0-13.255 10.745-24 24-24h112c13.255 0 24 10.745 24 24v40h88.5c13.255 0 24 9.418 24 21.035V464H436c6.627 0 12 5.373 12 12zM79.5 463H192v-67c0-6.627 5.373-12 12-12h40c6.627 0 12 5.373 12 12v67h112.5V112H304v24c0 13.255-10.745 24-24 24H168c-13.255 0-24-10.745-24-24v-24H79.5v351zM266 64h-26V38a6 6 0 0 0-6-6h-20a6 6 0 0 0-6 6v26h-26a6 6 0 0 0-6 6v20a6 6 0 0 0 6 6h26v26a6 6 0 0 0 6 6h20a6 6 0 0 0 6-6V96h26a6 6 0 0 0 6-6V70a6 6 0 0 0-6-6z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "Hospital Santamaria"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "https://maps.app.goo.gl/kuNZZqTSJvt9gfsM8"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-icon"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": {
+                                                          "class": "e-font-icon-svg e-fas-map-marker-alt",
+                                                          "aria-hidden": "true",
+                                                          "viewbox": "0 0 384 512",
+                                                          "xmlns": "http://www.w3.org/2000/svg"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "path",
+                                                            "attrs": {
+                                                              "d": "M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"
+                                                            },
+                                                            "children": []
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "Lorenzo de Garaycoa 3209, Guayaquil, EC"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "https://api.whatsapp.com/send/?phone=593980892296&text=Hola%2C+por+favor+deme+informaci%C3%B3n+del+servicio&type=phone_number&app_absent=0"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-icon"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": {
+                                                          "class": "e-font-icon-svg e-fas-phone-alt",
+                                                          "aria-hidden": "true",
+                                                          "viewbox": "0 0 512 512",
+                                                          "xmlns": "http://www.w3.org/2000/svg"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "path",
+                                                            "attrs": {
+                                                              "d": "M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"
+                                                            },
+                                                            "children": []
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "098 089 2296"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-icon"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fas-fax",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 512 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M480 160V77.25a32 32 0 0 0-9.38-22.63L425.37 9.37A32 32 0 0 0 402.75 0H160a32 32 0 0 0-32 32v448a32 32 0 0 0 32 32h320a32 32 0 0 0 32-32V192a32 32 0 0 0-32-32zM288 432a16 16 0 0 1-16 16h-32a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16h32a16 16 0 0 1 16 16zm0-128a16 16 0 0 1-16 16h-32a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16h32a16 16 0 0 1 16 16zm128 128a16 16 0 0 1-16 16h-32a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16h32a16 16 0 0 1 16 16zm0-128a16 16 0 0 1-16 16h-32a16 16 0 0 1-16-16v-32a16 16 0 0 1 16-16h32a16 16 0 0 1 16 16zm0-112H192V64h160v48a16 16 0 0 0 16 16h48zM64 128H32a32 32 0 0 0-32 32v320a32 32 0 0 0 32 32h32a32 32 0 0 0 32-32V160a32 32 0 0 0-32-32z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "04 2404650"
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-ef2c51d e-con-full e-flex e-con e-parent",
+          "data-id": "ef2c51d",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-f8eba04 elementor-widget elementor-widget-heading",
+              "data-id": "f8eba04",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "h4",
+                    "attrs": {
+                      "class": "elementor-heading-title elementor-size-default"
+                    },
+                    "children": [
+                      "Especialistas Similares:"
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-863a0a1 elementor-align-left elementor-widget elementor-widget-shopengine-related",
+              "data-id": "863a0a1",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "shopengine shopengine-widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "shopengine-related slider-enabled"
+                        },
+                        "children": [
+                          {
+                            "tag": "section",
+                            "attrs": {
+                              "class": "related products"
+                            },
+                            "children": [
+                              {
+                                "tag": "h2",
+                                "attrs": {},
+                                "children": [
+                                  "Related products"
+                                ]
+                              },
+                              {
+                                "tag": "ul",
+                                "attrs": {
+                                  "class": "products columns-4"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "class": "product type-product post-3282 status-publish first instock product_cat-neurocirugia has-post-thumbnail shipping-taxable product-type-simple"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "attachment-woocommerce_thumbnail size-woocommerce_thumbnail",
+                                              "alt": "VALAREZO ALBERTO",
+                                              "src": "/media/2024/08/valare.webp"
+                                            },
+                                            "children": []
+                                          },
+                                          {
+                                            "tag": "h2",
+                                            "attrs": {
+                                              "class": "woocommerce-loop-product__title"
+                                            },
+                                            "children": [
+                                              "VALAREZO ALBERTO"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "shopengine-quickview-trigger se-btn",
+                                          "title": "Quick View",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "i",
+                                            "attrs": {
+                                              "class": "shopengine-icon-quick_view_1"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "button product_type_simple",
+                                          "aria-label": "Read more about “VALAREZO ALBERTO”",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/valarezo-chuchuca-alberto-rafael/"
+                                        },
+                                        "children": [
+                                          "Read more"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "screen-reader-text",
+                                          "id": "woocommerce_loop_add_to_cart_link_describedby_3282"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "class": "product type-product post-3280 status-publish instock product_cat-neurocirugia has-post-thumbnail shipping-taxable product-type-simple"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "attachment-woocommerce_thumbnail size-woocommerce_thumbnail",
+                                              "alt": "DR. NAVARRETE OSCAR",
+                                              "src": "/media/2024/08/25.webp"
+                                            },
+                                            "children": []
+                                          },
+                                          {
+                                            "tag": "h2",
+                                            "attrs": {
+                                              "class": "woocommerce-loop-product__title"
+                                            },
+                                            "children": [
+                                              "DR. NAVARRETE OSCAR"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "shopengine-quickview-trigger se-btn",
+                                          "title": "Quick View",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "i",
+                                            "attrs": {
+                                              "class": "shopengine-icon-quick_view_1"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "button product_type_simple",
+                                          "aria-label": "Read more about “DR. NAVARRETE OSCAR”",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-navarrete-gosdenovich-oscar-douglas/"
+                                        },
+                                        "children": [
+                                          "Read more"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "screen-reader-text",
+                                          "id": "woocommerce_loop_add_to_cart_link_describedby_3280"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "li",
+                                    "attrs": {
+                                      "class": "product type-product post-3274 status-publish instock product_cat-neurocirugia has-post-thumbnail shipping-taxable product-type-simple"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "woocommerce-LoopProduct-link woocommerce-loop-product__link",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "attachment-woocommerce_thumbnail size-woocommerce_thumbnail",
+                                              "alt": "DR. BAÑO GUILLERMO",
+                                              "src": "/media/2024/08/Staff-Medico.webp"
+                                            },
+                                            "children": []
+                                          },
+                                          {
+                                            "tag": "h2",
+                                            "attrs": {
+                                              "class": "woocommerce-loop-product__title"
+                                            },
+                                            "children": [
+                                              "DR. BAÑO GUILLERMO"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "shopengine-quickview-trigger se-btn",
+                                          "title": "Quick View",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "i",
+                                            "attrs": {
+                                              "class": "shopengine-icon-quick_view_1"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "class": "button product_type_simple",
+                                          "aria-label": "Read more about “DR. BAÑO GUILLERMO”",
+                                          "href": "/encuentra-a-un-medico/medicos/neurocirugia/dr-bano-jimenez-guillermo-david/"
+                                        },
+                                        "children": [
+                                          "Read more"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "screen-reader-text",
+                                          "id": "woocommerce_loop_add_to_cart_link_describedby_3274"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "swiper-pagination"
+                            },
+                            "children": []
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "swiper-button-prev"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "class": "e-font-icon-svg e-fas-chevron-left",
+                                  "aria-hidden": "true",
+                                  "viewbox": "0 0 320 512",
+                                  "xmlns": "http://www.w3.org/2000/svg"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M34.52 239.03L228.87 44.69c9.37-9.37 24.57-9.37 33.94 0l22.67 22.67c9.36 9.36 9.37 24.52.04 33.9L131.49 256l154.02 154.75c9.34 9.38 9.32 24.54-.04 33.9l-22.67 22.67c-9.37 9.37-24.57 9.37-33.94 0L34.52 272.97c-9.37-9.37-9.37-24.57 0-33.94z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "swiper-button-next"
+                            },
+                            "children": [
+                              {
+                                "tag": "svg",
+                                "attrs": {
+                                  "class": "e-font-icon-svg e-fas-chevron-right",
+                                  "aria-hidden": "true",
+                                  "viewbox": "0 0 320 512",
+                                  "xmlns": "http://www.w3.org/2000/svg"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "path",
+                                    "attrs": {
+                                      "d": "M285.476 272.971L91.132 467.314c-9.373 9.373-24.569 9.373-33.941 0l-22.667-22.667c-9.357-9.357-9.375-24.522-.04-33.901L188.505 256 34.484 101.255c-9.335-9.379-9.317-24.544.04-33.901l22.667-22.667c9.373-9.373 24.569-9.373 33.941 0L285.475 239.03c9.373 9.372 9.373 24.568.001 33.941z"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-d99a946 e-con-full e-flex e-con e-parent",
+          "data-id": "d99a946",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-563e2bd e-con-full e-flex e-con e-child",
+              "data-id": "563e2bd",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-139cce9 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "139cce9",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_3281_3_6b1311d95966d"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "900",
+                                          "height": "900"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "¿Necesitas asistencia?"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Envía una solicitud de asistencia financiera."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-36b3b8e e-flex e-con-boxed e-con e-child",
+                  "data-id": "36b3b8e",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-8be46f5 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "8be46f5",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Más Información "
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-e2527cb e-con-full e-flex e-con e-child",
+              "data-id": "e2527cb",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-3b2ad6a jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "3b2ad6a",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_3281_4_6b1311d959dea"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "900",
+                                          "height": "900"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "Consejero financiero"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Discute las opciones que mejor se adapten a tus necesidades."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-c04b723 e-flex e-con-boxed e-con e-child",
+                  "data-id": "c04b723",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-38e3b78 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "38e3b78",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Más Información "
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-e08b9b7 e-con-full e-flex e-con e-child",
+              "data-id": "e08b9b7",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-9c281a4 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "9c281a4",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_3281_5_6b1311d95a4ab"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "900",
+                                          "height": "900"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "Paga tu factura"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Realiza un pago por teléfono, correo, en persona o en línea."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-b496ff9 e-flex e-con-boxed e-con e-child",
+                  "data-id": "b496ff9",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-091bf04 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "091bf04",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Más Información "
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-3485.css"
+  ]
+}

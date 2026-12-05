@@ -1,0 +1,2279 @@
+{
+  "path": "/contactanos/",
+  "title": "Contáctanos - Hospital Santamaria",
+  "description": "",
+  "sections": [
+    {
+      "text": "Inicio\nContáctanos"
+    },
+    {
+      "heading": "¿Cómo podemos ayudarte?",
+      "text": ""
+    },
+    {
+      "heading": "Obtener atención",
+      "text": "Explora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita."
+    },
+    {
+      "heading": "Directorio telefónico",
+      "text": "Busca en el directorio telefónico los contactos de programas y servicios."
+    },
+    {
+      "heading": "Facturación y seguros",
+      "text": "Contáctanos para asistencia con facturación, seguros y preguntas frecuentes."
+    },
+    {
+      "heading": "Contáctenos",
+      "text": ""
+    },
+    {
+      "heading": "Información",
+      "text": "Horario de oficina:\n7:30am - 5:00pm\n042404650\nHorario de atención:\n24 horas\n0983342724\nUbicación:\nLorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.\nEmail:\ninfo@hospitalsantamaria.com.ec"
+    },
+    {
+      "heading": "Redes Sociales",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2026/09/20260701_165843-2.webp",
+      "alt": ""
+    }
+  ],
+  "links": [
+    {
+      "href": "/website_5ce0ed14/home-page/",
+      "text": "Inicio"
+    },
+    {
+      "href": "tel:+59342404650",
+      "text": "042404650"
+    },
+    {
+      "href": "tel:+539983342724",
+      "text": "0983342724"
+    },
+    {
+      "href": "mailto:info@hospitalsantamaria.com.ec",
+      "text": "info@hospitalsantamaria.com.ec"
+    },
+    {
+      "href": "https://www.facebook.com/hospitalsantamariaec",
+      "text": "Facebook-f"
+    },
+    {
+      "href": "https://www.instagram.com/hospitalsantamariaec/",
+      "text": "Jki-instagram-1-light"
+    },
+    {
+      "href": "https://www.tiktok.com/@hospitalsantamariaec",
+      "text": "Tiktok"
+    },
+    {
+      "href": "https://www.linkedin.com/company/hospital-santamaria",
+      "text": "Linkedin-in"
+    },
+    {
+      "href": "https://x.com/HospiSantamaria",
+      "text": "X-twitter"
+    },
+    {
+      "href": "https://www.youtube.com/@hospitalsantamariaec",
+      "text": "Youtube"
+    }
+  ],
+  "iframe": null,
+  "kind": "page",
+  "layout": [
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "icon-list",
+                  "text": "Inicio\nContáctanos",
+                  "images": [],
+                  "links": [
+                    {
+                      "href": "/website_5ce0ed14/home-page/",
+                      "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tInicio\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\n\n\t\t\t\t\t\t\t\t\t\t\tContáctanos\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                    }
+                  ]
+                },
+                {
+                  "type": "heading",
+                  "text": "¿Cómo podemos ayudarte?",
+                  "images": [],
+                  "links": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "image",
+              "text": "",
+              "images": [
+                {
+                  "src": "/media/2026/09/20260701_165843-2.webp",
+                  "alt": ""
+                }
+              ],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "minHeight": "0vh",
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Obtener atención\nExplora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Obtén atención ahora",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Directorio telefónico\nBusca en el directorio telefónico los contactos de programas y servicios.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Ver directorio telefónico",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "jkit_icon_box",
+              "text": "Facturación y seguros\nContáctanos para asistencia con facturación, seguros y preguntas frecuentes.",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "button",
+                  "text": "Ver facturación y seguros",
+                  "images": [],
+                  "links": []
+                }
+              ],
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ],
+          "paddingTop": "35px",
+          "paddingBottom": "35px"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "heading",
+              "text": "Contáctenos",
+              "images": [],
+              "links": []
+            },
+            {
+              "type": "metform",
+              "text": "",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0em",
+          "paddingBottom": "0em"
+        },
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Información",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de oficina:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "7:30am - 5:00pm\n042404650",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+59342404650",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t042404650\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Horario de atención:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "24 horas\n0983342724",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "tel:+539983342724",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\t0983342724\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Ubicación:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Lorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador.",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "Email:",
+                      "images": [],
+                      "links": []
+                    },
+                    {
+                      "type": "icon-list",
+                      "text": "info@hospitalsantamaria.com.ec",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "mailto:info@hospitalsantamaria.com.ec",
+                          "text": "\n\n\t\t\t\t\t\t\t\t\t\t\tinfo@hospitalsantamaria.com.ec\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "minHeight": "0px",
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            },
+            {
+              "type": "column",
+              "children": [
+                {
+                  "type": "heading",
+                  "text": "Redes Sociales",
+                  "images": [],
+                  "links": []
+                },
+                {
+                  "type": "column",
+                  "children": [
+                    {
+                      "type": "social-icons",
+                      "text": "Facebook-f\nJki-instagram-1-light\nTiktok\nLinkedin-in\nX-twitter\nYoutube",
+                      "images": [],
+                      "links": [
+                        {
+                          "href": "https://www.facebook.com/hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tFacebook-f\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.instagram.com/hospitalsantamariaec/",
+                          "text": "\n\t\t\t\t\t\tJki-instagram-1-light\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.tiktok.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tTiktok\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.linkedin.com/company/hospital-santamaria",
+                          "text": "\n\t\t\t\t\t\tLinkedin-in\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://x.com/HospiSantamaria",
+                          "text": "\n\t\t\t\t\t\tX-twitter\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\t\t\n\t\t\t\t\t"
+                        },
+                        {
+                          "href": "https://www.youtube.com/@hospitalsantamariaec",
+                          "text": "\n\t\t\t\t\t\tYoutube\n\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t\n\t\t\t\t\t\n\t\t\t\t\t\t\n\t\t\t\t"
+                        }
+                      ]
+                    }
+                  ],
+                  "paddingTop": "20px",
+                  "paddingBottom": "20px"
+                }
+              ],
+              "minHeight": "0vh",
+              "paddingTop": "0px",
+              "paddingBottom": "0px"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "05px",
+      "paddingBottom": "5px"
+    },
+    {
+      "type": "row",
+      "children": [
+        {
+          "type": "column",
+          "children": [
+            {
+              "type": "google_maps",
+              "text": "",
+              "images": [],
+              "links": []
+            }
+          ],
+          "paddingTop": "0px",
+          "paddingBottom": "0px"
+        }
+      ],
+      "paddingTop": "05em",
+      "paddingBottom": "5em"
+    }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-490",
+      "data-elementor-id": "490",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-7f3bd4ea e-con-full e-flex e-con e-parent",
+          "data-id": "7f3bd4ea",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-779d91a5 e-con-full e-flex e-con e-child",
+              "data-id": "779d91a5",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-2fe93d23 e-con-full e-flex e-con e-child",
+                  "data-id": "2fe93d23",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-328a0c69 elementor-icon-list--layout-inline elementor-mobile-align-center elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                      "data-id": "328a0c69",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "ul",
+                            "attrs": {
+                              "class": "elementor-icon-list-items elementor-inline-items"
+                            },
+                            "children": [
+                              {
+                                "tag": "li",
+                                "attrs": {
+                                  "class": "elementor-icon-list-item elementor-inline-item"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "href": "/website_5ce0ed14/home-page/"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-text"
+                                        },
+                                        "children": [
+                                          "Inicio"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "li",
+                                "attrs": {
+                                  "class": "elementor-icon-list-item elementor-inline-item"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {},
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-text"
+                                        },
+                                        "children": [
+                                          "Contáctanos"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-20529ec2 elementor-widget elementor-widget-heading",
+                      "data-id": "20529ec2",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "h3",
+                            "attrs": {
+                              "class": "elementor-heading-title elementor-size-default"
+                            },
+                            "children": [
+                              "¿Cómo podemos ayudarte?"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-6b044c41 e-con-full e-flex e-con e-child",
+              "data-id": "6b044c41",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-65f5e0ee elementor-widget elementor-widget-image",
+                  "data-id": "65f5e0ee",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-full size-full wp-image-5830",
+                          "alt": "",
+                          "src": "/media/2026/09/20260701_165843-2.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-e08d5ae e-con-full e-flex e-con e-parent",
+          "data-id": "e08d5ae",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-2c9a25f1 e-con-full e-flex e-con e-child",
+              "data-id": "2c9a25f1",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-570ca688 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "570ca688",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_490_2_6b12fac9c61f9"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "700",
+                                          "height": "700"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "Obtener atención"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Explora las opciones de atención del Hospital Santamaria, encuentra un doctor y programa una cita."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-cb7d023 e-flex e-con-boxed e-con e-child",
+                  "data-id": "cb7d023",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-5cb86739 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "5cb86739",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Obtén atención ahora"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-7cbf26e5 e-con-full e-flex e-con e-child",
+              "data-id": "7cbf26e5",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-487b91d0 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "487b91d0",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_490_3_6b12fac9c6917"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "700",
+                                          "height": "700"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "Directorio telefónico"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Busca en el directorio telefónico los contactos de programas y servicios."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-1d4cb07 e-flex e-con-boxed e-con e-child",
+                  "data-id": "1d4cb07",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-6979d8d6 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "6979d8d6",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Ver directorio telefónico"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-59ae52f5 e-con-full e-flex e-con e-child",
+              "data-id": "59ae52f5",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-5b1bb5f3 jkit-equal-height-disable elementor-widget elementor-widget-jkit_icon_box",
+                  "data-id": "5b1bb5f3",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "jeg-elementor-kit jkit-icon-box icon-position-left elementor-animation- jeg_module_490_4_6b12fac9c7072"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "jkit-icon-box-wrapper hover-from-left"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-header elementor-animation-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "icon style-color"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "class": "attachment-full size-full",
+                                          "alt": "",
+                                          "width": "700",
+                                          "height": "700"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "icon-box icon-box-body"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h4",
+                                    "attrs": {
+                                      "class": "title"
+                                    },
+                                    "children": [
+                                      "Facturación y seguros"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "p",
+                                    "attrs": {
+                                      "class": "icon-box-description"
+                                    },
+                                    "children": [
+                                      "Contáctanos para asistencia con facturación, seguros y preguntas frecuentes."
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-1020313 e-flex e-con-boxed e-con e-child",
+                  "data-id": "1020313",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-12ba8092 elementor-align-justify elementor-widget elementor-widget-button",
+                          "data-id": "12ba8092",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-button-wrapper"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "elementor-button elementor-button-link elementor-size-sm"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {
+                                          "class": "elementor-button-content-wrapper"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-icon"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "i",
+                                                "attrs": {
+                                                  "class": "jki jki-arrow-right-solid",
+                                                  "aria-hidden": "true"
+                                                },
+                                                "children": []
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-button-text"
+                                            },
+                                            "children": [
+                                              "Ver facturación y seguros"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-4e33da7c e-con-full e-flex e-con e-parent",
+          "data-id": "4e33da7c",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-2e20e39f e-con-full e-flex e-con e-child",
+              "data-id": "2e20e39f",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-8aa8d0a elementor-widget elementor-widget-heading",
+                  "data-id": "8aa8d0a",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "h3",
+                        "attrs": {
+                          "class": "elementor-heading-title elementor-size-default"
+                        },
+                        "children": [
+                          "Contáctenos"
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-480437f4 elementor-widget__width-initial elementor-widget elementor-widget-metform",
+                  "data-id": "480437f4",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "mf_slide_direction_horizontal no mf-scroll-top-no",
+                          "id": "mf-response-props-id-493"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "formpicker_warper formpicker_warper_editable"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "mf-widget-container"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "mf-form-wrapper",
+                                      "id": "metform-wrap-480437f4-493"
+                                    },
+                                    "children": []
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-4c762b54 e-con-full e-flex e-con e-child",
+              "data-id": "4c762b54",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-7a21dade e-flex e-con-boxed e-con e-child",
+                  "data-id": "7a21dade",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-9c7fe16 elementor-widget elementor-widget-heading",
+                          "data-id": "9c7fe16",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "h2",
+                                "attrs": {
+                                  "class": "elementor-heading-title elementor-size-default"
+                                },
+                                "children": [
+                                  "Información"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-1ffc4169 e-flex e-con-boxed e-con e-child",
+                          "data-id": "1ffc4169",
+                          "data-element_type": "container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "e-con-inner"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-2e8e70fe elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "2e8e70fe",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-icon"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fas-clock",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 512 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M256,8C119,8,8,119,8,256S119,504,256,504,504,393,504,256,393,8,256,8Zm92.49,313h0l-20,25a16,16,0,0,1-22.49,2.5h0l-67-49.72a40,40,0,0,1-15-31.23V112a16,16,0,0,1,16-16h32a16,16,0,0,1,16,16V256l58,42.5A16,16,0,0,1,348.49,321Z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "Horario de oficina: "
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-77bef194 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "77bef194",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "7:30am - 5:00pm"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "tel:+59342404650"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-icon"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "i",
+                                                        "attrs": {
+                                                          "class": "jki jki-phone-light",
+                                                          "aria-hidden": "true"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "042404650"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-519a3a67 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "519a3a67",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-icon"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fas-phone-alt",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 512 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M497.39 361.8l-112-48a24 24 0 0 0-28 6.9l-49.6 60.6A370.66 370.66 0 0 1 130.6 204.11l60.6-49.6a23.94 23.94 0 0 0 6.9-28l-48-112A24.16 24.16 0 0 0 122.6.61l-104 24A24 24 0 0 0 0 48c0 256.5 207.9 464 464 464a24 24 0 0 0 23.4-18.6l24-104a24.29 24.29 0 0 0-14.01-27.6z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "Horario de atención: "
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-7722d018 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "7722d018",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "24 horas"
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "tel:+539983342724"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-icon"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": {
+                                                          "class": "e-font-icon-svg e-far-hospital",
+                                                          "aria-hidden": "true",
+                                                          "viewbox": "0 0 448 512",
+                                                          "xmlns": "http://www.w3.org/2000/svg"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "path",
+                                                            "attrs": {
+                                                              "d": "M128 244v-40c0-6.627 5.373-12 12-12h40c6.627 0 12 5.373 12 12v40c0 6.627-5.373 12-12 12h-40c-6.627 0-12-5.373-12-12zm140 12h40c6.627 0 12-5.373 12-12v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12zm-76 84v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12h40c6.627 0 12-5.373 12-12zm76 12h40c6.627 0 12-5.373 12-12v-40c0-6.627-5.373-12-12-12h-40c-6.627 0-12 5.373-12 12v40c0 6.627 5.373 12 12 12zm180 124v36H0v-36c0-6.627 5.373-12 12-12h19.5V85.035C31.5 73.418 42.245 64 55.5 64H144V24c0-13.255 10.745-24 24-24h112c13.255 0 24 10.745 24 24v40h88.5c13.255 0 24 9.418 24 21.035V464H436c6.627 0 12 5.373 12 12zM79.5 463H192v-67c0-6.627 5.373-12 12-12h40c6.627 0 12 5.373 12 12v67h112.5V112H304v24c0 13.255-10.745 24-24 24H168c-13.255 0-24-10.745-24-24v-24H79.5v351zM266 64h-26V38a6 6 0 0 0-6-6h-20a6 6 0 0 0-6 6v26h-26a6 6 0 0 0-6 6v20a6 6 0 0 0 6 6h26v26a6 6 0 0 0 6 6h20a6 6 0 0 0 6-6V96h26a6 6 0 0 0 6-6V70a6 6 0 0 0-6-6z"
+                                                            },
+                                                            "children": []
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "0983342724"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-54628f64 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "54628f64",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-icon"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fas-map-marker-alt",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 384 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M172.268 501.67C26.97 291.031 0 269.413 0 192 0 85.961 85.961 0 192 0s192 85.961 192 192c0 77.413-26.97 99.031-172.268 309.67-9.535 13.774-29.93 13.773-39.464 0zM192 272c44.183 0 80-35.817 80-80s-35.817-80-80-80-80 35.817-80 80 35.817 80 80 80z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              },
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "Ubicación: "
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-5ba596a8 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "5ba596a8",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "span",
+                                                "attrs": {
+                                                  "class": "elementor-icon-list-text"
+                                                },
+                                                "children": [
+                                                  "Lorenzo de Garaycoa 3209 y Argentina, Guayaquil, Ecuador."
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-693274d2 elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "data-id": "693274d2",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {},
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-icon"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "svg",
+                                                        "attrs": {
+                                                          "class": "e-font-icon-svg e-fas-envelope",
+                                                          "aria-hidden": "true",
+                                                          "viewbox": "0 0 512 512",
+                                                          "xmlns": "http://www.w3.org/2000/svg"
+                                                        },
+                                                        "children": [
+                                                          {
+                                                            "tag": "path",
+                                                            "attrs": {
+                                                              "d": "M502.3 190.8c3.9-3.1 9.7-.2 9.7 4.7V400c0 26.5-21.5 48-48 48H48c-26.5 0-48-21.5-48-48V195.6c0-5 5.7-7.8 9.7-4.7 22.4 17.4 52.1 39.5 154.1 113.6 21.1 15.4 56.7 47.8 92.2 47.6 35.7.3 72-32.8 92.3-47.6 102-74.1 131.6-96.3 154-113.7zM256 320c23.2.4 56.6-29.2 73.4-41.4 132.7-96.3 142.8-104.7 173.4-128.7 5.8-4.5 9.2-11.5 9.2-18.9v-19c0-26.5-21.5-48-48-48H48C21.5 64 0 85.5 0 112v19c0 7.4 3.4 14.3 9.2 18.9 30.6 23.9 40.7 32.4 173.4 128.7 16.8 12.2 50.2 41.8 73.4 41.4z"
+                                                            },
+                                                            "children": []
+                                                          }
+                                                        ]
+                                                      }
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "Email: "
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-66816825 elementor-widget__width-initial elementor-icon-list--layout-traditional elementor-list-item-link-full_width elementor-widget elementor-widget-icon-list",
+                                  "id": "email",
+                                  "data-id": "66816825",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "ul",
+                                        "attrs": {
+                                          "class": "elementor-icon-list-items"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "li",
+                                            "attrs": {
+                                              "class": "elementor-icon-list-item"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "href": "mailto:info@hospitalsantamaria.com.ec"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-icon-list-text"
+                                                    },
+                                                    "children": [
+                                                      "info@hospitalsantamaria.com.ec"
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              },
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-5bf49a9a e-flex e-con-boxed e-con e-child",
+                  "data-id": "5bf49a9a",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "e-con-inner"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-161f8b5c elementor-widget elementor-widget-heading",
+                          "data-id": "161f8b5c",
+                          "data-element_type": "widget"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-widget-container"
+                            },
+                            "children": [
+                              {
+                                "tag": "h2",
+                                "attrs": {
+                                  "class": "elementor-heading-title elementor-size-default"
+                                },
+                                "children": [
+                                  "Redes Sociales"
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-element elementor-element-44228454 e-flex e-con-boxed e-con e-child",
+                          "data-id": "44228454",
+                          "data-element_type": "container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "e-con-inner"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "elementor-element elementor-element-22011adc e-grid-align-left elementor-shape-rounded elementor-grid-0 elementor-widget elementor-widget-social-icons",
+                                  "data-id": "22011adc",
+                                  "data-element_type": "widget"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "elementor-widget-container"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "elementor-social-icons-wrapper elementor-grid",
+                                          "role": "list"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-facebook-f elementor-repeater-item-1d78e93",
+                                                  "href": "https://www.facebook.com/hospitalsantamariaec"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "Facebook-f"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fab-facebook-f",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 320 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M279.14 288l14.22-92.66h-88.91v-60.13c0-25.35 12.42-50.06 52.24-50.06h40.42V6.26S260.43 0 225.36 0c-73.22 0-121.08 44.38-121.08 124.72v70.62H22.89V288h81.39v224h100.17V288z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-jki-instagram-1-light elementor-repeater-item-88cddf2",
+                                                  "href": "https://www.instagram.com/hospitalsantamariaec/"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "Jki-instagram-1-light"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "i",
+                                                    "attrs": {
+                                                      "class": "jki jki-instagram-1-light",
+                                                      "aria-hidden": "true"
+                                                    },
+                                                    "children": []
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-tiktok elementor-repeater-item-dbdb1bc",
+                                                  "href": "https://www.tiktok.com/@hospitalsantamariaec"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "Tiktok"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fab-tiktok",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 448 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M448,209.91a210.06,210.06,0,0,1-122.77-39.25V349.38A162.55,162.55,0,1,1,185,188.31V278.2a74.62,74.62,0,1,0,52.23,71.18V0l88,0a121.18,121.18,0,0,0,1.86,22.17h0A122.18,122.18,0,0,0,381,102.39a121.43,121.43,0,0,0,67,20.14Z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-linkedin-in elementor-repeater-item-58c06be",
+                                                  "href": "https://www.linkedin.com/company/hospital-santamaria"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "Linkedin-in"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fab-linkedin-in",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 448 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M100.28 448H7.4V148.9h92.88zM53.79 108.1C24.09 108.1 0 83.5 0 53.8a53.79 53.79 0 0 1 107.58 0c0 29.7-24.1 54.3-53.79 54.3zM447.9 448h-92.68V302.4c0-34.7-.7-79.2-48.29-79.2-48.29 0-55.69 37.7-55.69 76.7V448h-92.78V148.9h89.08v40.8h1.3c12.4-23.5 42.69-48.3 87.88-48.3 94 0 111.28 61.9 111.28 142.3V448z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-x-twitter elementor-repeater-item-5689b6f",
+                                                  "href": "https://x.com/HospiSantamaria"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "X-twitter"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fab-x-twitter",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 512 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M389.2 48h70.6L305.6 224.2 487 464H345L233.7 318.6 106.5 464H35.8L200.7 275.5 26.8 48H172.4L272.9 180.9 389.2 48zM364.4 421.8h39.1L151.1 88h-42L364.4 421.8z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          },
+                                          {
+                                            "tag": "span",
+                                            "attrs": {
+                                              "class": "elementor-grid-item",
+                                              "role": "listitem"
+                                            },
+                                            "children": [
+                                              {
+                                                "tag": "a",
+                                                "attrs": {
+                                                  "class": "elementor-icon elementor-social-icon elementor-social-icon-youtube elementor-repeater-item-abcc8fc",
+                                                  "href": "https://www.youtube.com/@hospitalsantamariaec"
+                                                },
+                                                "children": [
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {
+                                                      "class": "elementor-screen-only"
+                                                    },
+                                                    "children": [
+                                                      "Youtube"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "svg",
+                                                    "attrs": {
+                                                      "class": "e-font-icon-svg e-fab-youtube",
+                                                      "aria-hidden": "true",
+                                                      "viewbox": "0 0 576 512",
+                                                      "xmlns": "http://www.w3.org/2000/svg"
+                                                    },
+                                                    "children": [
+                                                      {
+                                                        "tag": "path",
+                                                        "attrs": {
+                                                          "d": "M549.655 124.083c-6.281-23.65-24.787-42.276-48.284-48.597C458.781 64 288 64 288 64S117.22 64 74.629 75.486c-23.497 6.322-42.003 24.947-48.284 48.597-11.412 42.867-11.412 132.305-11.412 132.305s0 89.438 11.412 132.305c6.281 23.65 24.787 41.5 48.284 47.821C117.22 448 288 448 288 448s170.78 0 213.371-11.486c23.497-6.321 42.003-24.171 48.284-47.821 11.412-42.867 11.412-132.305 11.412-132.305s0-89.438-11.412-132.305zm-317.51 213.508V175.185l142.739 81.205-142.739 81.201z"
+                                                        },
+                                                        "children": []
+                                                      }
+                                                    ]
+                                                  }
+                                                ]
+                                              }
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-7e73398b e-flex e-con-boxed e-con e-parent",
+          "data-id": "7e73398b",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "e-con-inner"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-64ac3f4b e-con-full e-flex e-con e-child",
+                  "data-id": "64ac3f4b",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-6d13568d elementor-widget elementor-widget-google_maps",
+                      "data-id": "6d13568d",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "elementor-custom-embed"
+                            },
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-490.css"
+  ]
+}

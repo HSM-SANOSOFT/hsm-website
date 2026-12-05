@@ -1,0 +1,305 @@
+{
+  "path": "/nosotros/investigacion-y-docencia/",
+  "title": "Investigación y Docencia - Hospital Santamaria",
+  "description": "Hospital Santamaria en Guayaquil se destaca en la investigación médica y la docencia, promoviendo avances en salud y formación continua para profesionales médicos.",
+  "sections": [
+    {
+      "heading": "Investigación y Docencia",
+      "text": ""
+    }
+  ],
+  "images": [
+    {
+      "src": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos-pdf.jpg",
+      "alt": "thumbnail of Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos"
+    },
+    {
+      "src": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika-pdf.jpg",
+      "alt": "thumbnail of Manifestaciones Neurológicas Asociadas a Infección por Virus Zika"
+    },
+    {
+      "src": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure-pdf.jpg",
+      "alt": "thumbnail of Use of noninvasive mechanical ventilation with pressure"
+    }
+  ],
+  "links": [
+    {
+      "href": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf",
+      "text": "Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos"
+    },
+    {
+      "href": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika.pdf",
+      "text": "Manifestaciones Neurológicas Asociadas a Infección por Virus Zika"
+    },
+    {
+      "href": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure.pdf",
+      "text": "Use of noninvasive mechanical ventilation with pressure"
+    }
+  ],
+  "iframe": null,
+  "kind": "page",
+  "layout": [
+    {
+      "type": "column",
+      "children": [
+        {
+          "type": "shortcode",
+          "text": "Investigación y Docencia\nImage\nTitle\nEnfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos\nManifestaciones Neurológicas Asociadas a Infección por Virus Zika\nUse of noninvasive mechanical ventilation with pressure",
+          "images": [
+            {
+              "src": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos-pdf.jpg",
+              "alt": "thumbnail of Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos"
+            },
+            {
+              "src": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika-pdf.jpg",
+              "alt": "thumbnail of Manifestaciones Neurológicas Asociadas a Infección por Virus Zika"
+            },
+            {
+              "src": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure-pdf.jpg",
+              "alt": "thumbnail of Use of noninvasive mechanical ventilation with pressure"
+            }
+          ],
+          "links": [
+            {
+              "href": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf",
+              "text": "Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika.pdf",
+              "text": "Manifestaciones Neurológicas Asociadas a Infección por Virus Zika\n\t\t\t\n\t\t\t\n\t\t\t\t\t\t\t\t\t\t\t\t\t\t\n\t\t\t\t"
+            },
+            {
+              "href": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure.pdf",
+              "text": "Use of noninvasive mechanical ventilation with pressure\n\t\t\t\n\t\t\t\n\t\t\t\t\t \n\t\t\t\t\n\t\t\t\n\t\t\t\t\n\t\n\n\n\t\t\t\t\t\t\n\t\t\t\t"
+            }
+          ]
+        }
+      ],
+      "paddingTop": "5em",
+      "paddingBottom": "5em"
+    }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-1091",
+      "data-elementor-id": "1091",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-73fc774 e-con-full e-flex e-con e-parent",
+          "data-id": "73fc774",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-d84b656 elementor-widget elementor-widget-shortcode",
+              "data-id": "d84b656",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-shortcode"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "cf-app",
+                          "id": "cf-app"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "cf-main"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "cf-container"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h1",
+                                    "attrs": {
+                                      "class": "cf-title"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "img",
+                                        "attrs": {
+                                          "alt": ""
+                                        },
+                                        "children": []
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Investigación y Docencia"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "cf-table-my-wrap"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Image"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Title"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos",
+                                              "src": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf"
+                                            },
+                                            "children": [
+                                              "Enfermedad Cerebrovascular en el Ecuador Analisis de los Ultimos"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of Manifestaciones Neurológicas Asociadas a Infección por Virus Zika",
+                                              "src": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/Manifestaciones-Neurologicas-Asociadas-a-Infeccion-por-Virus-Zika.pdf"
+                                            },
+                                            "children": [
+                                              "Manifestaciones Neurológicas Asociadas a Infección por Virus Zika"
+                                            ]
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": "cf-column-thumbnail"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "img",
+                                            "attrs": {
+                                              "class": "cf-thumbnail-image cf-portrait cf-pdf",
+                                              "alt": "thumbnail of Use of noninvasive mechanical ventilation with pressure",
+                                              "src": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure-pdf.jpg"
+                                            },
+                                            "children": []
+                                          }
+                                        ]
+                                      },
+                                      {
+                                        "tag": "div",
+                                        "attrs": {
+                                          "class": "flex"
+                                        },
+                                        "children": [
+                                          {
+                                            "tag": "a",
+                                            "attrs": {
+                                              "class": "cf-icon icon-pdf cf-hidden",
+                                              "href": "/media/2024/07/Use-of-noninvasive-mechanical-ventilation-with-pressure.pdf"
+                                            },
+                                            "children": [
+                                              "Use of noninvasive mechanical ventilation with pressure"
+                                            ]
+                                          }
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-1091.css"
+  ]
+}
