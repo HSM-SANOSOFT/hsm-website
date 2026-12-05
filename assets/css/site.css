@@ -151,6 +151,12 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
 .specialty-filters button { font-size: .9rem; }
 @media (max-width: 800px) { .directory.page-content { width: calc(100% - 36px); } .directory-columns { grid-template-columns: 1fr; } }
 @media (min-width: 801px) {
+  .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(1) { min-height: 508px; }
+  .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(2) { gap: 20px; padding-left: 2.4%; padding-right: 2.4%; }
+  .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(2) > .layout-column:first-child { flex: 0 0 70%; }
+  .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(2) > .layout-column:last-child { flex: 0 0 30%; }
+}
+@media (min-width: 801px) {
   .page-body:has(.contact-form) .source-layout > .layout-top:nth-child(1) { min-height: 687px; }
   .page-body:has(.contact-form) .source-layout > .layout-top:nth-child(2) { min-height: 548px; }
   .page-body:has(.contact-form) .source-layout > .layout-top:nth-child(3) { min-height: 844px; align-items: flex-start; }
