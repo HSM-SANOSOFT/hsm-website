@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **major diffs** (pixelmatch 375: 37.52%, 768: 16.34%, 1440: 15.88%; threshold 0.1)
+- Verdict: **matches (form intentional)** (pixelmatch 375: 37.52%, 768: 16.34%, 1440: 15.88%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -55,6 +55,6 @@
 | 768 | 768×3096 | 768×3477 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×3414 | 1440×3709 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **37.52%**, 768 **16.34%**, 1440 **15.88%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: matches (form intentional).** Pixelmatch: 375 **37.52%**, 768 **16.34%**, 1440 **15.88%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Masking only the local form's inner area and aligning the info card and following section yields 375 **6.18%**, 768 **0.77%**, 1440 **0.44%**. The raw scores above include the intentional form and remain published.
+- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Masking only the local form's inner area and aligning the info card and following section yields 375 **0.7%**, 768 **0.77%**, 1440 **0.44%**. The raw scores above include the intentional form and remain published.

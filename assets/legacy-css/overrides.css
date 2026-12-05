@@ -59,3 +59,8 @@ body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-sli
 }
 body[data-legacy-path^="/encuentra-a-un-medico/medicos/"] .woocommerce-product-gallery { opacity: 0; }
 .elementor .jkit-accordion .card-header-button[type="button"] { width: 100%; white-space: normal; text-align: start; }
+/* The source text-editor closes its paragraphs after a list; its empty
+   paragraph margins are not represented in the sanitized tree. */
+body[data-legacy-path="/servicios/cirugia-bariatrica/"] .elementor-649 [data-id="12be5135"] .elementor-widget-container,
+body[data-legacy-path="/servicios/cirugia-bariatrica/"] .elementor-649 [data-id="7fc0f8a3"] .elementor-widget-container,
+body[data-legacy-path="/servicios/cirugia-bariatrica/"] .elementor-649 [data-id="7504dfca"] .elementor-widget-container { padding-bottom: 14.4px; }

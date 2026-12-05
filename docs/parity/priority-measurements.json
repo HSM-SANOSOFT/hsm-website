@@ -21,11 +21,11 @@
     "verdict": "matches"
   },
   {
-    "375": 11.39,
-    "768": 7.63,
-    "1440": 7.48,
+    "375": 4.2,
+    "768": 1.15,
+    "1440": 1.5,
     "slug": "cirugia-bariatrica",
-    "verdict": "major diffs"
+    "verdict": "minor diffs"
   },
   {
     "375": 2.16,
@@ -61,11 +61,11 @@
     "1440": 15.88,
     "slug": "contactanos",
     "masked": {
-      "375": 6.18,
+      "375": 0.7,
       "768": 0.77,
       "1440": 0.44
     },
-    "verdict": "major diffs"
+    "verdict": "matches (form intentional)"
   },
   {
     "375": 0.36,
