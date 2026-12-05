@@ -1,14 +1,15 @@
 <script setup lang="ts">
 import type { Page } from '../domain/page'
+import type { Doctor } from '../domain/doctor'
 import ContactForm from './ContactForm.vue'
 
-defineProps<{ page: Page }>()
+defineProps<{ page: Page; doctors?: Doctor[] }>()
 </script>
 
 <template>
   <div class="page-body" :class="{ 'page-home': page.path === '/', 'page-article': page.kind === 'post' }">
     <div v-if="page.layout?.length && page.layout.every(block => block.children?.every(child => child.type === 'shortcode'))" class="page-content"><h1>{{ page.sections.find(section => section.heading)?.heading }}</h1></div>
-    <LegacyNode v-if="page.legacy" :node="page.legacy" />
+    <LegacyNode v-if="page.legacy" :node="page.legacy" :doctors="doctors" />
     <div v-else-if="page.layout?.length" class="source-layout">
       <LayoutBlock v-for="(block, index) in page.layout" :key="index" :block="block" :level="0" />
     </div>

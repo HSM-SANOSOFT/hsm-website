@@ -32,6 +32,10 @@ test('doctor archive keeps the original shopengine grid and twelve first-page po
   const cards = page.locator('.elementor-3524 .products.columns-4 > li')
   await expect(cards).toHaveCount(12)
   await expect(cards.first().locator('img').first()).toHaveAttribute('alt', 'AUCANCELA GINA')
+  await expect(page.getByRole('searchbox', { name: 'Buscar médicos' })).toBeVisible()
+  await page.getByRole('searchbox', { name: 'Buscar médicos' }).fill('HIDALGO')
+  await expect(page.locator('.elementor-3524 .legacy-doctor-search .search-results > li')).toHaveCount(1)
+  await expect(page.locator('.elementor-3524 .legacy-doctor-search .search-results > li')).toContainText('DR. HIDALGO ALEX')
 })
 
 test('fixes the five documented source overflow cases', async ({ page }) => {
