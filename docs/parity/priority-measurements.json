@@ -35,11 +35,11 @@
     "verdict": "minor diffs"
   },
   {
-    "375": 44.81,
-    "768": 33.6,
-    "1440": 0.36,
+    "375": 0.36,
+    "768": 0.15,
+    "1440": 0.27,
     "slug": "encuentra-a-un-medico",
-    "verdict": "major diffs"
+    "verdict": "matches"
   },
   {
     "375": 33.64,

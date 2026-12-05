@@ -38,6 +38,15 @@ test('doctor archive keeps the original shopengine grid and twelve first-page po
   await expect(page.locator('.elementor-3524 .legacy-doctor-search .search-results > li')).toContainText('DR. HIDALGO ALEX')
 })
 
+test('doctor archive stacks full-width profile cards on phone and tablet', async ({ page }) => {
+  for (const width of [375, 768]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/encuentra-a-un-medico/')
+    const metrics = await page.locator('.elementor-3524 .products.columns-4').evaluate(node => ({ grid: node.getBoundingClientRect().width, first: node.querySelector('li')!.getBoundingClientRect().width }))
+    expect(metrics.first / metrics.grid, `${width}px`).toBeGreaterThan(0.95)
+  }
+})
+
 test('fixes the five documented source overflow cases', async ({ page }) => {
   for (const [path, width] of [['/lopd-2/', 375], ['/encuentra-a-un-medico/', 768], ['/noticia/', 1440], ['/nosotros/investigacion-y-docencia/', 375], ['/', 768]] as const) {
     await page.setViewportSize({ width, height: 900 })

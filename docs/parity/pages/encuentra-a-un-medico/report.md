@@ -1,7 +1,7 @@
 # Encuentra a un Medico - Hospital Santamaria
 
 - URL: /encuentra-a-un-medico/
-- Verdict: **major diffs** (pixelmatch 375: 44.81%, 768: 33.6%, 1440: 0.36%; threshold 0.1)
+- Verdict: **matches** (pixelmatch 375: 0.36%, 768: 0.15%, 1440: 0.27%; threshold 0.1)
 - Capture: /root/import/site/encuentra-a-un-medico.html
 - Content checklist: **0/0** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -30,8 +30,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×9000 | 375×4344 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-375.png) · [Nuxt](new-375.png) |
-| 768 | 1623×11200 | 768×3892 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-768.png) · [Nuxt](new-768.png) |
+| 375 | 375×9000 | 375×9000 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-375.png) · [Nuxt](new-375.png) |
+| 768 | 1623×11200 | 768×11200 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×2705 | 1440×2705 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **44.81%**, 768 **33.6%**, 1440 **0.36%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: matches.** Pixelmatch: 375 **0.36%**, 768 **0.15%**, 1440 **0.27%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
