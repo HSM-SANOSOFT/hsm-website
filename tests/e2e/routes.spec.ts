@@ -40,6 +40,15 @@ test('home associates source headings with their own image panels and action lin
   await expect(section).toHaveCSS('background-image', /20260703_110547\.jpg/)
   await expect(section.getByRole('link', { name: /m[aá]s información/i })).toBeVisible()
   await expect(page.locator('main .source-layout > .layout-panel')).toHaveCount(10)
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.reload()
+  const dimensions = await page.evaluate(() => {
+    const sections = [...document.querySelectorAll('.page-home .source-layout > .layout-top')]
+    return { logoBand: Math.round(sections[1]!.getBoundingClientRect().height), services: Math.round(sections[4]!.getBoundingClientRect().height), news: Math.round(sections[8]!.getBoundingClientRect().height) }
+  })
+  expect(dimensions.logoBand).toBeLessThan(360)
+  expect(dimensions.services).toBeLessThan(710)
+  expect(dimensions.news).toBeLessThan(650)
 })
 
 test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {

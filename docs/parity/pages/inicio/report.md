@@ -64,12 +64,12 @@
 ## Live visual review
 
 - Baseline: read-only GETs of the live public page on 2026-12-04; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.jpg): four top-to-bottom bands, live on the left, Nuxt on the right. Compare the original 375/768 captures as well before downgrading a verdict.
+- [Compact 1440 side-by-side](compare-1440.jpg): four fixed-distance bands from the top, live on the left, Nuxt on the right. Compare the original 375/768 captures as well before downgrading a verdict.
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
 | 375 | 375×10710 | 375×13724 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
 | 768 | 862×4914 | 768×8540 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6431 | 1440×6986 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
+| 1440 | 1440×6431 | 1440×6318 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
 
 - **Current verdict: major diffs** — pending section-by-section assessment against the new live baseline. Do not infer a match from matching text or screenshot heights.

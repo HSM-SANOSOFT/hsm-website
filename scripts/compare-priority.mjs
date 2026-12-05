@@ -31,18 +31,20 @@ for (const [slug, path] of selected) {
     const [source, nuxt] = await Promise.all([sharp(live).metadata(), sharp(target).metadata()])
     rows.push(`| ${width} | ${source.width}×${source.height} | ${nuxt.width}×${nuxt.height} | [Live baseline](${live}) · [Nuxt](new-${width}.png) |`)
     if (width === 1440) {
-      // Divide both pages into equivalent *relative* quarters. Each side
-      // retains its original ordering and proportions within each quarter;
-      // differing section boundaries stay visible instead of being hidden.
+      // Four equal-height, top-anchored bands preserve actual distance from
+      // the top of each page. Do not rescale each page to the same total
+      // height: that would hide spacing/section-position differences.
       const tiles = []
       const tileWidth = 570
       const tileHeight = 840
+      const scale = tileWidth / Math.max(source.width, nuxt.width)
+      const bandHeight = Math.round(tileHeight / scale)
       for (let quarter = 0; quarter < 4; quarter++) {
         for (const [side, file, meta] of [[0, live, source], [1, target, nuxt]]) {
-          const y = Math.floor(meta.height * quarter / 4)
-          const bottom = Math.floor(meta.height * (quarter + 1) / 4)
-          const clipped = await sharp(file).extract({ left: 0, top: y, width: meta.width, height: Math.max(1, bottom - y) }).resize(tileWidth, tileHeight, { fit: 'contain', background: '#ffffff' }).png().toBuffer()
-          tiles.push({ input: clipped, left: side * (tileWidth + 16) + 12, top: quarter * (tileHeight + 32) + 42 })
+          const y = bandHeight * quarter
+          const available = Math.min(bandHeight, meta.height - y)
+          const clipped = available > 0 ? await sharp(file).extract({ left: 0, top: y, width: meta.width, height: available }).resize({ width: tileWidth }).png().toBuffer() : null
+          if (clipped) tiles.push({ input: clipped, left: side * (tileWidth + 16) + 12, top: quarter * (tileHeight + 32) + 42 })
         }
       }
       const label = Buffer.from('<svg width="1180" height="32"><rect width="1180" height="32" fill="#13448c"/><text x="15" y="23" fill="white" font-size="18" font-family="sans-serif">LIVE — 1440</text><text x="607" y="23" fill="white" font-size="18" font-family="sans-serif">NUXT — 1440</text></svg>')
@@ -54,7 +56,7 @@ for (const [slug, path] of selected) {
   let text = await readFile(report, 'utf8')
   const marker = '\n## Live visual review\n'
   text = text.split(marker)[0]
-  text += `${marker}\n- Baseline: read-only GETs of the live public page on 2026-12-04; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in \`/root/import/screens-live/\`.\n- [Compact 1440 side-by-side](compare-1440.jpg): four top-to-bottom bands, live on the left, Nuxt on the right. Compare the original 375/768 captures as well before downgrading a verdict.\n\n| Width | Live | Nuxt | Captures |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n- **Current verdict: major diffs** — pending section-by-section assessment against the new live baseline. Do not infer a match from matching text or screenshot heights.\n`
+  text += `${marker}\n- Baseline: read-only GETs of the live public page on 2026-12-04; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in \`/root/import/screens-live/\`.\n- [Compact 1440 side-by-side](compare-1440.jpg): four fixed-distance bands from the top, live on the left, Nuxt on the right. Compare the original 375/768 captures as well before downgrading a verdict.\n\n| Width | Live | Nuxt | Captures |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n- **Current verdict: major diffs** — pending section-by-section assessment against the new live baseline. Do not infer a match from matching text or screenshot heights.\n`
   await writeFile(report, text)
   console.log(`${slug}: comparison and 375/768/1440 Nuxt captures written`)
 }
