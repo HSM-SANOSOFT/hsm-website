@@ -63,6 +63,7 @@
                                     "attrs": {
                                       "width": "undefined",
                                       "height": "undefined",
+                                      "viewbox": "0 0 14 14",
                                       "xmlns": "http://www.w3.org/2000/svg"
                                     },
                                     "children": [
@@ -241,6 +242,7 @@
                                             "attrs": {
                                               "class": "e-font-icon-svg e-fas-times",
                                               "aria-hidden": "true",
+                                              "viewbox": "0 0 352 512",
                                               "xmlns": "http://www.w3.org/2000/svg"
                                             },
                                             "children": [
@@ -992,6 +994,7 @@
                                             "attrs": {
                                               "class": "e-font-icon-svg e-fas-times",
                                               "aria-hidden": "true",
+                                              "viewbox": "0 0 352 512",
                                               "xmlns": "http://www.w3.org/2000/svg"
                                             },
                                             "children": [
@@ -1076,6 +1079,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-facebook",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 512 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1120,6 +1124,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-instagram",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1164,6 +1169,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-tiktok",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1208,6 +1214,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-linkedin",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1252,6 +1259,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-x-twitter",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 512 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1296,6 +1304,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-youtube",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 576 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -1474,6 +1483,7 @@
                                                 "attrs": {
                                                   "class": "e-font-icon-svg e-far-calendar-check",
                                                   "aria-hidden": "true",
+                                                  "viewbox": "0 0 448 512",
                                                   "xmlns": "http://www.w3.org/2000/svg"
                                                 },
                                                 "children": [
@@ -2504,6 +2514,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-facebook",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 512 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -2548,6 +2559,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-instagram",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -2592,6 +2604,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-tiktok",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -2636,6 +2649,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-x-twitter",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 512 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -2680,6 +2694,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-linkedin",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 448 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [
@@ -2724,6 +2739,7 @@
                                 "attrs": {
                                   "class": "e-font-icon-svg e-fab-youtube",
                                   "aria-hidden": "true",
+                                  "viewbox": "0 0 576 512",
                                   "xmlns": "http://www.w3.org/2000/svg"
                                 },
                                 "children": [

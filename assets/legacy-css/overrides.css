@@ -4,7 +4,7 @@
 .legacy-site-header .jkit-menu-wrapper { max-width: 100%; }
 .elementor-invisible { visibility: visible; opacity: 1; }
 .elementor .jkit-client-logo .client-track { display: flex; overflow: hidden; }
-.elementor .jkit-client-logo .client-track > .client-slider { flex: 0 0 calc(100% / 6); max-width: calc(100% / 6); }
+.elementor .jkit-client-logo .client-track > .client-slider { flex: 0 0 calc((100% - 5 * 30px) / 6); max-width: calc((100% - 5 * 30px) / 6); margin-right: 30px; }
 .elementor .jkit-client-logo .client-slider .image-list img { width: 100%; max-height: 192px; object-fit: contain; }
 @media (max-width: 767px) {
   .elementor .jkit-client-logo .client-track > .client-slider { flex-basis: 50%; max-width: 50%; }

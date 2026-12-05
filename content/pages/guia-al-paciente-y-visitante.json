@@ -925,6 +925,7 @@
                                             "tag": "svg",
                                             "attrs": {
                                               "id": "Layer_1",
+                                              "viewbox": "0 0 512 512",
                                               "xmlns": "http://www.w3.org/2000/svg"
                                             },
                                             "children": [
@@ -1026,6 +1027,7 @@
                                             "attrs": {
                                               "width": "512",
                                               "height": "512",
+                                              "viewbox": "0 0 1.70666 1.70666",
                                               "xmlns": "http://www.w3.org/2000/svg"
                                             },
                                             "children": [

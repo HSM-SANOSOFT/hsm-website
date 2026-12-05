@@ -99,7 +99,7 @@ class LegacyTree(HTMLParser):
         if tag not in allowed:
             return
         safe = {}
-        for key in ('class', 'id', 'data-id', 'data-elementor-id', 'data-elementor-type', 'data-element_type', 'aria-label', 'aria-hidden', 'title', 'alt', 'width', 'height', 'role', 'type', 'viewBox', 'xmlns', 'd', 'fill', 'stroke', 'tabindex'):
+        for key in ('class', 'id', 'data-id', 'data-elementor-id', 'data-elementor-type', 'data-element_type', 'aria-label', 'aria-hidden', 'title', 'alt', 'width', 'height', 'role', 'type', 'viewBox', 'viewbox', 'xmlns', 'd', 'fill', 'stroke', 'tabindex'):
             if key in raw and key not in ('id', 'data-id') or key in raw and re.fullmatch(r'[\w-]{1,100}', raw[key]):
                 safe[key] = raw[key]
         if 'class' in safe:

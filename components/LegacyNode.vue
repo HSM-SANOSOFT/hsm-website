@@ -12,6 +12,10 @@ const attributes = computed(() => {
   const safe = { ...element.value.attrs }
   // No XML namespace or inline handlers can enter the Vue render tree.
   delete safe.xmlns
+  if (element.value.tag === 'svg' && safe.viewbox) {
+    safe.viewBox = safe.viewbox
+    delete safe.viewbox
+  }
   return safe
 })
 </script>
