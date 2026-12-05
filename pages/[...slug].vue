@@ -8,7 +8,12 @@ if (!data.value) throw createError({ statusCode: 404, statusMessage: 'Página no
 const record = data.value
 const title = record.page?.title ?? `${record.doctor?.name} - Hospital Santamaria`
 useSeoMeta({ title, description: record.page?.description || `Hospital Santamaria · ${title}` })
-useHead({ link: [{ rel: 'canonical', href: `https://hospitalsantamaria.com.ec${route.path.endsWith('/') ? route.path : `${route.path}/`}` }] })
+const legacyBody = computed(() => record.page?.legacy ? `elementor-kit-20 elementor-page elementor-page-${record.page.legacy.attrs['data-elementor-id']}` : 'elementor-kit-20')
+const sources = record.page?.styles ?? []
+useHead({ bodyAttrs: { class: legacyBody }, link: [
+  { rel: 'canonical', href: `https://hospitalsantamaria.com.ec${route.path.endsWith('/') ? route.path : `${route.path}/`}` },
+  ...sources.map(href => ({ rel: 'stylesheet', href }))
+] })
 </script>
 
 <template>

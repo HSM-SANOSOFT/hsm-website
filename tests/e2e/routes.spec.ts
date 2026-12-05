@@ -53,6 +53,15 @@ test('home associates source headings with their own image panels and action lin
   expect(dimensions.news).toBeLessThan(650)
 })
 
+test('home uses the saved Elementor node tree with locally hosted CSS and media', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('main .elementor.elementor-182')).toHaveCount(1)
+  await expect(page.locator('main .elementor-element-2ba6480b')).toHaveCount(1)
+  await expect(page.locator('link[href="/legacy-css/wp-content/uploads/elementor/css/post-182.css"]')).toHaveCount(1)
+  const remoteResources = await page.locator('main img').evaluateAll(images => images.filter(image => image.getAttribute('src')?.includes('i0.wp.com')).length)
+  expect(remoteResources).toBe(0)
+})
+
 test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {
   await page.goto('/')
   await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Autoadmision' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/autoadmision/')

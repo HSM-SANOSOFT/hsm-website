@@ -3,6 +3,7 @@ import type { Page } from '../../domain/page'
 import type { Doctor, Specialty } from '../../domain/doctor'
 import { serverQueryContent } from '#content/server'
 import type { H3Event } from 'h3'
+import legacyStyles from '../../content/legacy-styles.json'
 
 // A single framework boundary: content JSON is read through Nuxt Content, never in the domain.
 export class NuxtContentRepository implements ContentRepositoryPort {
@@ -10,7 +11,10 @@ export class NuxtContentRepository implements ContentRepositoryPort {
 
   async getPage(path: string): Promise<Page | null> {
     const pages = await serverQueryContent(this.event, '/pages').find() as unknown as Page[]
-    return pages.find(item => item.path === path) ?? null
+    const page = pages.find(item => item.path === path)
+    if (!page) return null
+    const slug = path === '/' ? 'inicio' : path.split('/').filter(Boolean).at(-1)!
+    return { ...page, styles: (legacyStyles as Record<string, string[]>)[slug] ?? [] }
   }
 
   async getDoctor(path: string): Promise<Doctor | null> {

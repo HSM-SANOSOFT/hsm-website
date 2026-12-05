@@ -439,6 +439,10 @@ def main():
     categories = json.loads((SOURCE / 'doctor-categories.json').read_text())
     specialties = [{'slug': category['slug'], 'name': html.unescape(category['name']), 'count': category['count']} for category in categories if category['parent'] == 142]
     (ROOT / 'content/specialties.json').write_text(json.dumps(specialties, ensure_ascii=False, indent=2) + '\n')
+    source = (SOURCE / 'inicio.html').read_text(errors='replace')
+    (ROOT / 'content/legacy-shared.json').write_text(json.dumps({
+        'header': extract_legacy(source, 189), 'footer': extract_legacy(source, 173)
+    }, ensure_ascii=False, indent=2) + '\n')
 
 
 if __name__ == '__main__':

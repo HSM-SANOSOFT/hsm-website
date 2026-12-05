@@ -76,4 +76,11 @@ describe('offline publishing', () => {
     expect(home.styles).toContain('/legacy-css/wp-content/uploads/elementor/css/post-182.css')
     expect(JSON.stringify(home.legacy)).not.toMatch(/<script|<form|wp-json\/metform|onload|onclick|i0\.wp\.com|data-elementor-settings/i)
   })
+
+  it('keeps the original shared header and footer trees as non-executable data', () => {
+    const shared = JSON.parse(readFileSync(resolve(root, 'content/legacy-shared.json'), 'utf8')) as { header: { attrs: Record<string, string> }; footer: { attrs: Record<string, string> } }
+    expect(shared.header.attrs.class).toContain('elementor-189')
+    expect(shared.footer.attrs.class).toContain('elementor-173')
+    expect(JSON.stringify(shared)).not.toMatch(/<script|<form|onload|onclick|data-elementor-settings/i)
+  })
 })
