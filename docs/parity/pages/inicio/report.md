@@ -1,7 +1,7 @@
 # Inicio - Hospital Santamaria
 
 - URL: /
-- Verdict: **major diffs** (pixelmatch 375: 10.87%, 768: 23.01%, 1440: 30.54%; threshold 0.1)
+- Verdict: **minor diffs** (pixelmatch 375: 3.71%, 768: 0.64%, 1440: 1.16%; threshold 0.1)
 - Capture: /root/import/site/inicio.html
 - Content checklist: **39/39** extracted headings/text blocks appear in rendered main.
 - Images: 42 local referenced images.
@@ -68,8 +68,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10710 | 375×10825 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
-| 768 | 862×4914 | 768×4959 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6431 | 1440×6542 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×10710 | 375×10818 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
+| 768 | 862×4914 | 768×4914 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×6431 | 1440×6430 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **10.87%**, 768 **23.01%**, 1440 **30.54%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: minor diffs.** Pixelmatch: 375 **3.71%**, 768 **0.64%**, 1440 **1.16%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
