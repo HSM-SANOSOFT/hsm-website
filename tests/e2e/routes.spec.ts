@@ -63,6 +63,8 @@ test('service directory preserves the A–Z grouping and bariatric page FAQ', as
   await page.goto('/servicios/')
   await expect(page.getByRole('heading', { name: 'Anestesiología' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Traumatología' }).first()).toBeVisible()
+  await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-color', 'rgb(19, 68, 140)')
+  await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-width', '1px')
   await page.goto('/servicios/cirugia-bariatrica/')
   await expect(page.locator('details')).not.toHaveCount(0)
 })
