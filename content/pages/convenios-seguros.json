@@ -256,5 +256,776 @@
       "paddingTop": "5em",
       "paddingBottom": "5em"
     }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-539",
+      "data-elementor-id": "539",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-2804298 e-con-full e-flex e-con e-parent",
+          "data-id": "2804298",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-a30b1fc e-con-full e-flex e-con e-child",
+              "data-id": "a30b1fc",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-45984b56 e-con-full e-flex e-con e-child",
+                  "data-id": "45984b56",
+                  "data-element_type": "container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-1e97749c elementor-widget elementor-widget-heading",
+                      "data-id": "1e97749c",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "h1",
+                            "attrs": {
+                              "class": "elementor-heading-title elementor-size-default"
+                            },
+                            "children": [
+                              "Convenios"
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  },
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-element elementor-element-42f1c13 elementor-widget elementor-widget-elementskit-heading",
+                      "data-id": "42f1c13",
+                      "data-element_type": "widget"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "elementor-widget-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "ekit-wid-con"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "ekit-heading elementskit-section-title-wraper text_left ekit_heading_tablet- ekit_heading_mobile-"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "h2",
+                                    "attrs": {
+                                      "class": "ekit-heading--title elementskit-section-title"
+                                    },
+                                    "children": [
+                                      "Cobertura Médica a través de ",
+                                      {
+                                        "tag": "span",
+                                        "attrs": {},
+                                        "children": [
+                                          "Aseguradoras"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "ekit-heading--subtitle elementskit-section-subtitle"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t\tLos seguros con los que trabajamos\n\t\t\t\t\t"
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          },
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-26f226f0 e-con-full e-flex e-con e-child",
+              "data-id": "26f226f0",
+              "data-element_type": "container"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-729a58f6 elementor-hidden-mobile elementor-widget elementor-widget-image",
+                  "data-id": "729a58f6",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "img",
+                        "attrs": {
+                          "class": "attachment-full size-full wp-image-5820",
+                          "alt": "",
+                          "src": "/media/2026/09/a266f91a-6152-4042-9052-28c827cf2596.webp"
+                        },
+                        "children": []
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      },
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-019f26e e-con-full e-flex e-con e-parent",
+          "data-id": "019f26e",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-552cd8e bdt-lg-col-4 bdt-lg-col--mobile1 bdt-logo-grid--box bdt-lg-col--tablet2 elementor-widget elementor-widget-bdt-logo-grid",
+              "data-id": "552cd8e",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "bdt-logo-grid-wrapper"
+                    },
+                    "children": [
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.aig.com.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "AIG : AIG Seguro",
+                                  "src": "/media/2025/01/6.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://asisken.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Asisken : Asisken",
+                                  "src": "/media/2026/09/Recurso-3.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.bmicos.com/ecuador/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "BMI : BMI",
+                                  "src": "/media/2026/04/Recurso-42.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.bupasalud.com.ec/mibupa"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Bupa : Bupa",
+                                  "src": "/media/2025/01/4.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.confiamed.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Confiamed : Confiamed",
+                                  "src": "/media/2025/03/Imagen-de-WhatsApp-2025-02-05-a-las-10.10.08_8f4b23c6.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.ecuasanitas.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Ecuasanitas : Ecuasanitas",
+                                  "src": "/media/2026/04/Recurso-31.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://segurosequinoccial.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Seguros Equinoccial : Seguros Equinoccial",
+                                  "src": "/media/2026/04/Recurso-32.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.humana.med.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Humana : Humana",
+                                  "src": "/media/2025/03/LOGO-PRINCIPAL.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://latinaseguros.com.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Latina Seguros : Latina Seguros",
+                                  "src": "/media/2025/03/Logo-Horizontal.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.mediken.com.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Mediken : Latina Seguros",
+                                  "src": "/media/2025/01/3.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://palig.com/es/ec"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Palig : Latina Seguros",
+                                  "src": "/media/2025/01/2.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://planvital.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Plan Vital : plan vital",
+                                  "src": "/media/2026/04/Recurso-3144.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.saludsa.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Saludsa : salud sa",
+                                  "src": "/media/2026/04/Recurso-44.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.hdiseguros.com.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "HDI Seguros : Liberty",
+                                  "src": "/media/2026/04/Recurso-35.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.privilegio.med.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Sweaden : PRIVILEGIO",
+                                  "src": "/media/2025/03/Privilegio_ilustrator_-01-scaled.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://sweadenseguros.com/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Sweaden : Sweaden",
+                                  "src": "/media/2025/01/10.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.vidabuena.ec/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Vida Buena : Vida Sana",
+                                  "src": "/media/2026/09/Recurso-2.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "a",
+                        "attrs": {
+                          "class": "bdt-item bdt-logo-grid-link",
+                          "href": "https://www.vumigroup.com/es/"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Vumi : Vumi",
+                                  "src": "/media/2026/04/Recurso-53.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-item"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Hispana Seguros : Brand Short Description Type Here.",
+                                  "src": "/media/2026/04/Recurso-56.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-item"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "EVER : Brand Short Description Type Here.",
+                                  "width": "300",
+                                  "height": "93"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-item"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Medec : Medec",
+                                  "src": "/media/2026/09/Recurso-1.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      },
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-item"
+                        },
+                        "children": [
+                          {
+                            "tag": "figure",
+                            "attrs": {
+                              "class": "bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure bdt-logo-grid-figure"
+                            },
+                            "children": [
+                              {
+                                "tag": "img",
+                                "attrs": {
+                                  "class": "bdt-logo-grid-img elementor-animation-",
+                                  "alt": "Plusmedical : Plusmedical",
+                                  "src": "/media/2026/09/Recurso-4.webp"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-539.css"
   ]
 }

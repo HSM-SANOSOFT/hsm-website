@@ -22,5 +22,71 @@
       "paddingTop": "5em",
       "paddingBottom": "5em"
     }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-772",
+      "data-elementor-id": "772",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-2954b90 e-con-full e-flex e-con e-parent",
+          "data-id": "2954b90",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "elementor-element elementor-element-bef91ee bdt-iframe-align-center elementor-widget elementor-widget-bdt-iframe",
+              "data-id": "bef91ee",
+              "data-element_type": "widget"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-widget-container"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "bdt-device-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-iframe bdt-device-"
+                        },
+                        "children": [
+                          {
+                            "tag": "iframe",
+                            "attrs": {
+                              "class": "bdt-lazyload",
+                              "src": "https://hospitalsm.org/sanosoft/HAS/ADM%20ADMISION/Formatos_externos/",
+                              "loading": "lazy"
+                            },
+                            "children": []
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-772.css"
   ]
 }

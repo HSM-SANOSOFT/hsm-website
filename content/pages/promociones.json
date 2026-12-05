@@ -150,5 +150,587 @@
         }
       ]
     }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-5323",
+      "data-elementor-id": "5323",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-4eb8a8c e-flex e-con-boxed e-con e-parent",
+          "data-id": "4eb8a8c",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "e-con-inner"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-a67e3ec skin--sliding-box elementor-widget__width-inherit skin--tablet-default skin--mobile-default ep-img-position--row elementor-widget elementor-widget-bdt-image-accordion",
+                  "data-id": "a67e3ec",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-ep-image-accordion",
+                          "id": "bdt-ep-image-accordion-a67e3ec"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "bdt-ep-image-accordion-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-img"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "class": "attachment-full size-full",
+                                      "alt": "Cirugía Bariátrica",
+                                      "src": "/media/2026/09/BARIATRICA-AGOSTO-2026-scaled.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-lightbox",
+                                      "href": "https://i0.wp.com/hospitalsantamaria.com.ec/wp-content/uploads/2026/09/BARIATRICA-AGOSTO-2026-scaled.webp?fit=2048%2C2560&ssl=1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "i",
+                                        "attrs": {
+                                          "class": "ep-icon-search",
+                                          "aria-hidden": "true"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-content"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-sub-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t¿LISTO PARA CAMBIAR TU VIDA Y TU SALUD?\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t\tCirugía Bariátrica\t\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-text"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "a cirugía bariátrica puede ser el inicio de una nueva etapa: alcanzar un peso más saludable, mejorar tu bienestar y recuperar calidad de vida."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "En Hospital Santamaría contamos con un Plan Bariátrico integral, que incluye evaluación médica, procedimiento y acompañamiento nutricional y bariátrico durante 1 año. 🩺"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "💰 Manga gástrica desde $3.890",
+                                          {
+                                            "tag": "br",
+                                            "attrs": {},
+                                            "children": []
+                                          },
+                                          "💰 Bypass gástrico desde $4.890"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "Cada paciente es diferente, por eso la técnica ideal se determina mediante valoración médica especializada.",
+                                          {
+                                            "tag": "br",
+                                            "attrs": {},
+                                            "children": []
+                                          },
+                                          "Reserva tu evaluación ahora."
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-button"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://api.whatsapp.com/send?phone=593980892296"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\t\t\t\t\t\tAgenda tu cita\t\t\t\t\t\t\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "bdt-ep-image-accordion-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-img"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "class": "attachment-full size-full",
+                                      "alt": "Plan de Maternidad",
+                                      "src": "/media/2026/09/1.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-lightbox",
+                                      "href": "https://i0.wp.com/hospitalsantamaria.com.ec/wp-content/uploads/2026/09/1.webp?fit=1080%2C1350&ssl=1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "i",
+                                        "attrs": {
+                                          "class": "ep-icon-search",
+                                          "aria-hidden": "true"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-content"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-sub-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\tLa mejor experiencia para recibir a tu bebé\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t\tPlan de Maternidad\t\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-text"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "p",
+                                        "attrs": {
+                                          "class": ""
+                                        },
+                                        "children": [
+                                          "🌸 Cuidamos de ",
+                                          {
+                                            "tag": "strong",
+                                            "attrs": {},
+                                            "children": [
+                                              "ti"
+                                            ]
+                                          },
+                                          " y de tu ",
+                                          {
+                                            "tag": "strong",
+                                            "attrs": {},
+                                            "children": [
+                                              "bebé"
+                                            ]
+                                          },
+                                          " 💙👶"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "Queremos que lo vivas este momento con amor, ",
+                                          {
+                                            "tag": "strong",
+                                            "attrs": {},
+                                            "children": [
+                                              "seguridad y tranquilidad"
+                                            ]
+                                          },
+                                          ", por eso hemos diseñado el ",
+                                          {
+                                            "tag": "strong",
+                                            "attrs": {},
+                                            "children": [
+                                              "Plan de Maternidad “Bienvenido Bebé”"
+                                            ]
+                                          },
+                                          ", con un ",
+                                          {
+                                            "tag": "strong",
+                                            "attrs": {},
+                                            "children": [
+                                              "Equipo Médico Especializado"
+                                            ]
+                                          },
+                                          " que estará contigo en cada paso. 🤰✨"
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "🌸 Reserva hoy mismo y congela el precio 🌸"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-button"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://api.whatsapp.com/send?phone=593980892296"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\t\t\t\t\t\tAgenda tu Cita\t\t\t\t\t\t\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "bdt-ep-image-accordion-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-img"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "class": "attachment-full size-full",
+                                      "alt": "TUS CONSULTAS A $30",
+                                      "src": "/media/2026/09/especialidades-30.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-lightbox",
+                                      "href": "https://i0.wp.com/hospitalsantamaria.com.ec/wp-content/uploads/2026/09/especialidades-30.webp?fit=%2C&ssl=1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "i",
+                                        "attrs": {
+                                          "class": "ep-icon-search",
+                                          "aria-hidden": "true"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-content"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-sub-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t¿Cuánto tiempo más vas a seguir ignorando esas molestias? ⏰\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t\tTUS CONSULTAS A $30\t\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-text"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "n pequeño síntoma hoy puede convertirse en un gran problema mañana."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "En Hospital Santamaría encontrarás especialistas listos para brindarte la atención que necesitas, con la calidad y el compromiso que mereces."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "✨ Todas nuestras especialidades de segundo nivel están a solo $30"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-button"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://api.whatsapp.com/send?phone=593980892296"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\t\t\t\t\t\tQuiero la promo\t\t\t\t\t\t\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          },
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "bdt-ep-image-accordion-item"
+                            },
+                            "children": [
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-img"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "img",
+                                    "attrs": {
+                                      "class": "attachment-full size-full",
+                                      "alt": "Promo Medicina General",
+                                      "src": "/media/2026/09/medicina-general-scaled.webp"
+                                    },
+                                    "children": []
+                                  },
+                                  {
+                                    "tag": "a",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-lightbox",
+                                      "href": "https://i0.wp.com/hospitalsantamaria.com.ec/wp-content/uploads/2026/09/medicina-general-scaled.webp?fit=2048%2C2560&ssl=1"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "i",
+                                        "attrs": {
+                                          "class": "ep-icon-search",
+                                          "aria-hidden": "true"
+                                        },
+                                        "children": []
+                                      }
+                                    ]
+                                  }
+                                ]
+                              },
+                              {
+                                "tag": "div",
+                                "attrs": {
+                                  "class": "bdt-ep-image-accordion-content"
+                                },
+                                "children": [
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-sub-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t🚨 ¿Te automedicas para sentirte mejor?\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "h3",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-title"
+                                    },
+                                    "children": [
+                                      "\n\t\t\t\t\t\tPromo Medicina General\t\t\t\t\t"
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-text"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "Podría ser el peor error para tu salud. Un medicamento puede aliviar un síntoma, pero también puede ocultar una enfermedad o empeorar tu condición."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "⚠️ No pongas tu salud en riesgo por una solución momentánea."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "En Hospital Santamaría, nuestros médicos de Medicina General están listos para evaluar tu caso y brindarte el tratamiento que realmente necesitas."
+                                        ]
+                                      },
+                                      {
+                                        "tag": "p",
+                                        "attrs": {},
+                                        "children": [
+                                          "💙 Consulta de Medicina General por solo $8"
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  {
+                                    "tag": "div",
+                                    "attrs": {
+                                      "class": "bdt-ep-image-accordion-button"
+                                    },
+                                    "children": [
+                                      {
+                                        "tag": "a",
+                                        "attrs": {
+                                          "href": "https://api.whatsapp.com/send?phone=593980892296"
+                                        },
+                                        "children": [
+                                          "\n\t\t\t\t\t\t\t\t\t\t\tQuiero la promo\t\t\t\t\t\t\t\t\t\t\t"
+                                        ]
+                                      }
+                                    ]
+                                  }
+                                ]
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-5323.css"
   ]
 }

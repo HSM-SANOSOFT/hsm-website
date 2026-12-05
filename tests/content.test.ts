@@ -68,4 +68,12 @@ describe('offline publishing', () => {
     expect(JSON.stringify(research.layout)).toContain('/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf')
     expect(() => readFileSync(resolve(root, 'public/media/2024/07/Enfermedad-Cerebrovascular-en-el-Ecuador-Analisis-de-los-Ultimos.pdf'))).not.toThrow()
   })
+
+  it('preserves the saved Elementor structure without scripts, event handlers, external images or forms', () => {
+    const home = records('pages').find(page => page.path === '/') as { legacy?: { tag: string; attrs: Record<string, string>; children: unknown[] }; styles?: string[] }
+    expect(home.legacy?.attrs.class).toContain('elementor-182')
+    expect(JSON.stringify(home.legacy)).toContain('elementor-element-2ba6480b')
+    expect(home.styles).toContain('/legacy-css/wp-content/uploads/elementor/css/post-182.css')
+    expect(JSON.stringify(home.legacy)).not.toMatch(/<script|<form|wp-json\/metform|onload|onclick|i0\.wp\.com|data-elementor-settings/i)
+  })
 })

@@ -15,6 +15,7 @@ SOURCE = Path('/root/import/site')
 UPLOADS = Path('/root/import/uploads')
 HOST = 'hospitalsantamaria.com.ec'
 ASSET = '/wp-content/uploads/'
+CSS_ROOT = '/legacy-css'
 
 
 def local_asset(url):
@@ -58,6 +59,98 @@ def internal_link(url):
     if 'wp-json' in parsed.path or 'wp-admin' in parsed.path:
         return None
     return parsed.path + (('?' + parsed.query) if parsed.query else '') if parsed.path.startswith('/') else None
+
+
+def rewrite_public_asset(url):
+    """Only local media and the three known patient-app frames survive."""
+    value = html.unescape(url)
+    parsed = urlparse(value)
+    if parsed.netloc == 'i0.wp.com' and parsed.path.startswith('/' + HOST + ASSET):
+        return local_asset(value)
+    if parsed.path.startswith(ASSET):
+        return local_asset(value)
+    return None
+
+
+class LegacyTree(HTMLParser):
+    """Allowlisted representation of the real page DOM, not executable HTML."""
+    def __init__(self, element_id):
+        super().__init__(convert_charrefs=True)
+        self.element_id = str(element_id)
+        self.root = None
+        self.stack = []
+        self.suppressed = 0
+
+    def handle_starttag(self, tag, attrs):
+        raw = dict(attrs)
+        if self.root is None:
+            if tag != 'div' or raw.get('data-elementor-id') != self.element_id:
+                return
+        elif not self.stack:
+            return
+        if self.suppressed:
+            if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+                self.suppressed += 1
+            return
+        if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+            self.suppressed = 1
+            return
+        allowed = ('div', 'section', 'article', 'header', 'footer', 'nav', 'span', 'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'strong', 'em', 'small', 'a', 'img', 'ul', 'ol', 'li', 'br', 'hr', 'button', 'i', 'svg', 'path', 'figure', 'figcaption', 'blockquote', 'input', 'label', 'video', 'source', 'iframe')
+        if tag not in allowed:
+            return
+        safe = {}
+        for key in ('class', 'id', 'data-id', 'data-elementor-id', 'data-elementor-type', 'data-element_type', 'aria-label', 'aria-hidden', 'title', 'alt', 'width', 'height', 'role', 'type', 'viewBox', 'xmlns', 'd', 'fill', 'stroke', 'tabindex'):
+            if key in raw and key not in ('id', 'data-id') or key in raw and re.fullmatch(r'[\w-]{1,100}', raw[key]):
+                safe[key] = raw[key]
+        if 'class' in safe:
+            safe['class'] = ' '.join(word for word in safe['class'].split() if word not in ('elementor-invisible', 'animated', 'animated-slow'))
+        if tag == 'a':
+            target = internal_link(raw.get('href', ''))
+            if target:
+                safe['href'] = target
+        if tag in ('img', 'source'):
+            local = rewrite_public_asset(raw.get('url') or raw.get('data-src') or raw.get('src', ''))
+            if local:
+                safe['src'] = local
+                if tag == 'img':
+                    safe.pop('width', None)
+                    safe.pop('height', None)
+        if tag == 'iframe':
+            target = html.unescape(raw.get('src') or raw.get('data-src') or '')
+            if target.startswith('https://hospitalsm.org/'):
+                safe['src'] = target
+                safe['loading'] = 'lazy'
+            else:
+                return
+        if tag == 'input':
+            return
+        node = {'tag': tag, 'attrs': safe, 'children': []}
+        if self.root is None:
+            self.root = node
+        elif self.stack:
+            self.stack[-1]['children'].append(node)
+        if tag not in ('img', 'br', 'hr', 'source', 'input'):
+            self.stack.append(node)
+
+    def handle_endtag(self, tag):
+        if self.suppressed:
+            if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+                self.suppressed -= 1
+            return
+        if not self.stack:
+            return
+        if tag == self.stack[-1]['tag']:
+            self.stack.pop()
+
+    def handle_data(self, data):
+        if self.stack and not self.suppressed and data.strip():
+            self.stack[-1]['children'].append(data)
+
+
+def extract_legacy(text, element_id):
+    parser = LegacyTree(element_id)
+    parser.feed(text)
+    return parser.root
 
 
 class Extractor(HTMLParser):
@@ -310,7 +403,9 @@ def page_content(entry, kind, seo):
     return {'path': path, 'title': html.unescape(title.group(1)) if title else html.unescape(entry['title']['rendered']),
             'description': html.unescape(description.group(1)) if description else '', 'sections': parser.sections,
             'images': list({v['src']: v for v in parser.images}.values()), 'links': parser.links,
-            'iframe': parser.iframe, 'kind': kind, 'layout': layout}
+            'iframe': parser.iframe, 'kind': kind, 'layout': layout,
+            'legacy': extract_legacy(text, layout_id),
+            'styles': ['/legacy-css/wp-content/uploads/elementor/css/post-' + str(layout_id) + '.css']}
 
 
 def doctor_content(entry, inventory):

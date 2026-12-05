@@ -20,5 +20,79 @@
         }
       ]
     }
+  ],
+  "legacy": {
+    "tag": "div",
+    "attrs": {
+      "class": "elementor elementor-5082",
+      "data-elementor-id": "5082",
+      "data-elementor-type": "wp-page"
+    },
+    "children": [
+      {
+        "tag": "div",
+        "attrs": {
+          "class": "elementor-element elementor-element-88e6642 e-flex e-con-boxed e-con e-parent",
+          "data-id": "88e6642",
+          "data-element_type": "container"
+        },
+        "children": [
+          {
+            "tag": "div",
+            "attrs": {
+              "class": "e-con-inner"
+            },
+            "children": [
+              {
+                "tag": "div",
+                "attrs": {
+                  "class": "elementor-element elementor-element-d055a1d elementor-widget elementor-widget-bdt-iframe",
+                  "data-id": "d055a1d",
+                  "data-element_type": "widget"
+                },
+                "children": [
+                  {
+                    "tag": "div",
+                    "attrs": {
+                      "class": "elementor-widget-container"
+                    },
+                    "children": [
+                      {
+                        "tag": "div",
+                        "attrs": {
+                          "class": "bdt-device-container"
+                        },
+                        "children": [
+                          {
+                            "tag": "div",
+                            "attrs": {
+                              "class": "bdt-iframe bdt-device-"
+                            },
+                            "children": [
+                              {
+                                "tag": "iframe",
+                                "attrs": {
+                                  "class": "bdt-lazyload",
+                                  "src": "https://hospitalsm.org/sanosoft/has/adm%20admision/autoadmision/?tipo=call",
+                                  "loading": "lazy"
+                                },
+                                "children": []
+                              }
+                            ]
+                          }
+                        ]
+                      }
+                    ]
+                  }
+                ]
+              }
+            ]
+          }
+        ]
+      }
+    ]
+  },
+  "styles": [
+    "/legacy-css/wp-content/uploads/elementor/css/post-5082.css"
   ]
 }
