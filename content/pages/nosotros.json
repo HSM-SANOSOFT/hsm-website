@@ -2689,7 +2689,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "UROLOGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -2747,7 +2757,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "TRAUMATOLOGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -2805,7 +2825,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "TERAPIA INTENSIVA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -2863,7 +2893,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "OTORRINOLARINGOLOGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -2921,7 +2961,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "MEDICINA INTERNA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -2979,7 +3029,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "NEUROCIRUGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3037,7 +3097,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "PEDIATRÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3095,7 +3165,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "GINECOLOGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3153,7 +3233,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CIRUGIA VASCULAR"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3211,7 +3301,33 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CIRUGIA BARIÁTRICA"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {},
+                                                    "children": [
+                                                      ", "
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CIRUGIA GENERAL"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3269,7 +3385,33 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CIRUGIA BARIÁTRICA"
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "span",
+                                                    "attrs": {},
+                                                    "children": [
+                                                      ", "
+                                                    ]
+                                                  },
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CIRUGIA GENERAL"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }
@@ -3327,7 +3469,17 @@
                                                 "attrs": {
                                                   "class": "jkit-product-categories"
                                                 },
-                                                "children": []
+                                                "children": [
+                                                  {
+                                                    "tag": "a",
+                                                    "attrs": {
+                                                      "class": "legacy-specialty-label"
+                                                    },
+                                                    "children": [
+                                                      "CARDIOLOGÍA"
+                                                    ]
+                                                  }
+                                                ]
                                               }
                                             ]
                                           }

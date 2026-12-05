@@ -89,14 +89,20 @@ class LegacyTree(HTMLParser):
         elif not self.stack:
             return
         if self.suppressed:
-            if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+            if tag in ('script', 'style', 'form', 'noscript', 'embed'):
                 self.suppressed += 1
             return
-        if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+        if tag in ('script', 'style', 'form', 'noscript', 'embed'):
             self.suppressed = 1
             return
         allowed = ('div', 'section', 'article', 'header', 'footer', 'nav', 'span', 'p', 'h1', 'h2', 'h3', 'h4', 'h5', 'h6', 'strong', 'em', 'small', 'a', 'img', 'ul', 'ol', 'li', 'br', 'hr', 'button', 'i', 'svg', 'path', 'figure', 'figcaption', 'blockquote', 'input', 'label', 'video', 'source', 'iframe')
         if tag not in allowed:
+            return
+        if tag == 'a' and any('jkit-product-categories' in entry['attrs'].get('class', '').split() for entry in self.stack):
+            safe = {'class': 'legacy-specialty-label'}
+            node = {'tag': 'a', 'attrs': safe, 'children': []}
+            self.stack[-1]['children'].append(node)
+            self.stack.append(node)
             return
         safe = {}
         for key in ('class', 'id', 'data-id', 'data-elementor-id', 'data-elementor-type', 'data-element_type', 'aria-label', 'aria-hidden', 'title', 'alt', 'width', 'height', 'role', 'type', 'viewBox', 'viewbox', 'xmlns', 'd', 'fill', 'stroke', 'tabindex'):
@@ -139,7 +145,7 @@ class LegacyTree(HTMLParser):
 
     def handle_endtag(self, tag):
         if self.suppressed:
-            if tag in ('script', 'style', 'form', 'noscript', 'object', 'embed'):
+            if tag in ('script', 'style', 'form', 'noscript', 'embed'):
                 self.suppressed -= 1
             return
         if not self.stack:

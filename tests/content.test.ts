@@ -104,4 +104,18 @@ describe('offline publishing', () => {
     }
     expect(findAccordion(page.legacy)?.children.filter(child => typeof child === 'object' && child !== null && (child as { attrs?: { class?: string } }).attrs?.class?.split(' ').includes('card-wrapper'))).toHaveLength(18)
   })
+
+  it('preserves the team carousel specialty labels from safe source markup', () => {
+    const about = (records('pages') as Array<{ path: string; legacy?: unknown }>).find(item => item.path === '/nosotros/')!
+    const find = (node: unknown): unknown => {
+      if (!node || typeof node !== 'object') return
+      const element = node as { attrs?: { class?: string }; children?: unknown[] }
+      if (element.attrs?.class === 'jkit-product-categories') return element.children
+      for (const child of element.children ?? []) {
+        const value = find(child)
+        if (value) return value
+      }
+    }
+    expect(JSON.stringify(find(about.legacy))).toContain('UROLOGÍA')
+  })
 })
