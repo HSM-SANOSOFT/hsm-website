@@ -27,8 +27,8 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page on 2026-12-04; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.jpg): four top-to-bottom bands, live on the left, Nuxt on the right. Compare the original 375/768 captures as well before downgrading a verdict.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
@@ -36,4 +36,4 @@
 | 768 | 768×3629 | 768×1649 | [Live baseline](/root/import/screens-live/convenios-seguros-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×3020 | 1440×1403 | [Live baseline](/root/import/screens-live/convenios-seguros-1440.png) · [Nuxt](new-1440.png) |
 
-- **Current verdict: major diffs** — pending section-by-section assessment against the new live baseline. Do not infer a match from matching text or screenshot heights.
+- **Verdict: major diffs.** Hero placement and insurer logo grid are differently sized and spaced.
