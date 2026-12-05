@@ -1,7 +1,7 @@
 # Guia al paciente y visitante - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/
-- Verdict: **matches** (pixelmatch 375: 0.93%, 768: 1%, 1440: 0.37%; threshold 0.1)
+- Verdict: **matches** (pixelmatch 375: 0.36%, 768: 0.46%, 1440: 0.13%; threshold 0.1)
 - Capture: /root/import/site/guia-al-paciente-y-visitante.html
 - Content checklist: **14/14** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -47,4 +47,4 @@
 | 768 | 768×2738 | 768×2738 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×3210 | 1440×3210 | [Live baseline](/root/import/screens-live/guia-al-paciente-y-visitante-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: matches.** Pixelmatch: 375 **0.93%**, 768 **1%**, 1440 **0.37%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: matches.** Pixelmatch: 375 **0.36%**, 768 **0.46%**, 1440 **0.13%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
