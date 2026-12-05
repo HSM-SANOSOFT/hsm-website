@@ -56,3 +56,5 @@
 | 1440 | 1440×3414 | 1440×3304 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
 
 - **Verdict: major diffs.** Pixelmatch: 375 **30.98%**, 768 **3.81%**, 1440 **7.18%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+
+The live MetForm wrapper is empty in these captures. Nuxt deliberately presents the local form to visitors instead of hiding it for a better screenshot; submissions return an unavailable message and never forward or store patient/contact data. This visible form causes the largest mobile height difference.

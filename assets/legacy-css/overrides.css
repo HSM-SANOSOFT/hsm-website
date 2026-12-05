@@ -23,3 +23,4 @@ body[data-legacy-path="/"] .elementor { max-width: 100%; }
   body[data-legacy-path="/encuentra-a-un-medico/"] .elementor-3524 .shopengine-widget .shopengine-grid ul.products { grid-template-columns: minmax(0, 1fr) !important; }
 }
 body[data-legacy-path^="/encuentra-a-un-medico/medicos/"] .woocommerce-product-gallery { opacity: 0; }
+.elementor .jkit-accordion .card-header-button[type="button"] { width: 100%; white-space: normal; text-align: start; }

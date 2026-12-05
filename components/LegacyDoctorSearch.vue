@@ -4,8 +4,9 @@ import type { Doctor } from '../domain/doctor'
 const props = defineProps<{ doctors: Doctor[] }>()
 const search = ref('')
 const specialty = ref('')
-const matches = computed(() => props.doctors.filter(doctor => doctor.name.toLocaleLowerCase('es').includes(search.value.toLocaleLowerCase('es')) && (!specialty.value || doctor.path.includes(`/${specialty.value}/`))))
-const options = computed(() => [...new Set(props.doctors.flatMap(doctor => doctor.path.split('/')[3] ?? []))].sort())
+const slug = (value: string) => value.toLocaleLowerCase('es').normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9]+/g, '-').replace(/^-|-$/g, '')
+const matches = computed(() => props.doctors.filter(doctor => doctor.name.toLocaleLowerCase('es').includes(search.value.toLocaleLowerCase('es')) && (!specialty.value || doctor.specialties.some(name => slug(name) === specialty.value))))
+const options = computed(() => [...new Set(props.doctors.flatMap(doctor => doctor.specialties.map(slug)))].sort())
 </script>
 
 <template>

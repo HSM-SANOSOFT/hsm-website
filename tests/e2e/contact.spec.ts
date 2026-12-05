@@ -34,3 +34,9 @@ test('contact help options precede the form and its page contact information', a
   const formPanel = page.locator('.elementor-490 .e-con', { has: page.getByRole('heading', { name: 'Contáctenos', exact: true }) }).last()
   await expect(formPanel.locator('.contact-form')).toBeVisible()
 })
+
+test('bariatric calculator never presents the unrelated contact form', async ({ page }) => {
+  await page.goto('/servicios/cirugia-bariatrica/')
+  await expect(page.locator('.elementor-widget-metform .contact-form')).toHaveCount(0)
+  await expect(page.getByLabel('Documento de Identidad')).toHaveCount(0)
+})

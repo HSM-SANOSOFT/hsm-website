@@ -90,4 +90,18 @@ describe('offline publishing', () => {
     expect(doctor.legacy?.attrs.class).toContain('elementor-3485')
     expect(doctor.styles).toContain('/legacy-css/wp-content/uploads/elementor/css/post-3485.css')
   })
+
+  it('retains all bariatric FAQ questions despite malformed closing paragraph markup', () => {
+    const page = (records('pages') as Array<{ path: string; legacy?: { children: unknown[] } }>).find(item => item.path === '/servicios/cirugia-bariatrica/')!
+    const findAccordion = (node: unknown): { children: unknown[] } | undefined => {
+      if (!node || typeof node !== 'object') return
+      const element = node as { attrs?: { class?: string }; children?: unknown[] }
+      if (element.attrs?.class?.split(' ').includes('jkit-accordion')) return { children: element.children ?? [] }
+      for (const child of element.children ?? []) {
+        const found = findAccordion(child)
+        if (found) return found
+      }
+    }
+    expect(findAccordion(page.legacy)?.children.filter(child => typeof child === 'object' && child !== null && (child as { attrs?: { class?: string } }).attrs?.class?.split(' ').includes('card-wrapper'))).toHaveLength(18)
+  })
 })

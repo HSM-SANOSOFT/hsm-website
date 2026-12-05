@@ -124,6 +124,11 @@ class LegacyTree(HTMLParser):
                 return
         if tag == 'input':
             return
+        # HTML closes an open paragraph before another <p>. HTMLParser does
+        # not apply that implicit closing rule, so malformed source <p />
+        # would otherwise swallow every following FAQ card into the first.
+        if tag == 'p' and self.stack and self.stack[-1]['tag'] == 'p':
+            self.stack.pop()
         node = {'tag': tag, 'attrs': safe, 'children': []}
         if self.root is None:
             self.root = node

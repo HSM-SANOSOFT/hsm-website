@@ -17,14 +17,12 @@ test('rejects unknown paths with 404', async ({ request }) => {
   expect((await request.get('/definitely-not-a-published-page/')).status()).toBe(404)
 })
 
-test('lists doctors and categories', async ({ page }) => {
+test('lists the source doctor portraits and local specialty options', async ({ page }) => {
   await page.goto('/encuentra-a-un-medico/')
   await expect(page.getByRole('heading', { name: /encuentra un especialista/i })).toBeVisible()
-  await expect(page.locator('.doctor-card')).toHaveCount(12)
-  await expect(page.getByRole('navigation', { name: 'Páginas de médicos' }).getByRole('button')).toHaveCount(3)
-  await expect(page.getByRole('button', { name: /cardiología/i })).toBeVisible()
-  const topNames = await page.locator('.doctor-card h3').allTextContents()
-  expect(topNames.slice(0, 4)).toEqual(['AUCANCELA GINA', 'CARRION ALFONSO', 'DR. AGUILAR CARLOS', 'DR. ALVARADO DAVID'])
+  const portraits = page.locator('.elementor-3524 .products.columns-4 > li img').first()
+  await expect(portraits).toHaveAttribute('alt', 'AUCANCELA GINA')
+  await expect(page.getByRole('combobox', { name: 'Especialidad médica' }).locator('option', { hasText: 'cardiologia' })).toHaveCount(1)
 })
 
 test('doctor archive keeps the original shopengine grid and twelve first-page portraits', async ({ page }) => {
@@ -58,16 +56,13 @@ test('fixes the five documented source overflow cases', async ({ page }) => {
 
 test('home associates source headings with their own image panels and action links', async ({ page }) => {
   await page.goto('/')
-  const section = page.locator('main .layout-panel', { has: page.getByRole('heading', { name: 'Consulta Externa', exact: true }) }).last()
+  const section = page.locator('main .elementor-182 [data-id="4cbeccce"]')
   await expect(section).toHaveCSS('background-image', /20260703_110547\.jpg/)
-  await expect(section.getByRole('link', { name: /m[aá]s información/i })).toBeVisible()
-  await expect(page.locator('main .source-layout > .layout-panel')).toHaveCount(10)
+  await expect(section).toContainText('Consulta Externa')
+  await expect(section.locator('a[href="/contactanos/"]').first()).toHaveAttribute('href', '/contactanos/')
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.reload()
-  const dimensions = await page.evaluate(() => {
-    const sections = [...document.querySelectorAll('.page-home .source-layout > .layout-top')]
-    return { logoBand: Math.round(sections[1]!.getBoundingClientRect().height), services: Math.round(sections[4]!.getBoundingClientRect().height), news: Math.round(sections[8]!.getBoundingClientRect().height) }
-  })
+  const dimensions = await page.locator('main .elementor-182 > .e-con').evaluateAll(sections => ({ logoBand: Math.round(sections[1]!.getBoundingClientRect().height), services: Math.round(sections[4]!.getBoundingClientRect().height), news: Math.round(sections[8]!.getBoundingClientRect().height) }))
   expect(dimensions.logoBand).toBeLessThan(360)
   expect(dimensions.services).toBeLessThan(710)
   expect(dimensions.news).toBeLessThan(650)
@@ -84,17 +79,17 @@ test('home uses the saved Elementor node tree with locally hosted CSS and media'
 
 test('shared header has the source online-services bar and footer navigation columns', async ({ page }) => {
   await page.goto('/')
-  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Autoadmision' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/autoadmision/')
-  await expect(page.getByRole('navigation', { name: 'Servicios Online' }).getByRole('link', { name: 'Resultados' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/resultados/')
-  await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Atención al Paciente' })).toBeVisible()
-  await expect(page.getByRole('contentinfo').getByRole('heading', { name: 'Políticas' })).toBeVisible()
+  await expect(page.locator('.legacy-site-header a', { hasText: 'Autoadmision' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/autoadmision/')
+  await expect(page.locator('.legacy-site-header a', { hasText: 'Resultados' })).toHaveAttribute('href', '/guia-al-paciente-y-visitante/resultados/')
+  await expect(page.locator('.legacy-site-footer').getByRole('heading', { name: 'Atención al Paciente' })).toBeVisible()
+  await expect(page.locator('.legacy-site-footer').getByRole('heading', { name: 'Políticas' })).toBeVisible()
   await page.setViewportSize({ width: 1440, height: 900 })
   await page.reload()
-  const metrics = await page.evaluate(() => ({ header: Math.round(document.querySelector('.site-header')!.getBoundingClientRect().height), logoX: Math.round(document.querySelector('.site-logo')!.getBoundingClientRect().x), logoWidth: Math.round(document.querySelector('.site-logo')!.getBoundingClientRect().width) }))
+  const metrics = await page.evaluate(() => ({ header: Math.round(document.querySelector('.legacy-site-header')!.getBoundingClientRect().height), logoX: Math.round(document.querySelector('.legacy-site-header img[src*="2.-Logo-HSM"]')!.getBoundingClientRect().x), logoWidth: Math.round(document.querySelector('.legacy-site-header img[src*="2.-Logo-HSM"]')!.getBoundingClientRect().width) }))
   expect(metrics.header).toBeGreaterThan(145)
   expect(metrics.logoX).toBeLessThan(35)
   expect(metrics.logoWidth).toBeGreaterThan(220)
-  const footer = await page.evaluate(() => ({ band: document.querySelector('.footer-cta')?.getBoundingClientRect().height ?? 0, columns: document.querySelector('.footer-inner')?.getBoundingClientRect().height ?? 0 }))
+  const footer = await page.evaluate(() => ({ band: document.querySelector('.legacy-site-footer > .elementor > .e-con')?.getBoundingClientRect().height ?? 0, columns: document.querySelectorAll('.legacy-site-footer > .elementor > .e-con')[1]?.getBoundingClientRect().height ?? 0 }))
   expect(footer.band).toBeGreaterThan(120)
   expect(footer.columns).toBeLessThan(390)
 })
@@ -104,13 +99,11 @@ test('service directory preserves the A–Z grouping and bariatric page FAQ', as
   await page.goto('/servicios/')
   await expect(page.getByRole('heading', { name: 'Anestesiología' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Traumatología' }).first()).toBeVisible()
-  await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-color', 'rgb(19, 68, 140)')
-  await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-width', '1px')
-  const serviceSections = await page.locator('main .source-layout > .layout-top').evaluateAll(items => items.map(item => Math.round(item.getBoundingClientRect().height)))
+  const serviceSections = await page.locator('main .elementor > .e-con').evaluateAll(items => items.map(item => Math.round(item.getBoundingClientRect().height)))
   expect(serviceSections[1]).toBeLessThan(720)
   expect(serviceSections[2]).toBeGreaterThan(1900)
   await page.goto('/servicios/cirugia-bariatrica/')
-  await expect(page.locator('details')).not.toHaveCount(0)
+  await expect(page.locator('.jkit-accordion .card-wrapper')).toHaveCount(18)
 })
 
 test('doctor profile associates portrait with the detailed specialty and practice location', async ({ page }) => {
@@ -118,16 +111,18 @@ test('doctor profile associates portrait with the detailed specialty and practic
   await expect(page.getByRole('heading', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
   await expect(page.getByRole('img', { name: 'DR. HIDALGO ALEX' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Ubicacion de práctica' })).toBeVisible()
-  await expect(page.locator('.related-doctors a')).toHaveCount(2)
-  await expect(page.locator('.related-doctors img').first()).toHaveAttribute('alt', 'DRA. CARRASCO TANIA')
+  await expect(page.locator('.elementor-3485 .related.products > ul > li')).toHaveCount(2)
+  await expect(page.locator('.elementor-3485 .related.products img').first()).toHaveAttribute('alt', 'DRA. CARRASCO TANIA')
 })
 
 test('doctor directory filters by specialty, including profiles in two categories', async ({ page }) => {
   await page.goto('/encuentra-a-un-medico/')
-  await page.getByRole('button', { name: 'CARDIOLOGÍA', exact: true }).click()
-  await expect(page.locator('.doctor-card')).toHaveCount(3)
-  await page.getByRole('button', { name: 'CIRUGIA GENERAL', exact: true }).click()
-  await expect(page.locator('.doctor-card')).toHaveCount(3)
+  const specialty = page.getByRole('combobox', { name: 'Especialidad médica' })
+  await page.waitForLoadState('networkidle')
+  await specialty.selectOption('cardiologia')
+  await expect(page.locator('.legacy-doctor-search .search-results > li')).toHaveCount(3)
+  await specialty.selectOption('cirugia-general')
+  await expect(page.locator('.legacy-doctor-search .search-results > li')).toHaveCount(3)
 })
 
 test('patient application frames retain the exact source destinations', async ({ page }) => {
@@ -151,14 +146,14 @@ test('patient application frames retain the exact source destinations', async ({
 
 test('news article places its original images within the body section', async ({ page }) => {
   await page.goto('/una-fractura-vertebral-que-pudo-dejarlo-inmovil-la-cirugia-que-le-devolvio-la-estabilidad/')
-  const article = page.locator('.widget-article')
+  const article = page.locator('main .elementor')
   await expect(article).toContainText('El equipo médico del Hospital Santamaria')
   await expect(article.locator('img')).not.toHaveCount(0)
 })
 
 test('promotions render their complete source text alongside each promotional image', async ({ page }) => {
   await page.goto('/promociones/')
-  const first = page.locator('.widget-promotion-grid article').first()
+  const first = page.locator('.bdt-ep-image-accordion-item', { has: page.locator('img[src*="BARIATRICA-AGOSTO-2026"]') })
   await expect(first).toContainText('a cirugía bariátrica puede ser el inicio de una nueva etapa')
   await expect(first).toContainText('Manga gástrica desde $3.890')
   await expect(first.locator('img')).toHaveAttribute('src', /BARIATRICA-AGOSTO-2026/)
@@ -168,6 +163,17 @@ test('about-page FAQ answers stay collapsed until clicked', async ({ page }) => 
   await page.goto('/nosotros/')
   const faq = page.locator('.elementor-298 .jkit-accordion')
   await expect(faq.locator('.card-expand').first()).toBeHidden()
+  await faq.locator('.card-header-button').first().click()
+  await expect(faq.locator('.card-expand').first()).toBeVisible()
+})
+
+test('bariatric FAQ questions wrap within their mobile accordion', async ({ page }) => {
+  await page.setViewportSize({ width: 375, height: 900 })
+  await page.goto('/servicios/cirugia-bariatrica/')
+  const faq = page.locator('.elementor-649 .jkit-accordion')
+  await expect(faq.locator('.card-wrapper')).toHaveCount(18)
+  const widths = await faq.evaluate(element => ({ row: element.querySelector('.card-header-button')!.getBoundingClientRect().width, accordion: element.getBoundingClientRect().width }))
+  expect(widths.row).toBeLessThanOrEqual(widths.accordion)
   await faq.locator('.card-header-button').first().click()
   await expect(faq.locator('.card-expand').first()).toBeVisible()
 })

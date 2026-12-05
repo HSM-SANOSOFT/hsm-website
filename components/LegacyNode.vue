@@ -5,7 +5,7 @@ import ContactForm from './ContactForm.vue'
 const props = defineProps<{ node: LegacyNode | string; doctors?: import('../domain/doctor').Doctor[] }>()
 const element = computed(() => typeof props.node === 'string' ? null : props.node)
 const className = computed(() => element.value?.attrs.class ?? '')
-const isForm = computed(() => className.value.includes('elementor-widget-metform'))
+const isForm = computed(() => element.value?.attrs['data-id'] === '480437f4' && className.value.includes('elementor-widget-metform'))
 const isSearch = computed(() => className.value === 'shopengine-advanced-search')
 const isAccordion = computed(() => className.value.includes('jkit-accordion'))
 const attributes = computed(() => {
