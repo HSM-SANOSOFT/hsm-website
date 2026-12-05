@@ -172,8 +172,19 @@ test('about-page FAQ answers stay collapsed until clicked', async ({ page }) => 
   await page.goto('/nosotros/')
   const faq = page.locator('.elementor-298 .jkit-accordion')
   await expect(faq.locator('.card-expand').first()).toBeHidden()
+  await expect(faq.locator('.card-header-button .normal-icon .jki-plus-light').first()).toBeVisible()
   await faq.locator('.card-header-button').first().click()
   await expect(faq.locator('.card-expand').first()).toBeVisible()
+  await expect(faq.locator('.card-header-button .active-icon .jki-minus-light').first()).toBeVisible()
+})
+
+test('about-page alliance logo band keeps its captured responsive height', async ({ page }) => {
+  for (const [width, height] of [[375, 197], [768, 244], [1440, 272]]) {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/nosotros/')
+    const band = await page.locator('.elementor-298 > .e-con[data-id="4e8c0f77"]').boundingBox()
+    expect(Math.abs(Math.round(band!.height) - height), `${width}px`).toBeLessThanOrEqual(1)
+  }
 })
 
 test('bariatric FAQ questions wrap within their mobile accordion', async ({ page }) => {

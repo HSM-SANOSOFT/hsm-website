@@ -30,15 +30,29 @@ body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-c
 body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(4) { --logo-width: 80px; }
 body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(5) { --logo-width: 366px; }
 body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(6) { --logo-width: 171px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-track > .client-slider { flex: 0 0 auto; max-width: none; margin-right: 10px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider .image-list img { width: var(--logo-width); max-height: none; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(1) { --logo-width: 219px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(2) { --logo-width: 270px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(3) { --logo-width: 116px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(4) { --logo-width: 81px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(5) { --logo-width: 265px; }
+body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(6) { --logo-width: 229px; }
 @media (min-width: 768px) and (max-width: 1024px) {
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(1) { --logo-width: 129px; }
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(2) { --logo-width: 240px; }
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(3) { --logo-width: 103px; }
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(4) { --logo-width: 97px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(1) { --logo-width: 182px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(2) { --logo-width: 224px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(3) { --logo-width: 96px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(4) { --logo-width: 90px; }
 }
 @media (max-width: 767px) {
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(1) { --logo-width: 80px; }
   body[data-legacy-path="/"] .elementor-182 .jkit-client-logo .client-slider:nth-child(2) { --logo-width: 153px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(1) { --logo-width: 114px; }
+  body[data-legacy-path="/nosotros/"] .elementor-298 .jkit-client-logo .client-slider:nth-child(2) { --logo-width: 143px; }
 }
 @media (max-width: 768px) {
   body[data-legacy-path="/encuentra-a-un-medico/"] .elementor-3524 .shopengine-widget .shopengine-grid ul.products { grid-template-columns: minmax(0, 1fr) !important; }

@@ -1,7 +1,7 @@
 # Cirugia Bariatrica - Hospital Santamaria
 
 - URL: /servicios/cirugia-bariatrica/
-- Verdict: **major diffs** (pixelmatch 375: 11.2%, 768: 7.46%, 1440: 7.32%; threshold 0.1)
+- Verdict: **major diffs** (pixelmatch 375: 11.39%, 768: 7.63%, 1440: 7.48%; threshold 0.1)
 - Capture: /root/import/site/cirugia-bariatrica.html
 - Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -88,6 +88,4 @@
 | 768 | 768×6930 | 768×6887 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×7117 | 1440×7074 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **11.2%**, 768 **7.46%**, 1440 **7.32%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-The saved DOM includes all 18 FAQ rows. The Vue accordion wraps questions; its icon/spacing still differ from the live widget. The original MetForm wrapper for the BMI calculator is empty in the live capture. Nuxt intentionally provides a visible client-only calculator (altura cm, peso kg → IMC), without storage or network submission.
+- **Verdict: major diffs.** Pixelmatch: 375 **11.39%**, 768 **7.63%**, 1440 **7.48%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

@@ -1,7 +1,7 @@
 # Nosotros - Hospital Santamaria
 
 - URL: /nosotros/
-- Verdict: **minor diffs** (pixelmatch 375: 3.03%, 768: 7.8%, 1440: 9%; threshold 0.1)
+- Verdict: **minor diffs** (pixelmatch 375: 4.84%, 768: 1.14%, 1440: 0.54%; threshold 0.1)
 - Capture: /root/import/site/nosotros.html
 - Content checklist: **47/47** extracted headings/text blocks appear in rendered main.
 - Images: 37 local referenced images.
@@ -76,8 +76,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5989 | 375×5988 | [Live baseline](/root/import/screens-live/nosotros-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×4649 | 768×4707 | [Live baseline](/root/import/screens-live/nosotros-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6461 | 1440×6571 | [Live baseline](/root/import/screens-live/nosotros-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×5989 | 375×5992 | [Live baseline](/root/import/screens-live/nosotros-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×4649 | 768×4649 | [Live baseline](/root/import/screens-live/nosotros-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×6461 | 1440×6461 | [Live baseline](/root/import/screens-live/nosotros-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: minor diffs.** Pixelmatch: 375 **3.03%**, 768 **7.8%**, 1440 **9%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: minor diffs.** Pixelmatch: 375 **4.84%**, 768 **1.14%**, 1440 **0.54%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

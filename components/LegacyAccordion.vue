@@ -17,7 +17,7 @@ const answer = (node: Node) => {
 <template>
   <div :class="node.attrs.class">
     <div v-for="(card, index) in cards" :key="index" class="card-wrapper" :class="{ expand: expanded === index }">
-      <div class="card-header"><button type="button" class="card-header-button" :aria-expanded="expanded === index" @click="expanded = expanded === index ? null : index"><span class="title">{{ title(card) }}</span><span class="right-icon-group" aria-hidden="true">{{ expanded === index ? '−' : '+' }}</span></button></div>
+      <div class="card-header"><button type="button" class="card-header-button" :aria-expanded="expanded === index" @click="expanded = expanded === index ? null : index"><span class="title">{{ title(card) }}</span><span class="right-icon-group" aria-hidden="true"><span class="normal-icon"><i class="jki jki-plus-light" /></span><span class="active-icon"><i class="jki jki-minus-light" /></span></span></button></div>
       <div v-if="expanded === index" class="card-expand"><div class="card-body"><p>{{ answer(card) }}</p></div></div>
     </div>
   </div>
