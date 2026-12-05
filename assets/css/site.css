@@ -155,6 +155,18 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
 .related-grid img { display: block; width: 100%; max-width: 250px; aspect-ratio: 3 / 4; object-fit: cover; }
 .related-grid strong { display: block; margin-top: 10px; }
 @media (min-width: 801px) {
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(1) { min-height: 881px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(2) { min-height: 602px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(3) { min-height: 294px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(4) { min-height: 599px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(5) { min-height: 819px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(6) { min-height: 190px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(7) { min-height: 614px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(8) { min-height: 388px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(9) { min-height: 833px; }
+  .page-body:has(.widget-doctor-carousel) .source-layout > .layout-top:nth-child(10) { min-height: 524px; }
+}
+@media (min-width: 801px) {
   .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(1) { min-height: 508px; }
   .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(2) { gap: 20px; padding-left: 2.4%; padding-right: 2.4%; }
   .page-body:has(.widget-accordion):has(.patient-frame) .source-layout > .layout-top:nth-child(2) > .layout-column:first-child { flex: 0 0 70%; }
