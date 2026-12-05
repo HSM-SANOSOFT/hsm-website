@@ -1,7 +1,7 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
-- Verdict: **major diffs** (pixelmatch 375: 33.34%, 768: 35.34%, 1440: 38.99%; threshold 0.1)
+- Verdict: **matches** (pixelmatch 375: 1.15%, 768: 0.88%, 1440: 0.41%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
 - Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -75,8 +75,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 1928×14136 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×4911 | 1928×18731 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×5656 | 1928×27792 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×7408 | 375×7408 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×4911 | 768×4911 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×5656 | 1440×5656 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **33.34%**, 768 **35.34%**, 1440 **38.99%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: matches.** Pixelmatch: 375 **1.15%**, 768 **0.88%**, 1440 **0.41%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

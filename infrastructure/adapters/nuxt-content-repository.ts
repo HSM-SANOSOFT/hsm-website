@@ -19,7 +19,10 @@ export class NuxtContentRepository implements ContentRepositoryPort {
 
   async getDoctor(path: string): Promise<Doctor | null> {
     const doctors = await this.listDoctors()
-    return doctors.find(item => item.path === path) ?? null
+    const doctor = doctors.find(item => item.path === path)
+    if (!doctor) return null
+    const slug = path.split('/').filter(Boolean).at(-1)!
+    return { ...doctor, styles: (legacyStyles as Record<string, string[]>)[slug] ?? [] }
   }
 
   async listDoctors(): Promise<Doctor[]> {

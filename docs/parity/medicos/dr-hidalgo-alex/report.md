@@ -1,7 +1,7 @@
 # DR. HIDALGO ALEX
 
 - URL: /encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/
-- Verdict: **major diffs** (pixelmatch 375: 36.3%, 768: 38.01%, 1440: 40.03%; threshold 0.1)
+- Verdict: **matches** (pixelmatch 375: 1.75%, 768: 1.46%, 1440: 0.65%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-hidalgo-alex.html
 - Content checklist: **25/25** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -54,8 +54,8 @@
 
 | Width | Live | Nuxt | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4842 | 1928×12377 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3042 | 1928×17693 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3495 | 1928×26952 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×4842 | 375×4842 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-375.png) · [Nuxt](new-375.png) |
+| 768 | 768×3042 | 768×3042 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-768.png) · [Nuxt](new-768.png) |
+| 1440 | 1440×3495 | 1440×3495 | [Live baseline](/root/import/screens-live/dr-hidalgo-alex-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Pixelmatch: 375 **36.3%**, 768 **38.01%**, 1440 **40.03%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: matches.** Pixelmatch: 375 **1.75%**, 768 **1.46%**, 1440 **0.65%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

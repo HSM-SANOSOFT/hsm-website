@@ -42,18 +42,18 @@
     "verdict": "matches"
   },
   {
-    "375": 36.3,
-    "768": 38.01,
-    "1440": 40.03,
+    "375": 1.75,
+    "768": 1.46,
+    "1440": 0.65,
     "slug": "dr-hidalgo-alex",
-    "verdict": "major diffs"
+    "verdict": "matches"
   },
   {
-    "375": 33.34,
-    "768": 35.34,
-    "1440": 38.99,
+    "375": 1.15,
+    "768": 0.88,
+    "1440": 0.41,
     "slug": "dr-santamaria-villacis-raul-clemente",
-    "verdict": "major diffs"
+    "verdict": "matches"
   },
   {
     "375": 30.98,

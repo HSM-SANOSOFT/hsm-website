@@ -83,4 +83,11 @@ describe('offline publishing', () => {
     expect(shared.footer.attrs.class).toContain('elementor-173')
     expect(JSON.stringify(shared)).not.toMatch(/<script|<form|onload|onclick|data-elementor-settings/i)
   })
+
+  it('includes each doctor profile as the sanitized source template tree', () => {
+    const doctors = records('doctors') as Array<{ path: string; legacy?: { attrs: Record<string, string> }; styles?: string[] }>
+    const doctor = doctors.find(item => item.path.endsWith('/dr-hidalgo-alex/'))!
+    expect(doctor.legacy?.attrs.class).toContain('elementor-3485')
+    expect(doctor.styles).toContain('/legacy-css/wp-content/uploads/elementor/css/post-3485.css')
+  })
 })

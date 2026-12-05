@@ -143,7 +143,7 @@ class LegacyTree(HTMLParser):
             self.stack.pop()
 
     def handle_data(self, data):
-        if self.stack and not self.suppressed and data.strip():
+        if self.stack and not self.suppressed and (data.strip() or '\xa0' in data):
             self.stack[-1]['children'].append(data)
 
 
@@ -419,9 +419,11 @@ def doctor_content(entry, inventory):
     matches = re.findall(r'data-elementor-type="wp-post" data-elementor-id="([^"]+)"', raw)
     parser = Extractor(matches[1] if len(matches) > 1 else None, 'wp-post')
     parser.feed(raw)
+    template = matches[1] if len(matches) > 1 else matches[0]
     return {'path': path, 'name': html.unescape(parts[1]), 'specialties': [s.strip() for s in parts[2].split(';')],
             'portrait': portrait or '', 'details': [{'label': section.get('heading', ''), 'value': section.get('text', '')} for section in parser.sections if section.get('heading')],
-            'sections': parser.sections, 'images': list({v['src']: v for v in parser.images}.values()), 'links': parser.links}
+            'sections': parser.sections, 'images': list({v['src']: v for v in parser.images}.values()), 'links': parser.links,
+            'legacy': extract_legacy(raw, template), 'styles': ['/legacy-css/wp-content/uploads/elementor/css/post-' + template + '.css']}
 
 
 def main():
