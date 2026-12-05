@@ -69,11 +69,15 @@ test('shared header has the source online-services bar and footer navigation col
 })
 
 test('service directory preserves the A–Z grouping and bariatric page FAQ', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
   await page.goto('/servicios/')
   await expect(page.getByRole('heading', { name: 'Anestesiología' })).toBeVisible()
   await expect(page.getByRole('heading', { name: 'Traumatología' }).first()).toBeVisible()
   await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-color', 'rgb(19, 68, 140)')
   await expect(page.locator('.layout-alphabet > .layout-panel').first()).toHaveCSS('border-top-width', '1px')
+  const serviceSections = await page.locator('main .source-layout > .layout-top').evaluateAll(items => items.map(item => Math.round(item.getBoundingClientRect().height)))
+  expect(serviceSections[1]).toBeLessThan(720)
+  expect(serviceSections[2]).toBeGreaterThan(1900)
   await page.goto('/servicios/cirugia-bariatrica/')
   await expect(page.locator('details')).not.toHaveCount(0)
 })

@@ -25,6 +25,7 @@ const postHref = (index: number) => props.block.links?.find(link => link.text.tr
   </div>
   <div v-else-if="['button', 'jkit_button'].includes(block.type)" class="widget-action">
     <NuxtLink v-for="(link, index) in block.links?.filter(link => safeLink(link.href))" :key="index" :to="link.href" class="action-link">{{ link.text.trim() || lines[0] }}</NuxtLink>
+    <span v-if="!block.links?.some(link => safeLink(link.href)) && lines[0]">{{ lines[0] }}</span>
   </div>
   <div v-else-if="['image', 'jkit_post_featured_image'].includes(block.type)" class="widget-image">
     <img v-for="image in block.images" :key="image.src" :src="image.src" :alt="image.alt" loading="lazy">

@@ -185,6 +185,19 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
   .page-home .layout-top:nth-child(7) { min-height: 1158px; }
   .page-home .layout-top:nth-child(8) { min-height: 850px; }
   .page-home .layout-top:nth-child(9) { min-height: 560px; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) { padding-inline: 2.4%; gap: 10px; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row { align-items: center; min-height: 137px; gap: 0; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row > .layout-column:first-child,
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row > .layout-column:last-child { flex: 0 0 15%; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row > .layout-column:nth-child(2) { flex: 1; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row img { max-height: 110px; width: 100%; object-fit: contain; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row .widget-heading { text-align: center; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) > .layout-row .widget-heading h2 { font-size: 2rem; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(2) .layout-cards { min-height: 260px; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(3) { min-height: 2080px; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(3) > .layout-column:nth-child(2) { min-height: 78px; }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(3) > .layout-column:nth-child(2) .layout-row { gap: 12px; border-bottom: 1px solid var(--blue); }
+  .page-body:has(.layout-alphabet) .source-layout > .layout-top:nth-child(3) > .layout-column:nth-child(2) .widget-action { flex: 0 0 auto; color: #111; font-weight: 600; }
 }
 .layout-alphabet { gap: 35px; }
 .layout-alphabet > .layout-column { border: 1px solid var(--blue); padding: 16px; min-height: 180px; }
