@@ -1,7 +1,7 @@
 # Autoadmision - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/autoadmision/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **matches** (pixelmatch 375: 0.64%, 768: 0.47%, 1440: 0.26%; threshold 0.1)
 - Capture: /root/import/site/autoadmision.html
 - Content checklist: **0/0** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -34,4 +34,4 @@
 | 768 | 768×1655 | 768×1655 | [Live baseline](/root/import/screens-live/autoadmision-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×1843 | 1440×1843 | [Live baseline](/root/import/screens-live/autoadmision-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** External iframe URL and desktop frame size match; header/footer and tablet/mobile spacing differ, and embedded app is intentionally not inspected.
+- **Verdict: matches.** Pixelmatch: 375 **0.64%**, 768 **0.47%**, 1440 **0.26%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

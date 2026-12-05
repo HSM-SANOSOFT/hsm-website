@@ -1,7 +1,7 @@
 # Cirugia Bariatrica - Hospital Santamaria
 
 - URL: /servicios/cirugia-bariatrica/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **major diffs** (pixelmatch 375: 24.01%, 768: 11.16%, 1440: 13.92%; threshold 0.1)
 - Capture: /root/import/site/cirugia-bariatrica.html
 - Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -88,4 +88,4 @@
 | 768 | 768×6930 | 768×10911 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×7117 | 1440×13017 | [Live baseline](/root/import/screens-live/cirugia-bariatrica-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** The sidebar renders as an oversized background and the FAQ/treatment content differs in layout and vertical rhythm.
+- **Verdict: major diffs.** Pixelmatch: 375 **24.01%**, 768 **11.16%**, 1440 **13.92%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

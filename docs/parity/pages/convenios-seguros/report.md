@@ -1,7 +1,7 @@
 # Convenios - Hospital Santamaria
 
 - URL: /servicios/convenios-seguros/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **minor diffs** (pixelmatch 375: 2.25%, 768: 4.13%, 1440: 2.64%; threshold 0.1)
 - Capture: /root/import/site/convenios-seguros.html
 - Content checklist: **3/3** extracted headings/text blocks appear in rendered main.
 - Images: 22 local referenced images.
@@ -36,4 +36,4 @@
 | 768 | 768×3629 | 768×3629 | [Live baseline](/root/import/screens-live/convenios-seguros-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×3020 | 1440×3020 | [Live baseline](/root/import/screens-live/convenios-seguros-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Hero placement and insurer logo grid are differently sized and spaced.
+- **Verdict: minor diffs.** Pixelmatch: 375 **2.25%**, 768 **4.13%**, 1440 **2.64%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

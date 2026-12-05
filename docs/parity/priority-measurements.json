@@ -1,0 +1,93 @@
+[
+  {
+    "375": 27.55,
+    "768": 25.82,
+    "1440": 30.55,
+    "slug": "inicio",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 34.67,
+    "768": 15.04,
+    "1440": 17.15,
+    "slug": "nosotros",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 0.48,
+    "768": 0.73,
+    "1440": 0.25,
+    "slug": "servicios",
+    "verdict": "matches"
+  },
+  {
+    "375": 24.01,
+    "768": 11.16,
+    "1440": 13.92,
+    "slug": "cirugia-bariatrica",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 2.25,
+    "768": 4.13,
+    "1440": 2.64,
+    "slug": "convenios-seguros",
+    "verdict": "minor diffs"
+  },
+  {
+    "375": 44.81,
+    "768": 33.6,
+    "1440": 0.36,
+    "slug": "encuentra-a-un-medico",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 33.64,
+    "768": 26.68,
+    "1440": 25.54,
+    "slug": "dr-hidalgo-alex",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 27.96,
+    "768": 25.62,
+    "1440": 24.09,
+    "slug": "dr-santamaria-villacis-raul-clemente",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 30.96,
+    "768": 3.95,
+    "1440": 7.25,
+    "slug": "contactanos",
+    "verdict": "major diffs"
+  },
+  {
+    "375": 0.93,
+    "768": 1,
+    "1440": 0.37,
+    "slug": "guia-al-paciente-y-visitante",
+    "verdict": "matches"
+  },
+  {
+    "375": 0.64,
+    "768": 0.47,
+    "1440": 0.26,
+    "slug": "autoadmision",
+    "verdict": "matches"
+  },
+  {
+    "375": 0.67,
+    "768": 0.5,
+    "1440": 0.29,
+    "slug": "resultados",
+    "verdict": "matches"
+  },
+  {
+    "375": 0.64,
+    "768": 0.47,
+    "1440": 0.26,
+    "slug": "subida-de-informes-de-examenes-e-imagenes-externos",
+    "verdict": "matches"
+  }
+]

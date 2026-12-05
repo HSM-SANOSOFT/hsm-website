@@ -1,7 +1,7 @@
 # Inicio - Hospital Santamaria
 
 - URL: /
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **major diffs** (pixelmatch 375: 27.55%, 768: 25.82%, 1440: 30.55%; threshold 0.1)
 - Capture: /root/import/site/inicio.html
 - Content checklist: **39/39** extracted headings/text blocks appear in rendered main.
 - Images: 42 local referenced images.
@@ -72,4 +72,4 @@
 | 768 | 862×4914 | 768×4976 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×6431 | 1440×6542 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** The insurer carousel, service tiles, testimonials and news imagery/typography still differ; tablet layout is substantially taller.
+- **Verdict: major diffs.** Pixelmatch: 375 **27.55%**, 768 **25.82%**, 1440 **30.55%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

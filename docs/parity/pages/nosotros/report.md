@@ -1,7 +1,7 @@
 # Nosotros - Hospital Santamaria
 
 - URL: /nosotros/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **major diffs** (pixelmatch 375: 34.67%, 768: 15.04%, 1440: 17.15%; threshold 0.1)
 - Capture: /root/import/site/nosotros.html
 - Content checklist: **47/47** extracted headings/text blocks appear in rendered main.
 - Images: 37 local referenced images.
@@ -80,4 +80,4 @@
 | 768 | 768×4649 | 768×5216 | [Live baseline](/root/import/screens-live/nosotros-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×6461 | 1440×7311 | [Live baseline](/root/import/screens-live/nosotros-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Hero imagery matches, but metrics, doctor carousel, FAQ and team cards differ in size, spacing and composition.
+- **Verdict: major diffs.** Pixelmatch: 375 **34.67%**, 768 **15.04%**, 1440 **17.15%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

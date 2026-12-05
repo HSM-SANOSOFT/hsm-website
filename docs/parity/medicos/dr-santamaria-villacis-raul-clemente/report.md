@@ -1,7 +1,7 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **major diffs** (pixelmatch 375: 27.96%, 768: 25.62%, 1440: 24.09%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
 - Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -79,4 +79,4 @@
 | 768 | 768×4911 | 1928×10896 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×5656 | 1928×9586 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Biography, portrait, related-doctor carousel and help-card sections differ substantially in composition.
+- **Verdict: major diffs.** Pixelmatch: 375 **27.96%**, 768 **25.62%**, 1440 **24.09%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

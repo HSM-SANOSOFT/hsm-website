@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **major diffs** (provisional; section-by-section visual review pending)
+- Verdict: **major diffs** (pixelmatch 375: 30.96%, 768: 3.95%, 1440: 7.25%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -55,4 +55,4 @@
 | 768 | 768×3096 | 768×3072 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
 | 1440 | 1440×3414 | 1440×3304 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
 
-- **Verdict: major diffs.** Hero is similar but service cards, contact information sidebar and active form differ in scale and placement; submit intentionally unavailable.
+- **Verdict: major diffs.** Pixelmatch: 375 **30.96%**, 768 **3.95%**, 1440 **7.25%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
