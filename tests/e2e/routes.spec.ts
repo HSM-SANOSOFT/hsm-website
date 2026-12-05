@@ -23,6 +23,8 @@ test('lists doctors and categories', async ({ page }) => {
   await expect(page.locator('.doctor-card')).toHaveCount(12)
   await expect(page.getByRole('navigation', { name: 'Páginas de médicos' }).getByRole('button')).toHaveCount(3)
   await expect(page.getByRole('button', { name: /cardiología/i })).toBeVisible()
+  const topNames = await page.locator('.doctor-card h3').allTextContents()
+  expect(topNames.slice(0, 4)).toEqual(['AUCANCELA GINA', 'CARRION ALFONSO', 'DR. AGUILAR CARLOS', 'DR. ALVARADO DAVID'])
 })
 
 test('fixes the five documented source overflow cases', async ({ page }) => {

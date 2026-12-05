@@ -141,6 +141,15 @@ h2 { font-size: clamp(1.35rem, 2vw, 2.1rem); }
   .header-inner nav { justify-content: space-around; width: 100%; }
   .header-inner nav a { text-transform: uppercase; color: var(--blue); font-size: 1rem; font-weight: 600; }
 }
+.directory.page-content { width: calc(100% - 70px); max-width: none; padding: 70px 0 90px; }
+.directory-columns { grid-template-columns: 335px minmax(0, 1fr); gap: 15px; }
+.directory-intro { margin-bottom: 65px; }
+.doctor-grid { gap: 30px; }
+.doctor-card img { height: auto; aspect-ratio: 3 / 4; object-fit: cover; }
+.doctor-card h3, .doctor-card p { margin-inline: 0; }
+.specialty-filters { gap: 8px; }
+.specialty-filters button { font-size: .9rem; }
+@media (max-width: 800px) { .directory.page-content { width: calc(100% - 36px); } .directory-columns { grid-template-columns: 1fr; } }
 .footer-cta { min-height: 175px; display: flex; justify-content: space-between; align-items: center; gap: 24px; padding: 22px max(30px, calc((100vw - 1320px)/2)); color: var(--blue); }
 .footer-cta h2 { font-size: 1.4rem; margin: 0 0 10px; }
 .footer-cta p { margin: 0; color: var(--text); }

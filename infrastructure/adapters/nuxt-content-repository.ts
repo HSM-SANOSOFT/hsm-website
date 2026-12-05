@@ -19,7 +19,12 @@ export class NuxtContentRepository implements ContentRepositoryPort {
   }
 
   async listDoctors(): Promise<Doctor[]> {
-    return await serverQueryContent(this.event, '/doctors').find() as unknown as Doctor[]
+    const doctors = await serverQueryContent(this.event, '/doctors').find() as unknown as Doctor[]
+    const archive = await serverQueryContent(this.event, '/pages/encuentra-a-un-medico').findOne() as unknown as { layout?: Array<{ children?: unknown[] }> } | null
+    const archiveWidget = JSON.stringify(archive?.layout ?? [])
+    const paths = [...archiveWidget.matchAll(/\/encuentra-a-un-medico\/medicos\/[^"\\]+\//g)].map(match => match[0])
+    const ranking = new Map(paths.map((path, index) => [path, index]))
+    return doctors.sort((a, b) => (ranking.get(a.path) ?? 9999) - (ranking.get(b.path) ?? 9999))
   }
 
   async listSpecialties(): Promise<Specialty[]> {
