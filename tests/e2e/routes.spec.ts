@@ -27,6 +27,13 @@ test('lists doctors and categories', async ({ page }) => {
   expect(topNames.slice(0, 4)).toEqual(['AUCANCELA GINA', 'CARRION ALFONSO', 'DR. AGUILAR CARLOS', 'DR. ALVARADO DAVID'])
 })
 
+test('doctor archive keeps the original shopengine grid and twelve first-page portraits', async ({ page }) => {
+  await page.goto('/encuentra-a-un-medico/')
+  const cards = page.locator('.elementor-3524 .products.columns-4 > li')
+  await expect(cards).toHaveCount(12)
+  await expect(cards.first().locator('img').first()).toHaveAttribute('alt', 'AUCANCELA GINA')
+})
+
 test('fixes the five documented source overflow cases', async ({ page }) => {
   for (const [path, width] of [['/lopd-2/', 375], ['/encuentra-a-un-medico/', 768], ['/noticia/', 1440], ['/nosotros/investigacion-y-docencia/', 375], ['/', 768]] as const) {
     await page.setViewportSize({ width, height: 900 })

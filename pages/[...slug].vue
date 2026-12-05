@@ -20,7 +20,8 @@ useHead({ bodyAttrs: { class: legacyBody, 'data-legacy-path': route.path }, link
   <div>
     <SiteHeader />
     <main>
-      <DoctorDirectory v-if="record.page?.path === '/encuentra-a-un-medico/'" :doctors="record.doctors" :specialties="record.specialties" />
+    <PageBody v-if="record.page?.path === '/encuentra-a-un-medico/' && record.page.legacy" :page="record.page" />
+    <DoctorDirectory v-else-if="record.page?.path === '/encuentra-a-un-medico/'" :doctors="record.doctors" :specialties="record.specialties" />
       <DoctorProfile v-else-if="record.doctor" :doctor="record.doctor" />
       <PageBody v-else-if="record.page" :page="record.page" />
     </main>
