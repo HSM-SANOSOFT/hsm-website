@@ -42,16 +42,16 @@
     "verdict": "above 10% threshold"
   },
   {
-    "375": 56.83,
-    "768": 38.01,
-    "1440": 37.2,
+    "375": 54.42,
+    "768": 29.86,
+    "1440": 30.55,
     "slug": "dr-hidalgo-alex",
     "verdict": "above 10% threshold"
   },
   {
-    "375": 34.06,
-    "768": 23.69,
-    "1440": 25.32,
+    "375": 31.42,
+    "768": 18.81,
+    "1440": 20.13,
     "slug": "dr-santamaria-villacis-raul-clemente",
     "verdict": "above 10% threshold"
   },
@@ -75,24 +75,24 @@
     "verdict": "above 10% threshold"
   },
   {
-    "375": 14.52,
-    "768": 20.43,
-    "1440": 16.47,
+    "375": 8.02,
+    "768": 4.83,
+    "1440": 3.46,
     "slug": "autoadmision",
-    "verdict": "above 10% threshold"
+    "verdict": "within 10% threshold"
   },
   {
-    "375": 13.91,
-    "768": 16.9,
-    "1440": 19.48,
+    "375": 7.29,
+    "768": 5.15,
+    "1440": 3.8,
     "slug": "resultados",
-    "verdict": "above 10% threshold"
+    "verdict": "within 10% threshold"
   },
   {
-    "375": 17.4,
-    "768": 20.26,
-    "1440": 16.23,
+    "375": 8.02,
+    "768": 4.83,
+    "1440": 3.46,
     "slug": "subida-de-informes-de-examenes-e-imagenes-externos",
-    "verdict": "above 10% threshold"
+    "verdict": "within 10% threshold"
   }
 ]
