@@ -27,7 +27,8 @@ export class Excellence { readonly title = input.required<string>(); readonly is
 
 export function homeTiles(layout: ContentBlock[]): Array<{ title: string; src: string }> {
   const columns = layout[3]?.children ?? []
-  return columns.flatMap(column => (column.children ?? []).filter(child => child.background).map(child => ({ title: child.children?.[0]?.text || '', src: child.background! })))
+  const ordered = [columns[0]?.children?.[0], columns[1]?.children?.[0], columns[0]?.children?.[1], columns[1]?.children?.[1]]
+  return ordered.filter((child): child is ContentBlock => !!child?.background).map(child => ({ title: child.children?.[0]?.text || '', src: child.background! }))
 }
 
 export function homeExcellence(layout: ContentBlock[]) {

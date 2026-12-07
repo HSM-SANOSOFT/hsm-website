@@ -15,6 +15,8 @@ test('home service tiles and excellence icons render without overlap', async ({ 
   await page.goto('/')
   const tiles = page.locator('.page-home > app-content-block').nth(3).locator('.service-tile')
   await expect(tiles).toHaveCount(4)
+  await expect(tiles.nth(1)).toContainText('Emergencia')
+  await expect(tiles.nth(2)).toContainText('Hospitalización')
   for (let i = 0; i < 4; i++) {
     const a = (await tiles.nth(i).boundingBox())!
     for (let j = i + 1; j < 4; j++) {
