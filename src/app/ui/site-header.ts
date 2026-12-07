@@ -9,8 +9,8 @@ import { Component, signal } from '@angular/core'
       </div>
       <nav aria-label="Accesos rápidos"><a href="/contactanos/">Emergencia</a><a href="/encuentra-a-un-medico/">Encuentra un médico</a><a href="/contactanos/">Contáctanos</a><span>Paga una factura</span></nav>
     </div>
-    <div class="header-main"><a href="/" aria-label="Hospital Santamaria, inicio"><img src="/media/2024/07/2.-Logo-HSM-2025.webp" alt="Hospital Santamaria" /></a><a class="entry" href="/contactanos/">Ingreso</a></div>
-    <nav class="main-navigation" aria-label="Navegación principal"><a href="/">Inicio</a><a href="/nosotros/">Hospital</a><a href="/servicios/">Servicios</a><a href="/encuentra-a-un-medico/">Nuestros Médicos</a><a href="/guia-al-paciente-y-visitante/">Pacientes y visitantes</a><a href="/noticia/">Noticias</a><a href="/contactanos/">Contáctanos</a></nav>
+    <div class="header-main"><a href="/" aria-label="Hospital Santamaria, inicio"><img src="/media/2024/07/2.-Logo-HSM-2025.webp" alt="Hospital Santamaria" /></a><a class="entry" href="/contactanos/">Ingresa</a><button type="button" class="mobile-menu-toggle" aria-label="Abrir menú" [attr.aria-expanded]="menuOpen()" (click)="menuOpen.set(!menuOpen())"><span></span><span></span><span></span></button></div>
+    <nav class="main-navigation" [class.is-open]="menuOpen()" aria-label="Navegación principal"><a href="/">Inicio</a><a href="/nosotros/">Hospital</a><a href="/servicios/">Servicios</a><a href="/encuentra-a-un-medico/">Nuestros Médicos</a><a href="/guia-al-paciente-y-visitante/">Pacientes</a><a href="/contactanos/">Contactos</a><a href="/noticia/">Noticias</a><a href="/promociones/">Promociones</a></nav>
   </header>`,
 })
-export class SiteHeader { readonly onlineOpen = signal(false) }
+export class SiteHeader { readonly onlineOpen = signal(false); readonly menuOpen = signal(false) }
