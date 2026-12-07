@@ -32,8 +32,7 @@ import { ContactForm } from '../ui/contact-form'
         @if (record.path === '/encuentra-a-un-medico/') {
           <div class="directory"><h1>Encuentra un Especialista</h1><app-doctor-search [specialties]="specialtyNames()" (search)="query.set($event)" (specialtyChange)="specialty.set($event)" /><div class="doctor-grid">@for (doctor of filteredDoctors(); track doctor.path) { <app-doctor-card [path]="doctor.path" [name]="doctor.name" [portrait]="doctor.portrait" [specialty]="doctor.specialties.join(', ')" /> }</div></div>
         } @else {
-          @if (record.path === '/') { <h1 class="home-heading">{{ record.sections[0]?.heading }}</h1> }
-          @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" /> }</div> }
+          @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" [variant]="record.path === '/' ? homeVariant($index) : ''" /> }</div> }
           @else { @for (section of record.sections; track $index) { <app-site-section [heading]="section.heading || ''" [text]="section.text || ''" /> } }
           @if (record.iframe && !hasEmbeddedFrame(record)) { <iframe class="patient-frame" [src]="patientFrame.trust(record.iframe)" title="Aplicación de pacientes" loading="lazy"></iframe> }
           @if (record.path === '/servicios/cirugia-bariatrica/') { <app-bmi-calculator /> }
@@ -48,6 +47,7 @@ import { ContactForm } from '../ui/contact-form'
   `,
 })
 export class PublishedPage {
+  homeVariant(index: number) { return ({ 0: 'hero', 2: 'quick', 3: 'services', 4: 'excellence', 5: 'doctors', 6: 'stories' } as Record<number, string>)[index] ?? '' }
   private readonly repository = inject(CONTENT_REPOSITORY)
   private readonly router = inject(Router)
   private readonly title = inject(Title)

@@ -3,12 +3,19 @@ import { SiteAccordion } from './site-accordion'
 import { SiteCta } from './site-cta'
 import type { ContentBlock as Block } from '../domain/page'
 import { PatientFrameUrl } from './patient-frame-url'
+import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcellence } from './home-sections'
 
 @Component({
   selector: 'app-content-block',
-  imports: [SiteAccordion, SiteCta],
+  imports: [SiteAccordion, SiteCta, HomeHero, QuickAccess, ServiceTiles, Excellence],
   template: `
-    @if (block().type === 'row' || block().type === 'column') {
+    @if (variant() === 'hero') { <app-home-hero heading="Liderando la Atención Médica con Tecnología de Punta en Guayaquil" subtitle="Centro de Excelencia en Cirugía Bariátrica" /> }
+    @else if (variant() === 'quick') { <app-quick-access [items]="quickAccess" /> }
+    @else if (variant() === 'services') { <app-service-tiles [tiles]="tiles(block())" /> }
+    @else if (variant() === 'excellence') { <app-excellence [title]="excellence(block()).title" [iso]="excellence(block()).iso" [aimis]="excellence(block()).aimis" [specialties]="excellence(block()).specialties" /> }
+    @else if (variant() === 'doctors') { <div class="home-doctors"><img [src]="block().children?.[0]?.children?.[0]?.images?.[0]?.src" alt="Equipo médico del Hospital Santamaria" /><div><h2>{{ block().children?.[1]?.children?.[0]?.children?.[0]?.text }}</h2><p>{{ block().children?.[1]?.children?.[0]?.children?.[1]?.text }}</p><a href="/encuentra-a-un-medico/">Elige por especialidad</a><div class="doctor-facts">@for (fact of block().children?.[1]?.children?.[1]?.children ?? []; track $index) { <span>{{ fact.text }}</span> }</div></div></div> }
+    @else if (variant() === 'stories') { <div class="home-stories"><div><h2>{{ block().children?.[0]?.children?.[0]?.children?.[0]?.text }}</h2><h3>{{ block().children?.[0]?.children?.[0]?.children?.[1]?.text }}</h3><p>{{ block().children?.[0]?.children?.[0]?.children?.[2]?.text }}</p></div><div class="story-grid">@for (row of block().children?.[1]?.children ?? []; track $index) { @for (card of row.children ?? []; track $index) { <article class="story-card" [style.background-image]="'linear-gradient(transparent, #051c4277),url(' + card.background + ')'"><h3>{{ card.children?.[1]?.text }}</h3></article> } }</div></div> }
+    @else if (block().type === 'row' || block().type === 'column') {
       <div [class]="block().type === 'row' ? 'content-row' : 'content-column'" [style.background-image]="block().background ? 'url(' + block().background + ')' : null" [style.min-height]="safeHeight()" [style.padding-top]="safeSpacing(block().paddingTop)" [style.padding-bottom]="safeSpacing(block().paddingBottom)">
         @for (child of block().children ?? []; track $index) { <app-content-block [block]="child" /> }
       </div>
@@ -30,8 +37,16 @@ import { PatientFrameUrl } from './patient-frame-url'
   `,
 })
 export class ContentBlock {
+  readonly variant = input('')
   readonly patientFrame = inject(PatientFrameUrl)
   readonly block = input.required<Block>()
+  readonly quickAccess = [
+    { title: 'Citas', action: 'Saca una cita', href: '/contactanos/' },
+    { title: 'Encuentra un doctor', action: 'Encuentra doctores', href: '/encuentra-a-un-medico/' },
+    { title: 'Pacientes y visitantes', action: 'Más información', href: '/guia-al-paciente-y-visitante/' },
+  ]
+  tiles = (block: Block) => homeTiles([{}, {}, {}, block] as Block[])
+  excellence = (block: Block) => homeExcellence([{}, {}, {}, {}, block] as Block[])
   isHeading() { return /heading|title/.test(this.block().type) }
   safeHeight() { return /^\d+(?:\.\d+)?(?:px|em|vh)$/.test(this.block().minHeight ?? '') ? this.block().minHeight : null }
   safeSpacing(value?: string) { return /^\d+(?:\.\d+)?(?:px|em)$/.test(value ?? '') ? value : null }
