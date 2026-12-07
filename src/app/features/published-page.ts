@@ -32,7 +32,7 @@ import { PatientPortal } from '../ui/patient-portal'
           <div class="directory"><h1>Encuentra un Especialista</h1><app-doctor-search [specialties]="specialtyNames()" (search)="query.set($event)" (specialtyChange)="specialty.set($event)" /><div class="doctor-grid">@for (doctor of filteredDoctors(); track doctor.path) { <app-doctor-card [path]="doctor.path" [name]="doctor.name" [portrait]="doctor.portrait" [specialty]="doctor.specialties.join(', ')" /> }</div></div>
         } @else {
           @if (record.path === '/') { <h1 class="home-heading">{{ record.sections[0]?.heading }}</h1> }
-          @if (record.layout?.length) { <div class="page-layout">@for (block of record.layout; track $index) { <app-content-block [block]="block" /> }</div> }
+          @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" /> }</div> }
           @else { @for (section of record.sections; track $index) { <app-site-section [heading]="section.heading || ''" [text]="section.text || ''" /> } }
           @if (record.iframe && !hasEmbeddedFrame(record)) { <iframe class="patient-frame" [src]="patientFrame.trust(record.iframe)" title="Aplicación de pacientes" loading="lazy"></iframe> }
           @if (record.path === '/servicios/cirugia-bariatrica/') { <app-bmi-calculator /> }

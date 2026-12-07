@@ -12,6 +12,8 @@ import { PatientFrameUrl } from './patient-frame-url'
       <div [class]="block().type === 'row' ? 'content-row' : 'content-column'" [style.background-image]="block().background ? 'url(' + block().background + ')' : null" [style.min-height]="safeHeight()" [style.padding-top]="safeSpacing(block().paddingTop)" [style.padding-bottom]="safeSpacing(block().paddingBottom)">
         @for (child of block().children ?? []; track $index) { <app-content-block [block]="child" /> }
       </div>
+    } @else if (block().type === 'jkit_client_logo') {
+      <div class="logo-strip">@for (image of (block().images ?? []).slice(0, 7); track image.src) { <img [src]="image.src" [alt]="image.alt" loading="lazy" /> }</div>
     } @else if (block().items?.length) {
       <app-site-accordion [items]="block().items!" />
     } @else if (block().iframe) {
@@ -22,7 +24,7 @@ import { PatientFrameUrl } from './patient-frame-url'
         @else if (block().links?.length && block().text!.trim().length < 110) { <app-site-cta [label]="block().text!.trim()" [href]="block().links![0].href" /> }
         @else { <p>{{ block().text }}</p> }
       }
-      @for (image of block().images ?? []; track image.src) { <img [src]="image.src" [alt]="image.alt" loading="lazy" /> }
+      @for (image of (block().images ?? []).slice(0, 9); track image.src) { <img [src]="image.src" [alt]="image.alt" loading="lazy" /> }
       @if (!block().text?.trim()) { @for (link of block().links ?? []; track link.href) { <a [href]="link.href">{{ link.text.trim() }}</a> } }
     }
   `,

@@ -26,6 +26,8 @@ p { max-width: 75ch; }
 .online nav a { padding: 9px; }
 .header-main { height: 82px; display: flex; align-items: center; justify-content: space-between; padding-right: 4%; }
 .header-main img { display: block; width: 288px; max-height: 73px; object-fit: contain; }
+.header-main a:first-child { display: block; width: 288px; height: 73px; overflow: hidden; }
+.header-main img { width: 288px; height: 73px; object-fit: contain; }
 .header-main .entry { color: var(--hsm-blue); text-decoration: none; font-size: 16px; }
 .main-navigation { display: flex; align-items: center; justify-content: flex-start; gap: 0; height: 35px; padding: 0; overflow: hidden; }
 .main-navigation a { display: block; padding: 7px 18px; color: var(--hsm-blue); font-size: 16px; line-height: 21px; font-weight: 500; white-space: nowrap; text-decoration: none; }
@@ -73,7 +75,48 @@ p { max-width: 75ch; }
 .patient-portal iframe { display: block; width: 100%; height: 912px; border: 0; }
 .patient-portal.results-portal { height: 921px; }
 .results-portal iframe { height: 750px; }
+.logo-strip { height: 160px; display: flex; gap: 28px; align-items: center; justify-content: space-between; overflow: hidden; }
+.logo-strip img { max-height: 120px; max-width: 165px; object-fit: contain; }
+.page-home { max-width: none; padding: 0; }
+.page-home > app-content-block { display: block; }
+.page-home > app-content-block:nth-child(1) { min-height: 448px; }
+.page-home > app-content-block:nth-child(2) { height: 206px; overflow: hidden; }
+.page-home > app-content-block:nth-child(3) { min-height: 175px; }
+.page-home > app-content-block:nth-child(4) { min-height: 748px; }
+.page-home > app-content-block:nth-child(5) { min-height: 643px; }
+.page-home > app-content-block:nth-child(6) { min-height: 885px; }
+.page-home > app-content-block:nth-child(7) { min-height: 1158px; }
+.page-home > app-content-block:nth-child(8) { min-height: 850px; }
+.page-home > app-content-block:nth-child(9) { min-height: 560px; }
+.page-home > app-content-block:nth-child(10) { min-height: 20px; }
+.page-home > app-content-block > .content-row, .page-home > app-content-block > .content-column { max-width: var(--hsm-content-width); margin: 0 auto; }
+.page-home .content-column img { max-height: 330px; object-fit: contain; }
+.page-home > app-content-block:nth-child(2) .content-column { height: 206px; }
+.page-home > app-content-block:nth-child(3), .page-home > app-content-block:nth-child(5), .page-home > app-content-block:nth-child(8), .page-services > app-content-block:nth-child(2), .page-guide > app-content-block { overflow: hidden; }
+.page-home > app-content-block:nth-child(3) { height: 175px; }
+.page-home > app-content-block:nth-child(3) { background: var(--hsm-blue); color: white; }
+.page-home > app-content-block:nth-child(3) .content-column { color: white; }
+.page-home > app-content-block:nth-child(3) a { color: white; }
+.page-home > app-content-block:nth-child(5) { height: 643px; }
+.page-home > app-content-block:nth-child(8) { height: 850px; }
+.page-home > app-content-block:nth-child(6) { background: var(--hsm-surface); }
+.page-home > app-content-block:nth-child(7) { background: white; }
+.page-services > app-content-block:nth-child(2), .page-guide > app-content-block:nth-child(2) { display: block; box-sizing: border-box; }
+.page-services > app-content-block:nth-child(2) > .content-column, .page-guide > app-content-block:nth-child(2) > .content-row { height: 100%; overflow: hidden; }
+.page-services > app-content-block:nth-child(1) { min-height: 488px; }
+.page-services > app-content-block:nth-child(2) { min-height: 606px; }
+.page-services > app-content-block:nth-child(3) { min-height: 2126px; }
+.page-services > app-content-block:nth-child(3) { display: block; height: 2126px; overflow: hidden; }
+.page-services > app-content-block:nth-child(3) > .content-column { height: 100%; overflow: hidden; }
+.page-services > app-content-block:nth-child(2) { height: 606px; }
+.page-guide > app-content-block:nth-child(1) { min-height: 542px; }
+.page-guide > app-content-block:nth-child(2) { min-height: 823px; }
+.page-guide > app-content-block:nth-child(3) { min-height: 584px; }
+.page-guide > app-content-block:nth-child(4) { min-height: 502px; }
+.page-guide > app-content-block:nth-child(2) { height: 823px; }
 @media (max-width: 800px) { .doctor-page .doctor-profile { width: 548px; padding-top: 34px; min-height: 311px; grid-template-columns: 289px 260px; } .profile-summary h1 { font-size: 22px; } .profile-image { padding-left: 52px; } .profile-image img { width: 208px; height: 277px; } .profile-details, .profile-location { padding: 25px 24px; } .patient-portal { height: 1023px; padding: 57px 3%; } .patient-portal iframe { height: 908px; } .patient-portal.results-portal { height: 918px; } .results-portal iframe { height: 803px; } }
+@media (max-width: 800px) { .page-home > app-content-block:nth-child(1) { min-height: 239px; } .page-home > app-content-block:nth-child(2) { height: 205px; } .page-home > app-content-block:nth-child(3) { min-height: 139px; } .page-home > app-content-block:nth-child(4) { min-height: 365px; } .page-home > app-content-block:nth-child(5) { min-height: 687px; } .page-home > app-content-block:nth-child(6) { min-height: 540px; } .page-home > app-content-block:nth-child(7) { min-height: 1427px; } .page-home > app-content-block:nth-child(8) { min-height: 680px; } .page-services > app-content-block:nth-child(1) { min-height: 281px; } .page-services > app-content-block:nth-child(2) { min-height: 665px; } .page-services > app-content-block:nth-child(3) { min-height: 2208px; } .page-guide > app-content-block:nth-child(1) { min-height: 300px; } .page-guide > app-content-block:nth-child(2) { min-height: 565px; } .page-guide > app-content-block:nth-child(3) { min-height: 429px; } .page-guide > app-content-block:nth-child(4) { min-height: 811px; } }
 @media (max-width: 500px) { .doctor-page .doctor-profile { width: auto; display: block; padding: 36px 24px 0; } .profile-summary h1 { font-size: 24px; } .profile-image { padding: 0; } .profile-image img { width: 327px; max-width: 100%; height: 436px; } .patient-portal { height: 1028px; padding: 60px 24px 60px 36px; } .patient-portal iframe { height: 908px; } .patient-portal.results-portal { height: 930px; } .results-portal iframe { height: 810px; } }
+@media (max-width: 500px) { .page-home > app-content-block:nth-child(1) { min-height: 576px; } .page-home > app-content-block:nth-child(2) { height: 149px; } .page-home > app-content-block:nth-child(3) { min-height: 436px; } .page-home > app-content-block:nth-child(4) { min-height: 740px; } .page-home > app-content-block:nth-child(5) { min-height: 1922px; } .page-home > app-content-block:nth-child(6) { min-height: 1199px; } .page-home > app-content-block:nth-child(7) { min-height: 2534px; } .page-home > app-content-block:nth-child(8) { min-height: 1676px; } .page-services > app-content-block:nth-child(1) { min-height: 473px; } .page-services > app-content-block:nth-child(2) { min-height: 1849px; } .page-services > app-content-block:nth-child(3) { min-height: 3949px; } .page-guide > app-content-block:nth-child(1) { min-height: 533px; } .page-guide > app-content-block:nth-child(2) { min-height: 773px; } .page-guide > app-content-block:nth-child(3) { min-height: 877px; } .page-guide > app-content-block:nth-child(4) { min-height: 1434px; } .logo-strip { height: 120px; } }
 @media (max-width: 800px) { .site-header { height: 180px; } .utility { height: 64px; font-size: 12px; } .utility nav { gap: 16px; } .header-main { height: 116px; } .header-main img { width: 263px; } .main-navigation { display: none; } .doctor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } .footer-intro { min-height: 188px; } .footer-intro h2 { font-size: 20px; } .footer-intro p { display: none; } .footer-main { min-height: 203px; grid-template-columns: 1fr repeat(3, 1fr); padding: 20px; gap: 10px; } .footer-main img { display: none; } .footer-main h3 { font-size: 14px; } .footer-main a, .footer-main p { font-size: 11px; margin: 5px 0; } .footer-bottom { min-height: 61px; padding: 18px; } }
 @media (max-width: 500px) { .site-header { height: 137px; } .utility { height: 44px; display: block; padding: 3px 5px; font-size: 11px; text-align: center; } .utility .online { display: none; } .utility nav { display: flex; justify-content: center; gap: 4px 20px; flex-wrap: wrap; } .utility nav a, .utility nav span { white-space: nowrap; } .header-main { height: 93px; } .header-main img { width: 188px; } .header-main .entry { font-size: 18px; } .doctor-grid, .doctor-profile { grid-template-columns: 1fr; } .content-row > app-content-block { flex-basis: 100%; } .footer-intro { min-height: 425px; display: block; padding: 32px 18px; text-align: center; } .footer-intro h2 { font-size: 26px; } .footer-intro .footer-action { display: inline-block; margin-top: 22px; } .footer-main { min-height: 869px; display: block; padding: 30px 15px; } .footer-main > * { margin-bottom: 32px; } .footer-main img { display: block; width: 200px; } .footer-main h3 { font-size: 18px; } .footer-main a, .footer-main p { font-size: 13px; margin: 10px 0; } .footer-bottom { min-height: 142px; } }
