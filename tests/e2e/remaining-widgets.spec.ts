@@ -22,6 +22,8 @@ test('about page displays doctor cards in a bounded grid', async ({ page }) => {
   const gallery = page.locator('.doctor-carousel')
   await expect(gallery.locator('img')).toHaveCount(12)
   expect((await gallery.boundingBox())?.height).toBeLessThan(700)
+  await expect(gallery.locator('img').first()).toHaveAttribute('alt', 'DR. ESPINOZA ALFONSO')
+  await expect(gallery.locator('img').first()).toHaveAttribute('src', /7-espi/)
 })
 
 test('services A–Z directory has fourteen bordered letter groups', async ({ page }) => {
