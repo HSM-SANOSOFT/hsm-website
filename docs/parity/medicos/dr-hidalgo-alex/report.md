@@ -1,7 +1,7 @@
 # DR. HIDALGO ALEX
 
 - URL: /encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/
-- Verdict: **above 10% threshold** (pixelmatch 375: 49.67%, 768: 41.95%, 1440: 32.25%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 56.83%, 768: 38.01%, 1440: 37.2%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-hidalgo-alex.html
 - Content checklist: **25/25** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -54,12 +54,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4842 | 375×2937 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×3042 | 768×2339 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3495 | 1440×2213 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×4842 | 375×3680 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3042 | 768×2351 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3495 | 1440×2572 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **49.67%**, 768 **41.95%**, 1440 **32.25%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **56.83%**, 768 **38.01%**, 1440 **37.2%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

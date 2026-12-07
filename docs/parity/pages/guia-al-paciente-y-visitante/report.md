@@ -1,7 +1,7 @@
 # Guia al paciente y visitante - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/
-- Verdict: **above 10% threshold** (pixelmatch 375: 52.17%, 768: 54.51%, 1440: 48.47%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 61.14%, 768: 49.42%, 1440: 51.44%; threshold 0.1)
 - Capture: /root/import/site/guia-al-paciente-y-visitante.html
 - Content checklist: **14/14** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -43,12 +43,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5202 | 375×5321 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×2738 | 768×3395 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3210 | 1440×3380 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×5202 | 375×6064 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×2738 | 768×3407 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3210 | 1440×3739 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **52.17%**, 768 **54.51%**, 1440 **48.47%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **61.14%**, 768 **49.42%**, 1440 **51.44%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

@@ -1,7 +1,7 @@
 # Autoadmision - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/autoadmision/
-- Verdict: **above 10% threshold** (pixelmatch 375: 44.11%, 768: 22.08%, 1440: 38.19%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 14.52%, 768: 20.43%, 1440: 16.47%; threshold 0.1)
 - Capture: /root/import/site/autoadmision.html
 - Content checklist: **0/0** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -30,12 +30,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×2614 | 375×1908 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×1655 | 768×1697 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×1843 | 1440×1508 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×2614 | 375×2650 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×1655 | 768×1709 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×1843 | 1440×1867 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **44.11%**, 768 **22.08%**, 1440 **38.19%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **14.52%**, 768 **20.43%**, 1440 **16.47%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

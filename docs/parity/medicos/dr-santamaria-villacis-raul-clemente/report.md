@@ -1,7 +1,7 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
-- Verdict: **above 10% threshold** (pixelmatch 375: 36.88%, 768: 26.74%, 1440: 22.63%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 34.06%, 768: 23.69%, 1440: 25.32%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
 - Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -75,12 +75,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 375×5973 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×4911 | 768×5482 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×5656 | 1440×3518 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×7408 | 375×6716 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×4911 | 768×5494 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×5656 | 1440×3878 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **36.88%**, 768 **26.74%**, 1440 **22.63%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **34.06%**, 768 **23.69%**, 1440 **25.32%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

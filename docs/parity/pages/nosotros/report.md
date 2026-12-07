@@ -1,7 +1,7 @@
 # Nosotros - Hospital Santamaria
 
 - URL: /nosotros/
-- Verdict: **above 10% threshold** (pixelmatch 375: 49.76%, 768: 43.14%, 1440: 36.59%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 50.25%, 768: 42.59%, 1440: 36.75%; threshold 0.1)
 - Capture: /root/import/site/nosotros.html
 - Content checklist: **47/47** extracted headings/text blocks appear in rendered main.
 - Images: 37 local referenced images.
@@ -76,12 +76,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5989 | 375×7685 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×4649 | 768×18645 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×6461 | 1440×16523 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×5989 | 375×8427 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×4649 | 768×18657 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×6461 | 1440×16882 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **49.76%**, 768 **43.14%**, 1440 **36.59%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **50.25%**, 768 **42.59%**, 1440 **36.75%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
