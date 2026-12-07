@@ -106,6 +106,9 @@ p { max-width: 75ch; }
 .logo-strip { height: 160px; display: flex; gap: 28px; align-items: center; justify-content: space-between; overflow: hidden; }
 .logo-strip img { max-height: 120px; max-width: 165px; object-fit: contain; }
 .page-home { max-width: none; padding: 0; }
+.page-services { max-width: none; padding: 0; }
+.page-services > app-content-block:nth-child(1) { display: block; height: 488px; overflow: hidden; }
+.page-services > app-content-block:nth-child(1) > .content-row { max-width: var(--hsm-content-width); margin: 0 auto; height: 100%; overflow: hidden; }
 .page-home > app-content-block { display: block; }
 .page-home > app-content-block:nth-child(1) { min-height: 448px; }
 .page-home > app-content-block:nth-child(2) { height: 206px; overflow: hidden; }

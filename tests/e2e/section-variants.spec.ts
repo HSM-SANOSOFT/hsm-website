@@ -16,3 +16,10 @@ for (const [path, expectedSections, heights] of [
     }
   })
 }
+
+test('services sections begin where the reference begins at 1440', async ({ page }) => {
+  await page.setViewportSize({ width: 1440, height: 900 })
+  await page.goto('/servicios/')
+  const sections = await page.locator('.page-services > app-content-block').evaluateAll(nodes => nodes.map(n => Math.round(n.getBoundingClientRect().y + scrollY)))
+  for (const [index, y] of [173, 661, 1267].entries()) expect(Math.abs(sections[index] - y), `services section ${index}`).toBeLessThan(20)
+})
