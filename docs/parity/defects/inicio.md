@@ -4,13 +4,13 @@ Compared `pages/inicio/compare-1440.png`, `new-375.png` and `/root/import/screen
 
 | Section | Defect class | Observation |
 | --- | --- | --- |
-| Shared header | wrong image, wrong layout, missing element | Logo artwork clips above its row; navigation differs, Ingresa button and mobile menu are missing. |
-| Hero | duplicate, wrong layout, style, missing element | H1 appears again merged with the smaller bariatric subtitle; CTA controls are plain text/incorrect buttons; vertical social rail is missing. |
+| Shared header | wrong layout, style | Logo crop, mobile menu and Ingresa were corrected; desktop nav spacing/text still differs. |
+| Hero | wrong layout, style | Duplicate H1 removed and social rail/buttons restored; title width/type and vertical whitespace still differ. |
 | Insurer logos | wrong size/scale | Logo strip uses wrong carousel spacing and oversized logos. |
-| Blue quick-access band | missing element, wrong layout | Three labels render, but each source action button is missing; mobile band is too tall and empty. |
-| Four service tiles | overlap, wrong image, wrong layout | Image/caption layers overlap; grid ordering and image selection differ; no dark-overlay tile and visible Más información action. |
-| Excellence centers | missing element, wrong size/scale, wrong layout | Eight specialty icon cards are absent; ISO and AIMIS badges are oversized and title is not centered between them. |
-| Doctors | wrong size/scale, missing element | Photo collage is tiny instead of a large left column; three counters do not match source layout. |
-| Video/stories | overlap, wrong layout | Video/story cards overlap one another and the narrative text. |
-| Why choose us / news | missing element, wrong layout | Icon cards and news story image cards absent or rendered as unframed text. |
+| Blue quick-access band | wrong layout, style | Three action buttons restored; band alignment and mobile spacing still differ. |
+| Four service tiles | wrong layout, style | Overlap and wrong image order corrected; source tile proportions, overlays and caption positions still differ. |
+| Excellence centers | wrong size/scale, style | Eight specialty cards and extracted icons restored; badge/icon/card proportions remain off. |
+| Doctors | wrong size/scale | Photo collage and three counters restored; source collage and typography remain different. |
+| Video/stories | wrong layout, style | Separate four story cards no longer overlap; image scale and narrative placement still differ. |
+| Why choose us / news | wrong layout, style | Illustrated cards restored, but layout and text scaling remain off. |
 | Shared footer | wrong layout, missing element | Logo, navigation columns and bottom social links differ. |
