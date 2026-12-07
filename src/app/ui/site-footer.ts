@@ -2,6 +2,13 @@ import { Component } from '@angular/core'
 
 @Component({
   selector: 'app-site-footer',
-  template: `<footer class="site-footer"><div><h2>Hospital Santamaria</h2><p>Lorenzo de Garaycoa 3209, Guayaquil, EC</p><p>098 089 2296 · 04 2404650</p></div><nav aria-label="Enlaces del pie"><h2>Atención al Paciente</h2><a href="/contactanos/">Contáctanos</a><a href="/guia-al-paciente-y-visitante/">Guía al paciente y visitante</a></nav><nav aria-label="Políticas"><h2>Políticas</h2><a href="/lopd-2/">Protección de datos</a><a href="/cookies/">Cookies</a></nav></footer>`,
+  template: `<footer class="site-footer">
+    <div class="footer-intro"><h2>Siempre estamos aquí para ayudar. Contáctanos hoy mismo.</h2><p>Comunícate con nosotros para conocer nuestros servicios.</p><a class="footer-action" href="/contactanos/">Contáctanos</a></div>
+    <div class="footer-main"><div class="footer-contact"><img src="/media/2024/07/2.-Logo-HSM-2025.webp" alt="Hospital Santamaria" /><h3>Contáctanos</h3><p>098 089 2296 · 04 2404650</p><h3>Ubicación</h3><p>Lorenzo de Garaycoa 3209, Guayaquil, EC</p></div>
+      <nav aria-label="Sobre Nosotros"><h3>Sobre Nosotros</h3><a href="/nosotros/">Nosotros</a><a href="/nosotros/mision-vision-valores/">Misión, visión y valores</a><a href="/nosotros/investigacion-y-docencia/">Investigación y Docencia</a></nav>
+      <nav aria-label="Atención al Paciente"><h3>Atención al Paciente</h3><a href="/guia-al-paciente-y-visitante/">Guía al paciente</a><a href="/encuentra-a-un-medico/">Encuentra un médico</a><a href="/contactanos/">Contáctanos</a></nav>
+      <nav aria-label="Información"><h3>Carreras</h3><a href="/noticia/">Noticias</a><h3>Políticas</h3><a href="/lopd-2/">Protección de datos</a><a href="/cookies/">Cookies</a></nav>
+    </div><div class="footer-bottom">© Hospital Santamaria. Todos los derechos reservados.</div>
+  </footer>`,
 })
 export class SiteFooter {}
