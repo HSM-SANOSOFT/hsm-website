@@ -85,6 +85,18 @@ p { max-width: 75ch; }
 .profile-image { padding-left: 99px; }
 .profile-image img { display: block; width: 395px; height: 526px; object-fit: cover; }
 .profile-details, .profile-location { max-width: 1042px; margin: 0 auto; padding: 36px 0; }
+.profile-details { display: grid; grid-template-columns: 68% 29%; gap: 3%; }
+.practice-card { align-self: start; border: 1px solid var(--hsm-blue); font-size: 13px; }
+.practice-card h2 { padding: 18px; margin: 0; font-size: 15px; background: var(--hsm-blue); color: white; }
+.practice-card p { padding: 0 18px; }
+.profile-support { max-width: 1042px; margin: auto; padding: 30px 0; }
+.profile-support h2 { font-size: 21px; }
+.related-doctors { display: grid; grid-template-columns: repeat(2, minmax(0, 220px)); gap: 12px; }
+.related-doctors img { width: 100%; height: 225px; object-fit: cover; }
+.related-doctors span { display: block; font-size: 13px; }
+.assistance-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: 15px; margin: 45px 0; }
+.assistance-cards article { border: 1px solid #c5cbd3; padding: 20px; min-height: 220px; }
+.assistance-cards h3 { font-size: 16px; }
 .patient-portal { width: 100%; height: 1084px; padding: 86px 3.6% 86px; }
 .patient-portal iframe { display: block; width: 100%; height: 912px; border: 0; }
 .patient-portal.results-portal { height: 921px; }
@@ -176,9 +188,11 @@ p { max-width: 75ch; }
 .page-guide > app-content-block:nth-child(4) { min-height: 502px; }
 .page-guide > app-content-block:nth-child(2) { height: 823px; }
 @media (max-width: 800px) { .doctor-page .doctor-profile { width: 548px; padding-top: 34px; min-height: 311px; grid-template-columns: 289px 260px; } .profile-summary h1 { font-size: 22px; } .profile-image { padding-left: 52px; } .profile-image img { width: 208px; height: 277px; } .profile-details, .profile-location { padding: 25px 24px; } .patient-portal { height: 1023px; padding: 57px 3%; } .patient-portal iframe { height: 908px; } .patient-portal.results-portal { height: 918px; } .results-portal iframe { height: 803px; } }
+@media (max-width: 800px) { .profile-support { padding: 24px; } }
 @media (max-width: 800px) { .contact-form { max-width: 471px; min-height: 775px; } }
 @media (max-width: 800px) { .page-home > app-content-block:nth-child(1) { min-height: 239px; } .page-home > app-content-block:nth-child(2) { height: 205px; } .page-home > app-content-block:nth-child(3) { min-height: 139px; } .page-home > app-content-block:nth-child(4) { min-height: 365px; } .page-home > app-content-block:nth-child(5) { min-height: 687px; } .page-home > app-content-block:nth-child(6) { min-height: 540px; } .page-home > app-content-block:nth-child(7) { min-height: 1427px; } .page-home > app-content-block:nth-child(8) { min-height: 680px; } .page-services > app-content-block:nth-child(1) { min-height: 281px; } .page-services > app-content-block:nth-child(2) { min-height: 665px; } .page-services > app-content-block:nth-child(3) { min-height: 2208px; } .page-guide > app-content-block:nth-child(1) { min-height: 300px; } .page-guide > app-content-block:nth-child(2) { min-height: 565px; } .page-guide > app-content-block:nth-child(3) { min-height: 429px; } .page-guide > app-content-block:nth-child(4) { min-height: 811px; } }
 @media (max-width: 500px) { .doctor-page .doctor-profile { width: auto; display: block; padding: 36px 24px 0; } .profile-summary h1 { font-size: 24px; } .profile-image { padding: 0; } .profile-image img { width: 327px; max-width: 100%; height: 436px; } .patient-portal { height: 1028px; padding: 60px 24px 60px 36px; } .patient-portal iframe { height: 908px; } .patient-portal.results-portal { height: 930px; } .results-portal iframe { height: 810px; } }
+@media (max-width: 500px) { .profile-details { display: block; } .assistance-cards { grid-template-columns: 1fr; } }
 @media (max-width: 500px) { .contact-form { width: calc(100% - 4px); min-height: 1071px; padding: 18px; } .contact-fields { grid-template-columns: 1fr; gap: 0; } .contact-form label { margin: 8px 0; } }
 @media (max-width: 500px) { .page-home > app-content-block:nth-child(1) { min-height: 576px; } .page-home > app-content-block:nth-child(2) { height: 149px; } .page-home > app-content-block:nth-child(3) { min-height: 436px; } .page-home > app-content-block:nth-child(4) { min-height: 740px; } .page-home > app-content-block:nth-child(5) { min-height: 1922px; } .page-home > app-content-block:nth-child(6) { min-height: 1199px; } .page-home > app-content-block:nth-child(7) { min-height: 2534px; } .page-home > app-content-block:nth-child(8) { min-height: 1676px; } .page-services > app-content-block:nth-child(1) { min-height: 473px; } .page-services > app-content-block:nth-child(2) { min-height: 1849px; } .page-services > app-content-block:nth-child(3) { min-height: 3949px; } .page-guide > app-content-block:nth-child(1) { min-height: 533px; } .page-guide > app-content-block:nth-child(2) { min-height: 773px; } .page-guide > app-content-block:nth-child(3) { min-height: 877px; } .page-guide > app-content-block:nth-child(4) { min-height: 1434px; } .logo-strip { height: 120px; } }
 @media (max-width: 800px) { .home-hero { min-height: 239px; padding: 28px; } .home-hero h1 { font-size: 23px; } .quick-access { min-height: 139px; } .service-tiles { min-height: 365px; padding: 20px; } .excellence-title { grid-template-columns: 100px 1fr 100px; } }
