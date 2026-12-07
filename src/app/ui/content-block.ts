@@ -4,10 +4,12 @@ import { SiteCta } from './site-cta'
 import type { ContentBlock as Block } from '../domain/page'
 import { PatientFrameUrl } from './patient-frame-url'
 import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcellence } from './home-sections'
+import { ContactForm } from './contact-form'
+import { Router } from '@angular/router'
 
 @Component({
   selector: 'app-content-block',
-  imports: [SiteAccordion, SiteCta, HomeHero, QuickAccess, ServiceTiles, Excellence],
+  imports: [SiteAccordion, SiteCta, HomeHero, QuickAccess, ServiceTiles, Excellence, ContactForm],
   template: `
     @if (variant() === 'hero') { <app-home-hero heading="Liderando la Atención Médica con Tecnología de Punta en Guayaquil" subtitle="Centro de Excelencia en Cirugía Bariátrica" /> }
     @else if (variant() === 'quick') { <app-quick-access [items]="quickAccess" /> }
@@ -27,6 +29,8 @@ import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcelle
       <div class="doctor-carousel">@for (image of block().images ?? []; track image.src) { <a [href]="block().links?.[$index * 2]?.href || '/encuentra-a-un-medico/'"><img [src]="image.src" [alt]="image.alt" loading="lazy" /></a> }</div>
     } @else if (block().type === 'bdt-video-gallery') {
       <div class="video-gallery"><div class="video-placeholder" aria-label="Galería de videos"></div><nav aria-label="Videos de cirugía bariátrica">@for (link of (block().links ?? []).slice(0, 3); track link.href) { <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.text.trim() || 'Ver video' }}</a> }</nav></div>
+    } @else if (block().type === 'metform' && isContactForm()) {
+      <app-contact-form />
     } @else if (block().type === 'jkit_icon_box' || block().type === 'icon-box') {
       <a class="specialty-card" [href]="block().links?.[0]?.href || '/contactanos/'"><strong>{{ block().text?.split('\n')?.[0] }}</strong><small>{{ block().text?.split('\n')?.slice(1)?.join(' ') }}</small></a>
     } @else if (block().type === 'jkit_client_logo') {
@@ -49,6 +53,7 @@ import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcelle
 export class ContentBlock {
   readonly variant = input('')
   readonly patientFrame = inject(PatientFrameUrl)
+  private readonly currentPath = inject(Router).url
   readonly block = input.required<Block>()
   readonly quickAccess = [
     { title: 'Citas', action: 'Saca una cita', href: '/contactanos/' },
@@ -58,6 +63,7 @@ export class ContentBlock {
   tiles = (block: Block) => homeTiles([{}, {}, {}, block] as Block[])
   excellence = (block: Block) => homeExcellence([{}, {}, {}, {}, block] as Block[])
   isHeading() { return /heading|title/.test(this.block().type) }
+  isContactForm() { return this.currentPath.startsWith('/contactanos') }
   safeHeight() { return /^\d+(?:\.\d+)?(?:px|em|vh)$/.test(this.block().minHeight ?? '') ? this.block().minHeight : null }
   safeSpacing(value?: string) { return /^\d+(?:\.\d+)?(?:px|em)$/.test(value ?? '') ? value : null }
 }

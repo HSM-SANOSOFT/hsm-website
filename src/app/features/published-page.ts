@@ -17,11 +17,10 @@ import { ContentBlock } from '../ui/content-block'
 import { PatientFrameUrl } from '../ui/patient-frame-url'
 import { DoctorProfile } from '../ui/doctor-profile'
 import { PatientPortal } from '../ui/patient-portal'
-import { ContactForm } from '../ui/contact-form'
 
 @Component({
   selector: 'app-published-page',
-  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal, ContactForm],
+  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal],
   template: `
     <app-site-header />
     <main>
@@ -36,7 +35,6 @@ import { ContactForm } from '../ui/contact-form'
           @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" [variant]="record.path === '/' ? homeVariant($index) : ''" /> }</div> }
           @else { @for (section of record.sections; track $index) { <app-site-section [heading]="section.heading || ''" [text]="section.text || ''" /> } }
           @if (record.iframe && !hasEmbeddedFrame(record)) { <iframe class="patient-frame" [src]="patientFrame.trust(record.iframe)" title="Aplicación de pacientes" loading="lazy"></iframe> }
-          @if (record.path === '/contactanos/') { <app-contact-form /> }
         }
         }
       } @else if (doctor(); as profile) {
