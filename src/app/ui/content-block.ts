@@ -25,6 +25,8 @@ import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcelle
       <div class="partner-grid">@for (image of block().images ?? []; track image.src) { <div><img [src]="image.src" [alt]="image.alt" loading="lazy" /></div> }</div>
     } @else if (block().type === 'jkit_product_carousel') {
       <div class="doctor-carousel">@for (image of block().images ?? []; track image.src) { <a [href]="block().links?.[$index * 2]?.href || '/encuentra-a-un-medico/'"><img [src]="image.src" [alt]="image.alt" loading="lazy" /></a> }</div>
+    } @else if (block().type === 'bdt-video-gallery') {
+      <div class="video-gallery"><div class="video-placeholder" aria-label="Galería de videos"></div><nav aria-label="Videos de cirugía bariátrica">@for (link of (block().links ?? []).slice(0, 3); track link.href) { <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.text.trim() || 'Ver video' }}</a> }</nav></div>
     } @else if (block().type === 'jkit_icon_box' || block().type === 'icon-box') {
       <a class="specialty-card" [href]="block().links?.[0]?.href || '/contactanos/'"><strong>{{ block().text?.split('\n')?.[0] }}</strong><small>{{ block().text?.split('\n')?.slice(1)?.join(' ') }}</small></a>
     } @else if (block().type === 'jkit_client_logo') {

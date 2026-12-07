@@ -141,6 +141,12 @@ p { max-width: 75ch; }
 .partner-grid img { display: block; max-width: 100%; max-height: 125px; object-fit: contain; }
 .doctor-carousel { display: grid; grid-template-columns: repeat(6, minmax(0, 1fr)); gap: 12px; overflow: hidden; max-height: 550px; }
 .doctor-carousel img { display: block; width: 100%; height: 245px; object-fit: cover; }
+.video-gallery { display: grid; grid-template-columns: 3fr 1fr; width: 100%; min-height: 370px; background: #111; }
+.video-placeholder { min-height: 370px; }
+.video-gallery nav { display: grid; align-content: start; gap: 4px; }
+.video-gallery a { display: block; min-height: 70px; background: #2387ea; color: white; padding: 12px; overflow: hidden; }
+.bariatric-calculator { float: right; width: min(30%, 390px); margin: 850px 3% 0 20px; position: relative; background: var(--hsm-blue); color: white; }
+.bariatric-calculator .bmi { padding: 25px; }
 .page-services .specialty-card { min-height: 98px; }
 @media (max-width: 800px) { .partner-grid { grid-template-columns: repeat(3, 1fr); } .doctor-carousel { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 500px) { .partner-grid { grid-template-columns: 1fr; } .partner-grid > div { height: 190px; } .doctor-carousel { grid-template-columns: repeat(2, 1fr); } }
