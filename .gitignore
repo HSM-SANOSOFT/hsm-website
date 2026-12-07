@@ -1,6 +1,9 @@
 node_modules/
 .nuxt/
 .output/
+dist/
+root/
+.angular/
 .data/
 .superpowers/
 test-results/

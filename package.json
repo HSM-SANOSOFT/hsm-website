@@ -1,28 +1,48 @@
 {
   "name": "hsm-website",
+  "version": "0.0.0",
   "private": true,
   "type": "module",
+  "packageManager": "pnpm@12.18.0",
   "scripts": {
-    "dev": "nuxt dev",
-    "build": "nuxt build",
-    "postinstall": "nuxt prepare",
-    "typecheck": "nuxt typecheck",
+    "ng": "ng",
+    "dev": "ng serve --host 0.0.0.0 --port 4200",
+    "build": "ng build",
+    "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "lint": "eslint .",
     "test": "vitest run",
-    "test:e2e": "playwright test"
+    "test:e2e": "playwright test",
+    "serve:ssr": "node dist/hsm-website/server/server.mjs"
   },
   "dependencies": {
-    "@nuxt/content": "2.13.4",
-    "nuxt": "3.21.11"
+    "@angular/animations": "22.1.0",
+    "@angular/cdk": "22.1.8",
+    "@angular/common": "22.1.0",
+    "@angular/compiler": "22.1.0",
+    "@angular/core": "22.1.0",
+    "@angular/forms": "22.1.0",
+    "@angular/material": "22.1.8",
+    "@angular/platform-browser": "22.1.0",
+    "@angular/platform-server": "22.1.0",
+    "@angular/router": "22.1.0",
+    "@angular/ssr": "22.1.0",
+    "express": "5.1.0",
+    "rxjs": "7.8.2",
+    "tslib": "2.8.1",
+    "zod": "4.6.7"
   },
   "devDependencies": {
-    "@nuxt/eslint": "^1.15.2",
-    "@playwright/test": "^1.65.2",
-    "@types/node": "^22.15.0",
-    "pixelmatch": "^7.2.0",
+    "@angular/build": "22.1.0",
+    "@angular/cli": "22.1.0",
+    "@angular/compiler-cli": "22.1.0",
+    "@playwright/test": "1.58.2",
+    "@types/express": "5.0.1",
+    "@types/node": "22.15.0",
+    "eslint": "9.39.1",
+    "jsdom": "28.0.0",
+    "pixelmatch": "7.1.0",
     "sharp": "0.35.6",
-    "typescript": "^5.9.3",
-    "vitest": "^3.2.4",
-    "vue-tsc": "^3.3.14"
+    "typescript": "6.0.3",
+    "vitest": "4.0.8"
   }
 }

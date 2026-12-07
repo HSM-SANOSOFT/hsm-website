@@ -1,1 +1,1 @@
-{"scripts":{"web":{"type":"service","command":"pnpm dev --port 3000 --host 0.0.0.0","port":3000}}}
+{"scripts":{"web":{"type":"service","command":"pnpm ng serve --host 0.0.0.0 --port 4200","port":4200}}}
