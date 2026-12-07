@@ -37,3 +37,11 @@ test('home specialists collage and story cards remain in separate columns', asyn
   const boxes = await cards.evaluateAll(elements => elements.map(element => element.getBoundingClientRect().toJSON()))
   expect(boxes[1].x).toBeGreaterThan(boxes[0].x + boxes[0].width - 1)
 })
+
+test('home rationale and news show illustrated cards rather than plain text', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('.page-home > app-content-block').nth(7).locator('.reason-card')).toHaveCount(4)
+  const news = page.locator('.page-home > app-content-block').nth(8).locator('.news-card')
+  await expect(news).toHaveCount(4)
+  await expect(news.first().locator('img')).toHaveAttribute('src', /Portada-paginas-web-noticia/)
+})

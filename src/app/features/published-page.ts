@@ -47,7 +47,7 @@ import { ContactForm } from '../ui/contact-form'
   `,
 })
 export class PublishedPage {
-  homeVariant(index: number) { return ({ 0: 'hero', 2: 'quick', 3: 'services', 4: 'excellence', 5: 'doctors', 6: 'stories' } as Record<number, string>)[index] ?? '' }
+  homeVariant(index: number) { return ({ 0: 'hero', 2: 'quick', 3: 'services', 4: 'excellence', 5: 'doctors', 6: 'stories', 7: 'reasons', 8: 'news' } as Record<number, string>)[index] ?? '' }
   private readonly repository = inject(CONTENT_REPOSITORY)
   private readonly router = inject(Router)
   private readonly title = inject(Title)
