@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **above 10% threshold** (pixelmatch 375: 46.88%, 768: 28.94%, 1440: 22.05%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 46.34%, 768: 14.03%, 1440: 26.08%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -51,10 +51,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4432 | 375×5781 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×3096 | 768×3274 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3414 | 1440×3336 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×4432 | 375×5610 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3096 | 768×3102 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3414 | 1440×3133 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **46.88%**, 768 **28.94%**, 1440 **22.05%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **46.34%**, 768 **14.03%**, 1440 **26.08%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **44.62%**, 768 **28.37%**, 1440 **21.69%**. Raw unmasked scores remain above.
+- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **43.93%**, 768 **13.43%**, 1440 **25.72%**. Raw unmasked scores remain above.

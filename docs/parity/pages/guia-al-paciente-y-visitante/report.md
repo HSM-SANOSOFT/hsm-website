@@ -1,7 +1,7 @@
 # Guia al paciente y visitante - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/
-- Verdict: **above 10% threshold** (pixelmatch 375: 42.93%, 768: 51.91%, 1440: 41.02%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 30.68%, 768: 48.79%, 1440: 28.12%; threshold 0.1)
 - Capture: /root/import/site/guia-al-paciente-y-visitante.html
 - Content checklist: **14/14** extracted headings/text blocks appear in rendered main.
 - Images: 7 local referenced images.
@@ -43,8 +43,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5202 | 375×5230 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×2738 | 768×3325 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3210 | 1440×3358 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×5202 | 375×5193 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×2738 | 768×3302 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3210 | 1440×3293 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **42.93%**, 768 **51.91%**, 1440 **41.02%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **30.68%**, 768 **48.79%**, 1440 **28.12%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

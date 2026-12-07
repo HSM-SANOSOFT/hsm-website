@@ -1,7 +1,7 @@
 # Nosotros - Hospital Santamaria
 
 - URL: /nosotros/
-- Verdict: **above 10% threshold** (pixelmatch 375: 49.64%, 768: 41.38%, 1440: 51.24%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 50.45%, 768: 45.09%, 1440: 46%; threshold 0.1)
 - Capture: /root/import/site/nosotros.html
 - Content checklist: **47/47** extracted headings/text blocks appear in rendered main.
 - Images: 37 local referenced images.
@@ -76,8 +76,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×5989 | 375×8630 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×4649 | 768×6316 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×6461 | 1440×6994 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×5989 | 375×8458 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×4649 | 768×6144 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×6461 | 1440×6791 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **49.64%**, 768 **41.38%**, 1440 **51.24%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **50.45%**, 768 **45.09%**, 1440 **46%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

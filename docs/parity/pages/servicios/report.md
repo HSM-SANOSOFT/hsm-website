@@ -1,7 +1,7 @@
 # Servicios - Hospital Santamaria
 
 - URL: /servicios/
-- Verdict: **above 10% threshold** (pixelmatch 375: 23.01%, 768: 26.9%, 1440: 27.83%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 17.1%, 768: 23.45%, 1440: 14.41%; threshold 0.1)
 - Capture: /root/import/site/servicios.html
 - Content checklist: **57/57** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images.
@@ -86,8 +86,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7857 | 375×8334 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×3786 | 768×4188 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3979 | 1440×4297 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×7857 | 375×8121 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3786 | 768×4017 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3979 | 1440×4095 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **23.01%**, 768 **26.9%**, 1440 **27.83%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **17.1%**, 768 **23.45%**, 1440 **14.41%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
