@@ -23,3 +23,11 @@ test('about page displays doctor cards in a bounded grid', async ({ page }) => {
   await expect(gallery.locator('img')).toHaveCount(12)
   expect((await gallery.boundingBox())?.height).toBeLessThan(700)
 })
+
+test('services A–Z directory has fourteen bordered letter groups', async ({ page }) => {
+  await page.goto('/servicios/')
+  const groups = page.locator('.service-letters .letter-card')
+  await expect(groups).toHaveCount(14)
+  await expect(groups.first().getByRole('heading', { name: 'A' })).toBeVisible()
+  await expect(groups.first().getByRole('link', { name: 'Anestesiología' })).toBeVisible()
+})

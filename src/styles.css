@@ -148,6 +148,15 @@ p { max-width: 75ch; }
 .bariatric-calculator { float: right; width: min(30%, 390px); margin: 850px 3% 0 20px; position: relative; background: var(--hsm-blue); color: white; }
 .bariatric-calculator .bmi { padding: 25px; }
 .page-services .specialty-card { min-height: 98px; }
+.service-directory { max-width: var(--hsm-content-width); margin: auto; padding: 50px 25px; }
+.service-directory h2 { font-size: 24px; color: var(--hsm-blue); }
+.service-alphabet { display: flex; flex-wrap: wrap; gap: 22px; margin: 24px 0; }
+.service-letters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+.letter-card { border: 1px solid #8fa9c4; min-height: 275px; padding: 18px; }
+.letter-card h3 { display: inline-block; min-width: 30px; padding: 5px; background: var(--hsm-blue); color: white; font-size: 16px; }
+.letter-card a { display: block; border-bottom: 1px solid #d9e1e9; padding: 10px 0; text-decoration: none; font-size: 14px; }
+@media (max-width: 800px) { .service-letters { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 500px) { .service-letters { grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .partner-grid { grid-template-columns: repeat(3, 1fr); } .doctor-carousel { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 500px) { .partner-grid { grid-template-columns: 1fr; } .partner-grid > div { height: 190px; } .doctor-carousel { grid-template-columns: repeat(2, 1fr); } }
 @media (max-width: 800px) { .directory-layout { display: block; } }
