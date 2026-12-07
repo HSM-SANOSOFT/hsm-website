@@ -25,7 +25,7 @@ import { PatientPortal } from '../ui/patient-portal'
     <app-site-header />
     <main>
       @if (page(); as record) {
-        @if (isPortal(record)) { <app-patient-portal [src]="record.iframe!" /> }
+        @if (isPortal(record)) { <app-patient-portal [src]="record.iframe!" [results]="record.path.endsWith('/resultados/')" /> }
         @else {
         @if (record.path !== '/') { <app-site-hero [title]="record.sections[0]?.heading || record.title.split(' - ')[0]" /> }
         @if (record.path === '/encuentra-a-un-medico/') {
