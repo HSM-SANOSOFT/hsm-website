@@ -1,8 +1,8 @@
 [
   {
-    "375": 41.51,
-    "768": 32,
-    "1440": 30,
+    "375": 54.93,
+    "768": 40.29,
+    "1440": 42.55,
     "slug": "inicio",
     "verdict": "above 10% threshold"
   },
@@ -14,9 +14,9 @@
     "verdict": "above 10% threshold"
   },
   {
-    "375": 35.72,
-    "768": 25.89,
-    "1440": 29.39,
+    "375": 28.93,
+    "768": 29.21,
+    "1440": 30.3,
     "slug": "servicios",
     "verdict": "above 10% threshold"
   },
@@ -68,9 +68,9 @@
     "verdict": "above 10% threshold"
   },
   {
-    "375": 61.14,
-    "768": 49.42,
-    "1440": 51.44,
+    "375": 51.71,
+    "768": 49.91,
+    "1440": 49.1,
     "slug": "guia-al-paciente-y-visitante",
     "verdict": "above 10% threshold"
   },

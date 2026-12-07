@@ -1,7 +1,7 @@
 # Servicios - Hospital Santamaria
 
 - URL: /servicios/
-- Verdict: **above 10% threshold** (pixelmatch 375: 35.72%, 768: 25.89%, 1440: 29.39%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 28.93%, 768: 29.21%, 1440: 30.3%; threshold 0.1)
 - Capture: /root/import/site/servicios.html
 - Content checklist: **57/57** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images.
@@ -86,13 +86,11 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7857 | 375×9610 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×3786 | 768×5995 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3979 | 1440×5067 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×7857 | 375×8334 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3786 | 768×4188 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3979 | 1440×4297 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **35.72%**, 768 **25.89%**, 1440 **29.39%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **28.93%**, 768 **29.21%**, 1440 **30.3%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
 
