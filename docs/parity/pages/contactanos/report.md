@@ -62,3 +62,7 @@
 - **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **25.8%**, 768 **22.9%**, 1440 **31.88%**.
 
 - **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+
+- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **25.8%**, 768 **22.9%**, 1440 **31.88%**.
+
+- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

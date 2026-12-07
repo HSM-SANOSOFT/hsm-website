@@ -19,6 +19,11 @@ const angularApp = new AngularNodeAppEngine({
   allowedHosts: ['localhost', '127.0.0.1', '*.agents-paseo.internal.rsantamaria.xyz'],
 });
 
+// Contact submission intentionally has no data transport, logging or storage.
+app.post('/api/contact', (_req, res) => {
+  res.status(503).json({ status: 'unavailable' });
+});
+
 /**
  * Example Express Rest API endpoints can be defined here.
  * Uncomment and define endpoints as necessary.
