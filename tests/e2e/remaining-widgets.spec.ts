@@ -10,7 +10,11 @@ test('insurance partner grid displays all 21 logos as bounded cells', async ({ p
 
 test('services page displays eight specialty cards instead of plain text', async ({ page }) => {
   await page.goto('/servicios/')
-  await expect(page.locator('.page-services > app-content-block').nth(1).locator('.specialty-card')).toHaveCount(8)
+  const cards = page.locator('.page-services > app-content-block').nth(1).locator('.specialty-card')
+  await expect(cards).toHaveCount(8)
+  const bounds = await cards.evaluateAll(nodes => nodes.map(n => n.getBoundingClientRect().toJSON()))
+  expect(new Set(bounds.map(box => Math.round(box.y))).size).toBe(2)
+  expect(new Set(bounds.map(box => Math.round(box.x))).size).toBe(4)
 })
 
 test('about page displays doctor cards in a bounded grid', async ({ page }) => {
