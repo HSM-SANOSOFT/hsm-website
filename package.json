@@ -7,10 +7,11 @@
   "scripts": {
     "ng": "ng",
     "dev": "ng serve --host 0.0.0.0 --port 4200",
-    "build": "ng build",
+    "build": "pnpm content:generate && ng build",
+    "content:generate": "node scripts/generate-content-manifest.mjs",
     "typecheck": "tsc --noEmit -p tsconfig.app.json",
     "lint": "eslint .",
-    "test": "vitest run",
+    "test": "vitest run --exclude root/**",
     "test:e2e": "playwright test",
     "serve:ssr": "node dist/hsm-website/server/server.mjs"
   },
@@ -35,6 +36,7 @@
     "@angular/build": "22.1.0",
     "@angular/cli": "22.1.0",
     "@angular/compiler-cli": "22.1.0",
+    "@eslint/js": "9.39.1",
     "@playwright/test": "1.58.2",
     "@types/express": "5.0.1",
     "@types/node": "22.15.0",
@@ -43,6 +45,7 @@
     "pixelmatch": "7.1.0",
     "sharp": "0.35.6",
     "typescript": "6.0.3",
+    "typescript-eslint": "8.56.1",
     "vitest": "4.0.8"
   }
 }
