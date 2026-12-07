@@ -19,6 +19,12 @@ import { HomeHero, QuickAccess, ServiceTiles, Excellence, homeTiles, homeExcelle
       <div [class]="block().type === 'row' ? 'content-row' : 'content-column'" [style.background-image]="block().background ? 'url(' + block().background + ')' : null" [style.min-height]="safeHeight()" [style.padding-top]="safeSpacing(block().paddingTop)" [style.padding-bottom]="safeSpacing(block().paddingBottom)">
         @for (child of block().children ?? []; track $index) { <app-content-block [block]="child" /> }
       </div>
+    } @else if (block().type === 'bdt-logo-grid') {
+      <div class="partner-grid">@for (image of block().images ?? []; track image.src) { <div><img [src]="image.src" [alt]="image.alt" loading="lazy" /></div> }</div>
+    } @else if (block().type === 'jkit_product_carousel') {
+      <div class="doctor-carousel">@for (image of block().images ?? []; track image.src) { <a [href]="block().links?.[$index * 2]?.href || '/encuentra-a-un-medico/'"><img [src]="image.src" [alt]="image.alt" loading="lazy" /></a> }</div>
+    } @else if (block().type === 'jkit_icon_box' || block().type === 'icon-box') {
+      <a class="specialty-card" [href]="block().links?.[0]?.href || '/contactanos/'"><strong>{{ block().text?.split('\n')?.[0] }}</strong><small>{{ block().text?.split('\n')?.slice(1)?.join(' ') }}</small></a>
     } @else if (block().type === 'jkit_client_logo') {
       <div class="logo-strip">@for (image of (block().images ?? []).slice(0, 7); track image.src) { <img [src]="image.src" [alt]="image.alt" loading="lazy" /> }</div>
     } @else if (block().items?.length) {
