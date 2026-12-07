@@ -1,7 +1,7 @@
 # Cirugia Bariatrica - Hospital Santamaria
 
 - URL: /servicios/cirugia-bariatrica/
-- Verdict: **above 10% threshold** (pixelmatch 375: 29.29%, 768: 19.14%, 1440: 23.89%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 29.8%, 768: 24.13%, 1440: 23.24%; threshold 0.1)
 - Capture: /root/import/site/cirugia-bariatrica.html
 - Content checklist: **55/55** extracted headings/text blocks appear in rendered main.
 - Images: 6 local referenced images.
@@ -84,13 +84,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10831 | 377×10272 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×6930 | 768×8091 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×7117 | 1440×8353 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×10831 | 432×14058 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×6930 | 768×8014 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×7117 | 1440×8498 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **29.29%**, 768 **19.14%**, 1440 **23.89%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-
-
-
-
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **29.8%**, 768 **24.13%**, 1440 **23.24%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
