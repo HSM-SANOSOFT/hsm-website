@@ -1,7 +1,7 @@
 # Inicio - Hospital Santamaria
 
 - URL: /
-- Verdict: **above 10% threshold** (pixelmatch 375: 54.93%, 768: 40.29%, 1440: 42.55%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 37.72%, 768: 41.97%, 1440: 25.26%; threshold 0.1)
 - Capture: /root/import/site/inicio.html
 - Content checklist: **39/39** extracted headings/text blocks appear in rendered main.
 - Images: 42 local referenced images.
@@ -68,9 +68,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10710 | 375×12458 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 862×4914 | 768×7516 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×6431 | 1440×6902 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×10710 | 375×11420 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 862×4914 | 768×6149 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×6431 | 1440×6456 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **54.93%**, 768 **40.29%**, 1440 **42.55%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **37.72%**, 768 **41.97%**, 1440 **25.26%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
