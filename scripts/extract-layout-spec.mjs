@@ -53,7 +53,7 @@ async function captureLayout(page) {
       cards: nodes(node, 'article, .products > li, [class*="card"]', 12),
       columns: [...node.children].filter(visible).slice(0, 12).map(descriptor),
     }))
-    const form = pick('form[class*="metform"], .metform-form-content, form[action*="metform"]')
+    const form = pick('form.contact-form, form[class*="metform"], .metform-form-content, form[action*="metform"]')
     return {
       documentWidth: document.documentElement.scrollWidth,
       header: { ...descriptor(header), links: nodes(header, 'a', 30), images: nodes(header, 'img', 6) },

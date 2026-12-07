@@ -3,6 +3,7 @@ import { readFileSync } from 'node:fs'
 
 const inventory = [readFileSync('docs/inventory/pages.md', 'utf8'), readFileSync('docs/inventory/doctors.md', 'utf8')].join('\n')
 const paths = [...new Set([...inventory.matchAll(/https:\/\/hospitalsantamaria\.com\.ec(\/[^\s|)]*)/g)].map(match => match[1]))].filter(path => !path.includes('{'))
+const metadata = new Map([...readFileSync('docs/inventory/seo.md', 'utf8').matchAll(/^\| https:\/\/hospitalsantamaria\.com\.ec(\/[^ |]+) \| ([^|]+) \| ([^|]+) \|/gm)].map(match => [match[1], { title: match[2].trim(), description: match[3].trim() }]))
 
 test('all 82 published URLs respond with canonical metadata', async ({ request }) => {
   expect(paths).toHaveLength(82)
@@ -12,6 +13,12 @@ test('all 82 published URLs respond with canonical metadata', async ({ request }
     const html = await response.text()
     expect(html, path).toContain(`<link rel="canonical" href="https://hospitalsantamaria.com.ec${path}"`)
     expect(html, path).toContain('<title>')
+    const expected = metadata.get(path)
+    if (expected && !expected.title.includes('{')) {
+      expect(html, `${path} title`).toContain(`<title>${expected.title}</title>`)
+      if (expected.description === '—') expect(html, `${path} missing description`).not.toContain('<meta name="description"')
+      else expect(html, `${path} description`).toContain(`content="${expected.description}"`)
+    }
   }
 })
 

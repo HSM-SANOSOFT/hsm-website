@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **above 10% threshold** (pixelmatch 375: 23.89%, 768: 17.89%, 1440: 28.51%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 51.83%, 768: 27.79%, 1440: 33.8%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -51,28 +51,10 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4432 | 375×4662 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×3096 | 768×3019 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×3414 | 1440×3143 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×4432 | 375×5763 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3096 | 768×3948 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3414 | 1440×4095 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **51.83%**, 768 **27.79%**, 1440 **33.8%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
-
-- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
-
-- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
-
-- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
-
-- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **23.89%**, 768 **17.89%**, 1440 **28.51%**.
-
-- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.
+- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **51.01%**, 768 **27.39%**, 1440 **33.76%**. Raw unmasked scores remain above.

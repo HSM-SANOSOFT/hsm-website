@@ -17,10 +17,11 @@ import { ContentBlock } from '../ui/content-block'
 import { PatientFrameUrl } from '../ui/patient-frame-url'
 import { DoctorProfile } from '../ui/doctor-profile'
 import { PatientPortal } from '../ui/patient-portal'
+import { ContactForm } from '../ui/contact-form'
 
 @Component({
   selector: 'app-published-page',
-  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal],
+  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal, ContactForm],
   template: `
     <app-site-header />
     <main>
@@ -36,7 +37,7 @@ import { PatientPortal } from '../ui/patient-portal'
           @else { @for (section of record.sections; track $index) { <app-site-section [heading]="section.heading || ''" [text]="section.text || ''" /> } }
           @if (record.iframe && !hasEmbeddedFrame(record)) { <iframe class="patient-frame" [src]="patientFrame.trust(record.iframe)" title="Aplicación de pacientes" loading="lazy"></iframe> }
           @if (record.path === '/servicios/cirugia-bariatrica/') { <app-bmi-calculator /> }
-          @if (record.path === '/contactanos/') { <p class="notice">El formulario de contacto no está disponible temporalmente. Llámanos al 04 2404650.</p> }
+          @if (record.path === '/contactanos/') { <app-contact-form /> }
         }
         }
       } @else if (doctor(); as profile) {
