@@ -1,7 +1,7 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
-- Verdict: **matches** (pixelmatch 375: 1.15%, 768: 0.88%, 1440: 0.41%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 28.09%, 768: 21.07%, 1440: 22.83%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
 - Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -70,13 +70,13 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.
 
-| Width | Live | Nuxt | Captures |
+| Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 375×7408 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×4911 | 768×4911 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×5656 | 1440×5656 | [Live baseline](/root/import/screens-live/dr-santamaria-villacis-raul-clemente-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×7408 | 375×6893 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×4911 | 768×3857 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×5656 | 1440×3747 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: matches.** Pixelmatch: 375 **1.15%**, 768 **0.88%**, 1440 **0.41%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **28.09%**, 768 **21.07%**, 1440 **22.83%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

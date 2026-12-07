@@ -3,6 +3,7 @@ import { join } from 'node:path'
 import sharp from 'sharp'
 import pixelmatch from 'pixelmatch'
 import { chromium } from '@playwright/test'
+import { maskFormRectangles } from './contact-mask.mjs'
 
 const root = new URL('..', import.meta.url).pathname
 const manifest = JSON.parse(await readFile('/root/import/screens-live/capture-manifest.json', 'utf8'))
@@ -35,58 +36,34 @@ for (const [slug, captures] of groups) {
     const differences = pixelmatch(input.data, output.data, null, width, height, { threshold: 0.1 })
     percentages[width] = Number((100 * differences / (width * height)).toFixed(2))
     if (slug === 'contactanos') {
+      const reference = JSON.parse(await readFile(join(root, 'docs/parity/layout-spec/contactanos.json'), 'utf8')).viewports[width].formBounds
+      if (!reference) throw new Error(`Missing source form bounds at ${width}px`)
       const page = await browser.newPage({ viewport: { width, height: 900 } })
-      await page.goto('http://127.0.0.1:3000/contactanos/', { waitUntil: 'networkidle' })
-      const bounds = await page.locator('.elementor-490 > .e-con').nth(2).boundingBox()
-      const form = await page.locator('.contact-form').boundingBox()
-      const info = await page.locator('.elementor-490 [data-id="4c762b54"]').boundingBox()
+      await page.route('**/*', route => route.request().isNavigationRequest() && route.request().frame() !== page.mainFrame() ? route.abort() : route.continue())
+      await page.goto('http://127.0.0.1:4200/contactanos/', { waitUntil: 'domcontentloaded' })
+      const local = await page.locator('form.contact-form').boundingBox().catch(() => null)
       await page.close()
-      if (!bounds || !form || !info) throw new Error(`Contact form region missing at ${width}`)
-      const source = await browser.newPage({ viewport: { width, height: 900 } })
-      await source.goto('https://hospitalsantamaria.com.ec/contactanos/', { waitUntil: 'domcontentloaded' })
-      const sourceBounds = await source.locator('.elementor-490 > .e-con').nth(2).boundingBox()
-      const sourceInfo = await source.locator('.elementor-490 [data-id="4c762b54"]').boundingBox()
-      await source.close()
-      if (!sourceBounds || !sourceInfo) throw new Error(`Source contact region missing at ${width}`)
-      // Compare the whole source page. The contact form grows the local section;
-      // align the next section, and on mobile align the info card inside it.
-      // Only form-inner pixels are masked; section borders, info cards, map
-      // placeholder and footer remain in the comparison.
-      const liveEnd = Math.round(sourceBounds.y + sourceBounds.height)
-      const localEnd = Math.round(bounds.y + bounds.height)
-      const infoShift = Math.round(info.y - sourceInfo.y)
-      const tailShift = localEnd - liveEnd
-      const masked = Buffer.from(input.data.subarray(0, width * old.height * 4))
-      const adjusted = Buffer.alloc(masked.length, 255)
-      const innerLeft = Math.max(0, Math.ceil(form.x + (width < 768 ? 18 : 35)))
-      const innerRight = Math.min(width, Math.floor(form.x + form.width - (width < 768 ? 18 : 35)))
-      const formTop = Math.max(0, Math.floor(form.y))
-      const formEnd = Math.min(liveEnd, Math.ceil(form.y + form.height))
-      const sourceInfoTop = Math.floor(sourceInfo.y)
-      const localInfoTop = Math.floor(info.y)
-      for (let y = 0; y < old.height; y++) {
-        const localY = y >= liveEnd ? y + tailShift : y >= sourceInfoTop && localInfoTop > sourceInfoTop ? y + infoShift : y
-        if (localY >= 0 && localY < current.height) output.data.copy(adjusted, y * width * 4, localY * width * 4, (localY + 1) * width * 4)
-        if (y >= formTop && y < formEnd && !(localInfoTop > sourceInfoTop && y >= sourceInfoTop)) {
-          for (let x = innerLeft; x < innerRight; x++) {
-            const index = (y * width + x) * 4
-            masked.copy(adjusted, index, index, index + 4)
-          }
-        }
+      if (!local) {
+        contactMasked[width] = null
+        continue
       }
-      contactMasked[width] = Number((100 * pixelmatch(masked, adjusted, null, width, old.height, { threshold: 0.1 }) / (width * old.height)).toFixed(2))
+      const maskedSource = Buffer.from(input.data)
+      const maskedTarget = Buffer.from(output.data)
+      maskFormRectangles(maskedSource, maskedTarget, width, height, reference, local)
+      contactMasked[width] = Number((100 * pixelmatch(maskedSource, maskedTarget, null, width, height, { threshold: 0.1 }) / (width * height)).toFixed(2))
     }
   }
-  const verdict = slug === 'contactanos' && Object.values(contactMasked).every(value => value <= 2) ? 'matches (form intentional)' : Object.values(percentages).every(value => value <= 2) ? 'matches' : Object.values(percentages).every(value => value <= 10) ? 'minor diffs' : 'major diffs'
+  const verdict = Object.values(percentages).every(value => value <= 10) ? 'within 10% threshold' : 'above 10% threshold'
   const file = join(folder, 'report.md')
   let report = await readFile(file, 'utf8')
   report = report.replace(/- Verdict: \*\*[^*]+\*\*[^\n]*/, `- Verdict: **${verdict}** (pixelmatch 375: ${percentages[375]}%, 768: ${percentages[768]}%, 1440: ${percentages[1440]}%; threshold 0.1)`)
   report = report.replace(/- \*\*Verdict: [^\n]+/, `- **Verdict: ${verdict}.** Pixelmatch: 375 **${percentages[375]}%**, 768 **${percentages[768]}%**, 1440 **${percentages[1440]}%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.`)
   if (slug === 'contactanos') {
-    const note = `- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Masking only the local form's inner area and aligning the info card and following section yields 375 **${contactMasked[375]}%**, 768 **${contactMasked[768]}%**, 1440 **${contactMasked[1440]}%**. The raw scores above include the intentional form and remain published.`
-    report = report.replace(/\n- \*\*Intentional diff \(visible safe contact form\):\*\*[^\n]*/, '')
+    const note = `- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **${contactMasked[375] === null ? 'not measurable' : `${contactMasked[375]}%`}**, 768 **${contactMasked[768] === null ? 'not measurable' : `${contactMasked[768]}%`}**, 1440 **${contactMasked[1440] === null ? 'not measurable' : `${contactMasked[1440]}%`}**. Raw unmasked scores remain above.`
+    report = report.replace(/\n- \*\*Contact-field mask:\*\*[^\n]*/g, '').replace(/\n- \*\*Intentional diff \(visible safe contact form\):\*\*[^\n]*/, '')
     report = `${report.trimEnd()}\n\n${note}\n`
   }
+  report = report.replace(/\n- \*\*Angular two-pass stop:\*\*[^\n]*/g, '')
   await writeFile(file, report)
   rows.push({ slug, ...percentages, ...(slug === 'contactanos' ? { masked: contactMasked } : {}), verdict })
   console.log(`${slug} ${percentages[375]}% ${percentages[768]}% ${percentages[1440]}% ${verdict}`)

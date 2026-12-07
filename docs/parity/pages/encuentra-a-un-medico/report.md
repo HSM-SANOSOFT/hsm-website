@@ -1,7 +1,7 @@
 # Encuentra a un Medico - Hospital Santamaria
 
 - URL: /encuentra-a-un-medico/
-- Verdict: **matches** (pixelmatch 375: 0.29%, 768: 0.12%, 1440: 0.2%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 24.27%, 768: 37.73%, 1440: 46.92%; threshold 0.1)
 - Capture: /root/import/site/encuentra-a-un-medico.html
 - Content checklist: **0/0** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -25,13 +25,13 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.
 
-| Width | Live | Nuxt | Captures |
+| Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×9000 | 375×9000 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-375.png) · [Nuxt](new-375.png) |
-| 768 | 1623×11200 | 768×11200 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×2705 | 1440×2705 | [Live baseline](/root/import/screens-live/encuentra-a-un-medico-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×9000 | 377×8969 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 1623×11200 | 768×4652 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×2705 | 1440×2331 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: matches.** Pixelmatch: 375 **0.29%**, 768 **0.12%**, 1440 **0.2%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **24.27%**, 768 **37.73%**, 1440 **46.92%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.

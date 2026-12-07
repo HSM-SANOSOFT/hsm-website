@@ -1,7 +1,7 @@
 # Subida de informes externos - Hospital Santamaria
 
 - URL: /guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/
-- Verdict: **matches** (pixelmatch 375: 0.4%, 768: 0.27%, 1440: 0.16%; threshold 0.1)
+- Verdict: **within 10% threshold** (pixelmatch 375: 8.02%, 768: 4.83%, 1440: 3.46%; threshold 0.1)
 - Capture: /root/import/site/subida-de-informes-de-examenes-e-imagenes-externos.html
 - Content checklist: **0/0** extracted headings/text blocks appear in rendered main.
 - Images: 0 local referenced images.
@@ -25,13 +25,17 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.
 
-| Width | Live | Nuxt | Captures |
+| Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×2614 | 375×2614 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×1655 | 768×1655 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×1843 | 1440×1843 | [Live baseline](/root/import/screens-live/subida-de-informes-de-examenes-e-imagenes-externos-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×2614 | 375×2601 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×1655 | 768×1655 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×1843 | 1440×1843 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: matches.** Pixelmatch: 375 **0.4%**, 768 **0.27%**, 1440 **0.16%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: within 10% threshold.** Pixelmatch: 375 **8.02%**, 768 **4.83%**, 1440 **3.46%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+
+
+
+

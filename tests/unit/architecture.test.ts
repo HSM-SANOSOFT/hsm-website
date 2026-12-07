@@ -1,8 +1,8 @@
 import { describe, expect, it } from 'vitest'
-import { normalizePath } from '../../domain/page'
-import { validateContactRequest } from '../../domain/contact-request'
-import { SubmitContactRequest } from '../../application/submit-contact-request'
-import { StubContactSubmission } from '../../infrastructure/adapters/stub-contact-submission'
+import { normalizePath } from '../../src/app/domain/page'
+import { validateContactRequest } from '../../src/app/domain/contact-request'
+import { SubmitContactRequest } from '../../src/app/application/submit-contact-request'
+import { StubContactSubmission } from '../../src/app/infrastructure/adapters/stub-contact-submission'
 
 describe('public routes', () => {
   it('normalizes slashes without changing nested URL segments', () => {

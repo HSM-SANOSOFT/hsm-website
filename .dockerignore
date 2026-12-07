@@ -1,9 +1,13 @@
 .git
 .nuxt
 .output
+.angular
+dist
+root
 node_modules
 .superpowers
 docs/parity/**/new-*.png
+docs/parity/**/compare-*.png
 test-results
 playwright-report
 scripts/__pycache__
