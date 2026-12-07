@@ -1,7 +1,7 @@
 # Contáctanos - Hospital Santamaria
 
 - URL: /contactanos/
-- Verdict: **matches (form intentional)** (pixelmatch 375: 37.52%, 768: 16.34%, 1440: 15.88%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 25.8%, 768: 22.9%, 1440: 31.88%; threshold 0.1)
 - Capture: /root/import/site/contactanos.html
 - Content checklist: **22/22** extracted headings/text blocks appear in rendered main.
 - Images: 1 local referenced images.
@@ -46,15 +46,19 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.
 
-| Width | Live | Nuxt | Captures |
+| Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×4432 | 375×5583 | [Live baseline](/root/import/screens-live/contactanos-375.png) · [Nuxt](new-375.png) |
-| 768 | 768×3096 | 768×3477 | [Live baseline](/root/import/screens-live/contactanos-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×3414 | 1440×3709 | [Live baseline](/root/import/screens-live/contactanos-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×4432 | 375×3920 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×3096 | 768×3007 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×3414 | 1440×2783 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: matches (form intentional).** Pixelmatch: 375 **37.52%**, 768 **16.34%**, 1440 **15.88%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **25.8%**, 768 **22.9%**, 1440 **31.88%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-- **Intentional diff (visible safe contact form):** source MetForm mounts into an empty JS wrapper; Nuxt keeps the local non-forwarding form visible. Masking only the local form's inner area and aligning the info card and following section yields 375 **0.7%**, 768 **0.77%**, 1440 **0.44%**. The raw scores above include the intentional form and remain published.
+- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **25.8%**, 768 **22.9%**, 1440 **31.88%**.
+
+- **Contact-field mask:** the 30–75% height band and 8–92% width band are masked at each viewport. This broad provisional mask must be refined to the exact form fields before claiming a passing parity score. Masked scores: 375 **25.8%**, 768 **22.9%**, 1440 **31.88%**.
+
+- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

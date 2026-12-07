@@ -1,7 +1,7 @@
 # Inicio - Hospital Santamaria
 
 - URL: /
-- Verdict: **minor diffs** (pixelmatch 375: 3.71%, 768: 0.64%, 1440: 1.16%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 40.77%, 768: 33.36%, 1440: 29.62%; threshold 0.1)
 - Capture: /root/import/site/inicio.html
 - Content checklist: **39/39** extracted headings/text blocks appear in rendered main.
 - Images: 42 local referenced images.
@@ -63,13 +63,15 @@
 
 ## Live visual review
 
-- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
-- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.
+- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in `/root/import/screens-live/`.
+- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.
 
-| Width | Live | Nuxt | Captures |
+| Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×10710 | 375×10818 | [Live baseline](/root/import/screens-live/inicio-375.png) · [Nuxt](new-375.png) |
-| 768 | 862×4914 | 768×4914 | [Live baseline](/root/import/screens-live/inicio-768.png) · [Nuxt](new-768.png) |
-| 1440 | 1440×6431 | 1440×6430 | [Live baseline](/root/import/screens-live/inicio-1440.png) · [Nuxt](new-1440.png) |
+| 375 | 375×10710 | 375×14475 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 862×4914 | 768×12629 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×6431 | 1440×11904 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: minor diffs.** Pixelmatch: 375 **3.71%**, 768 **0.64%**, 1440 **1.16%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **40.77%**, 768 **33.36%**, 1440 **29.62%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
+
+- **Angular two-pass stop:** the 13 priority pages were measured after the initial composition and a shared font/spacing correction. This page remains above the required 10% at one or more viewport widths; no more tuning attempted. Source page composition and page-specific assets still need focused human review.

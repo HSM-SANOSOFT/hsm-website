@@ -9,7 +9,7 @@ import { PatientFrameUrl } from './patient-frame-url'
   imports: [SiteAccordion, SiteCta],
   template: `
     @if (block().type === 'row' || block().type === 'column') {
-      <div [class]="block().type === 'row' ? 'content-row' : 'content-column'" [style.background-image]="block().background ? 'url(' + block().background + ')' : null">
+      <div [class]="block().type === 'row' ? 'content-row' : 'content-column'" [style.background-image]="block().background ? 'url(' + block().background + ')' : null" [style.min-height]="safeHeight()" [style.padding-top]="safeSpacing(block().paddingTop)" [style.padding-bottom]="safeSpacing(block().paddingBottom)">
         @for (child of block().children ?? []; track $index) { <app-content-block [block]="child" /> }
       </div>
     } @else if (block().items?.length) {
@@ -19,7 +19,7 @@ import { PatientFrameUrl } from './patient-frame-url'
     } @else {
       @if (block().text?.trim()) {
         @if (isHeading()) { <h2>{{ block().text }}</h2> }
-        @else if (block().links?.length) { <app-site-cta [label]="block().text!.trim()" [href]="block().links![0].href" /> }
+        @else if (block().links?.length && block().text!.trim().length < 110) { <app-site-cta [label]="block().text!.trim()" [href]="block().links![0].href" /> }
         @else { <p>{{ block().text }}</p> }
       }
       @for (image of block().images ?? []; track image.src) { <img [src]="image.src" [alt]="image.alt" loading="lazy" /> }
@@ -31,4 +31,6 @@ export class ContentBlock {
   readonly patientFrame = inject(PatientFrameUrl)
   readonly block = input.required<Block>()
   isHeading() { return /heading|title/.test(this.block().type) }
+  safeHeight() { return /^\d+(?:\.\d+)?(?:px|em|vh)$/.test(this.block().minHeight ?? '') ? this.block().minHeight : null }
+  safeSpacing(value?: string) { return /^\d+(?:\.\d+)?(?:px|em)$/.test(value ?? '') ? value : null }
 }

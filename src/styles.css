@@ -1,4 +1,8 @@
 /* Brand values derived from docs/inventory/tokens.json. */
+@font-face { font-family: Poppins; src: url('/fonts/poppins-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
+@font-face { font-family: Poppins; src: url('/fonts/poppins-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
+@font-face { font-family: Poppins; src: url('/fonts/poppins-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
+@font-face { font-family: Poppins; src: url('/fonts/poppins-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
 :root { --hsm-blue: #13448c; --hsm-white: #fff; --hsm-ink: #000; --hsm-muted: #888a8f; --hsm-surface: #f8f9f8; --hsm-font: 'Poppins', Arial, sans-serif; --hsm-space: 20px; }
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }

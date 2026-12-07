@@ -38,13 +38,13 @@ for (const [slug, path] of selected) {
     const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce' })
     // Capturing our own page must not enter the patient application.
     await page.route('**/*', route => route.request().isNavigationRequest() && route.request().frame() !== page.mainFrame() ? route.abort() : route.continue())
-    const response = await page.goto('http://127.0.0.1:3000' + path, { waitUntil: 'domcontentloaded', timeout: 30000 })
-    if (response?.status() !== 200) throw new Error(`Nuxt ${slug}: ${response?.status()}`)
+    const response = await page.goto('http://127.0.0.1:4200' + path, { waitUntil: 'domcontentloaded', timeout: 30000 })
+    if (response?.status() !== 200) throw new Error(`Angular ${slug}: ${response?.status()}`)
     await page.waitForLoadState('networkidle', { timeout: 7000 }).catch(() => {})
     const target = join(folder, `new-${width}.png`)
     await page.screenshot({ path: target, fullPage: true, animations: 'disabled' })
-    const [source, nuxt] = await Promise.all([sharp(live).metadata(), sharp(target).metadata()])
-    rows.push(`| ${width} | ${source.width}×${source.height} | ${nuxt.width}×${nuxt.height} | [Live baseline](${live}) · [Nuxt](new-${width}.png) |`)
+    const [source, current] = await Promise.all([sharp(live).metadata(), sharp(target).metadata()])
+    rows.push(`| ${width} | ${source.width}×${source.height} | ${current.width}×${current.height} | Live baseline outside Git · [Angular](new-${width}.png) |`)
     if (width === 1440) {
       // Four equal-height, top-anchored bands preserve actual distance from
       // the top of each page. Do not rescale each page to the same total
@@ -52,17 +52,17 @@ for (const [slug, path] of selected) {
       const tiles = []
       const tileWidth = 570
       const tileHeight = 840
-      const scale = tileWidth / Math.max(source.width, nuxt.width)
+      const scale = tileWidth / Math.max(source.width, current.width)
       const bandHeight = Math.round(tileHeight / scale)
       for (let quarter = 0; quarter < 4; quarter++) {
-        for (const [side, file, meta] of [[0, live, source], [1, target, nuxt]]) {
+        for (const [side, file, meta] of [[0, live, source], [1, target, current]]) {
           const y = bandHeight * quarter
           const available = Math.min(bandHeight, meta.height - y)
           const clipped = available > 0 ? await sharp(file).extract({ left: 0, top: y, width: meta.width, height: available }).resize({ width: tileWidth }).png().toBuffer() : null
           if (clipped) tiles.push({ input: clipped, left: side * (tileWidth + 16) + 12, top: quarter * (tileHeight + 32) + 42 })
         }
       }
-      const label = Buffer.from('<svg width="1180" height="32"><rect width="1180" height="32" fill="#13448c"/><text x="15" y="23" fill="white" font-size="18" font-family="sans-serif">LIVE — 1440</text><text x="607" y="23" fill="white" font-size="18" font-family="sans-serif">NUXT — 1440</text></svg>')
+      const label = Buffer.from('<svg width="1180" height="32"><rect width="1180" height="32" fill="#13448c"/><text x="15" y="23" fill="white" font-size="18" font-family="sans-serif">LIVE — 1440</text><text x="607" y="23" fill="white" font-size="18" font-family="sans-serif">ANGULAR — 1440</text></svg>')
       await sharp({ create: { width: 1180, height: 4 * (tileHeight + 32) + 24, channels: 4, background: '#e7ecf3' } }).composite([{ input: label, top: 0, left: 0 }, ...tiles]).png({ palette: true, quality: 65 }).toFile(join(folder, 'compare-1440.png'))
     }
     await page.close()
@@ -71,8 +71,8 @@ for (const [slug, path] of selected) {
   let text = await readFile(report, 'utf8')
   const marker = '\n## Live visual review\n'
   text = text.split(marker)[0]
-  text += `${marker}\n- Baseline: read-only GETs of the live public page; capture-only CSS reveals Elementor entrance animations. Patient iframes were not entered. Originals remain outside Git in \`/root/import/screens-live/\`.\n- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Nuxt on the right. The full live 375/768 captures remain outside Git.\n\n| Width | Live | Nuxt | Captures |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n- **Verdict: major diffs.** ${reasons[slug]}\n`
+  text += `${marker}\n- Baseline: read-only GETs of the live public page; capture-only CSS reveals entrance animations. Patient iframes were not entered. Originals remain outside Git in \`/root/import/screens-live/\`.\n- [Compact 1440 side-by-side](compare-1440.png): four fixed-distance bands from the top, live on the left, Angular on the right.\n\n| Width | Live | Angular | Captures |\n| --- | --- | --- | --- |\n${rows.join('\n')}\n\n- **Verdict: pending measurement.** ${reasons[slug]}\n`
   await writeFile(report, text)
-  console.log(`${slug}: comparison and 375/768/1440 Nuxt captures written`)
+  console.log(`${slug}: comparison and 375/768/1440 Angular captures written`)
 }
 await browser.close()
