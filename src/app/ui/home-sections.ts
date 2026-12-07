@@ -21,9 +21,9 @@ export class ServiceTiles { readonly tiles = input.required<Array<{ title: strin
 
 @Component({
   selector: 'app-excellence',
-  template: `<section class="excellence"><div class="excellence-title"><img [src]="iso()" alt="Certificado ISO" /><h2>{{ title() }}</h2><img [src]="aimis()" alt="Certificación AIMIS Latin America" /></div><div class="specialty-grid">@for (card of specialties(); track card.name) { <a class="specialty-card" [href]="card.href"><span>{{ card.name }}</span><small>MÁS INFORMACIÓN</small></a> }</div></section>`,
+  template: `<section class="excellence"><div class="excellence-title"><img [src]="iso()" alt="Certificado ISO" /><h2>{{ title() }}</h2><img [src]="aimis()" alt="Certificación AIMIS Latin America" /></div><div class="specialty-grid">@for (card of specialties(); track card.name) { <a class="specialty-card" [href]="card.href"><img [src]="card.icon" alt="" /><span>{{ card.name }}</span><small>MÁS INFORMACIÓN</small></a> }</div></section>`,
 })
-export class Excellence { readonly title = input.required<string>(); readonly iso = input.required<string>(); readonly aimis = input.required<string>(); readonly specialties = input.required<Array<{ name: string; href: string }>>() }
+export class Excellence { readonly title = input.required<string>(); readonly iso = input.required<string>(); readonly aimis = input.required<string>(); readonly specialties = input.required<Array<{ name: string; href: string; icon: string }>>() }
 
 export function homeTiles(layout: ContentBlock[]): Array<{ title: string; src: string }> {
   const columns = layout[3]?.children ?? []
@@ -37,6 +37,6 @@ export function homeExcellence(layout: ContentBlock[]) {
     title: badges[1]?.children?.[0]?.text?.replace(/\s+/g, ' ').trim() ?? '',
     iso: badges[0]?.children?.[0]?.images?.[0]?.src ?? '',
     aimis: badges[2]?.children?.[0]?.images?.[0]?.src ?? '',
-    specialties: (section?.children?.[2]?.children ?? []).map(card => ({ name: card.text?.split('\n')[0] ?? '', href: card.links?.[0]?.href ?? '/servicios/' })),
+    specialties: (section?.children?.[2]?.children ?? []).map((card, index) => ({ name: card.text?.split('\n')[0] ?? '', href: card.links?.[0]?.href ?? '/servicios/', icon: `/icons/${['cirugia', 'cirugia-bariatrica', 'maternidad', 'radiologia', 'neurocirugia', 'gastroenterologia', 'urologia', 'ortopedia'][index]}.svg` })),
   }
 }
