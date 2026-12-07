@@ -1,10 +1,13 @@
 # Architecture and migration rules
 
-- `domain/`: pure TypeScript entities and validation. No Vue, Nuxt, Nitro, filesystem, network or adapter imports.
-- `application/`: use cases and ports (`ContentRepositoryPort`, `ContactSubmissionPort`). Depend only on `domain/`.
-- `infrastructure/adapters/`: implement ports for Nuxt Content and the no-op contact stub. Keep framework access here.
-- `pages/`, `components/` and `server/` invoke application use cases, never query content or call external services directly.
+- `src/app/domain/`: pure TypeScript entities and validation. No Angular, filesystem, network or adapter imports.
+- `src/app/application/`: use cases and ports (`ContentRepositoryPort`, `ContactSubmissionPort`). Depend only on `domain/`.
+- `src/app/infrastructure/adapters/`: implement ports for local content JSON and the no-op contact stub. Wire them with Angular `InjectionToken`s at this boundary.
+- `src/app/features/`: route components invoke application use cases, never query content or call external services directly.
+- `src/app/ui/`: presentational components only; no data access or application imports, so they can move to a shared library later. Use CDK primitives without a Material theme that changes the look.
+- Use Angular CLI with `@angular/ssr` and prerender all published paths. The production Node server runs in its own container without a proxy or database.
 - Content comes only from `docs/inventory/` and the read-only local snapshots at `/root/import/`; keep raw downloads and private material outside Git.
 - Bluehost is strictly read-only. Never send patient/contact data to an external endpoint or log/store it. Keep the three exact `hospitalsm.org` embeds, without inspecting their contents.
 - Keep live URL paths, titles, image alternatives and existing visual identity. Document each parity discrepancy in `docs/parity/`.
+- Do not render Elementor DOM or import its CSS; reusable Angular components reproduce the published content and appearance from the inventory and local captures.
 - Branch work and PR to main only; never push main, force-push, or merge a PR.
