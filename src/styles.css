@@ -216,6 +216,11 @@ p { max-width: 75ch; }
 .page-guide > app-content-block:nth-child(4) { min-height: 502px; }
 .page-guide > app-content-block:nth-child(4) { display: block; height: 502px; overflow: hidden; }
 .page-guide > app-content-block:nth-child(4) > .guide-resources { height: 100%; }
+.page-about { max-width: none; padding: 0; }
+.about-banner { min-height: 881px; width: 100%; display: flex; align-items: end; padding: 80px 6%; background-size: cover; background-position: center; color: white; }
+.about-banner h1 { font-size: 45px; }
+@media (max-width: 800px) { .about-banner { min-height: 540px; } }
+@media (max-width: 500px) { .about-banner { min-height: 210px; padding: 25px; } .about-banner h1 { font-size: 24px; } }
 .page-guide > app-content-block:nth-child(2) { height: 823px; }
 @media (max-width: 800px) { .doctor-page .doctor-profile { width: 548px; padding-top: 34px; min-height: 311px; grid-template-columns: 289px 260px; } .profile-summary h1 { font-size: 22px; } .profile-image { padding-left: 52px; } .profile-image img { width: 208px; height: 277px; } .profile-details, .profile-location { padding: 25px 24px; } .patient-portal { height: 1023px; padding: 57px 3%; } .patient-portal iframe { height: 908px; } .patient-portal.results-portal { height: 918px; } .results-portal iframe { height: 803px; } }
 @media (max-width: 800px) { .profile-support { padding: 24px; } }
