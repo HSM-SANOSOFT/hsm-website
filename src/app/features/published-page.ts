@@ -32,7 +32,7 @@ import { PatientPortal } from '../ui/patient-portal'
         @if (record.path === '/encuentra-a-un-medico/') {
           <div class="directory"><h1>Encuentra un Especialista</h1><div class="directory-layout"><aside><h2>Especialidades</h2><app-doctor-search [specialties]="specialtyNames()" (search)="query.set($event); pageIndex.set(0)" (specialtyChange)="specialty.set($event); pageIndex.set(0)" /></aside><div><p>Showing {{ pageIndex() * 12 + 1 }}–{{ Math.min((pageIndex() + 1) * 12, filteredDoctors().length) }} of {{ filteredDoctors().length }} results</p><div class="doctor-grid">@for (doctor of pagedDoctors(); track doctor.path) { <app-doctor-card [path]="doctor.path" [name]="doctor.name" [portrait]="doctor.portrait" [specialty]="doctor.specialties.join(', ')" /> }</div><div class="directory-pagination"><button type="button" [disabled]="pageIndex() === 0" (click)="pageIndex.set(pageIndex() - 1)">Página anterior</button><button type="button" aria-label="Siguiente página" [disabled]="(pageIndex() + 1) * 12 >= filteredDoctors().length" (click)="pageIndex.set(pageIndex() + 1)">Siguiente página</button></div></div></div></div>
         } @else {
-          @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" [variant]="record.path === '/' ? homeVariant($index) : ''" /> }</div> }
+          @if (record.layout?.length) { <div class="page-layout" [class.page-home]="record.path === '/'" [class.page-services]="record.path === '/servicios/'" [class.page-guide]="record.path === '/guia-al-paciente-y-visitante/'">@for (block of record.layout; track $index) { <app-content-block [block]="block" [variant]="record.path === '/' ? homeVariant($index) : record.path === '/guia-al-paciente-y-visitante/' ? guideVariant($index) : ''" /> }</div> }
           @else { @for (section of record.sections; track $index) { <app-site-section [heading]="section.heading || ''" [text]="section.text || ''" /> } }
           @if (record.iframe && !hasEmbeddedFrame(record)) { <iframe class="patient-frame" [src]="patientFrame.trust(record.iframe)" title="Aplicación de pacientes" loading="lazy"></iframe> }
         }
@@ -46,6 +46,7 @@ import { PatientPortal } from '../ui/patient-portal'
 })
 export class PublishedPage {
   homeVariant(index: number) { return ({ 0: 'hero', 2: 'quick', 3: 'services', 4: 'excellence', 5: 'doctors', 6: 'stories', 7: 'reasons', 8: 'news' } as Record<number, string>)[index] ?? '' }
+  guideVariant(index: number) { return ({ 2: 'visiting', 3: 'resources' } as Record<number, string>)[index] ?? '' }
   private readonly repository = inject(CONTENT_REPOSITORY)
   private readonly router = inject(Router)
   private readonly title = inject(Title)
