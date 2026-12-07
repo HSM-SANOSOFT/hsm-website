@@ -10,20 +10,23 @@ import { SiteHeader } from '../ui/site-header'
 import { SiteFooter } from '../ui/site-footer'
 import { SiteHero } from '../ui/site-hero'
 import { SiteSection } from '../ui/site-section'
-import { SiteCta } from '../ui/site-cta'
 import { DoctorCard } from '../ui/doctor-card'
 import { DoctorSearch } from '../ui/doctor-search'
 import { BmiCalculator } from '../ui/bmi-calculator'
 import { ContentBlock } from '../ui/content-block'
 import { PatientFrameUrl } from '../ui/patient-frame-url'
+import { DoctorProfile } from '../ui/doctor-profile'
+import { PatientPortal } from '../ui/patient-portal'
 
 @Component({
   selector: 'app-published-page',
-  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, SiteCta, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock],
+  imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal],
   template: `
     <app-site-header />
     <main>
       @if (page(); as record) {
+        @if (isPortal(record)) { <app-patient-portal [src]="record.iframe!" /> }
+        @else {
         @if (record.path !== '/') { <app-site-hero [title]="record.sections[0]?.heading || record.title.split(' - ')[0]" /> }
         @if (record.path === '/encuentra-a-un-medico/') {
           <div class="directory"><h1>Encuentra un Especialista</h1><app-doctor-search [specialties]="specialtyNames()" (search)="query.set($event)" (specialtyChange)="specialty.set($event)" /><div class="doctor-grid">@for (doctor of filteredDoctors(); track doctor.path) { <app-doctor-card [path]="doctor.path" [name]="doctor.name" [portrait]="doctor.portrait" [specialty]="doctor.specialties.join(', ')" /> }</div></div>
@@ -35,9 +38,9 @@ import { PatientFrameUrl } from '../ui/patient-frame-url'
           @if (record.path === '/servicios/cirugia-bariatrica/') { <app-bmi-calculator /> }
           @if (record.path === '/contactanos/') { <p class="notice">El formulario de contacto no está disponible temporalmente. Llámanos al 04 2404650.</p> }
         }
+        }
       } @else if (doctor(); as profile) {
-        <app-site-hero [title]="profile.name" />
-        <div class="doctor-profile"><img [src]="profile.portrait" [alt]="profile.name" /><div><p>{{ profile.specialties.join(' · ') }}</p>@for (detail of profile.details; track $index) { @if (detail.value) { <app-site-section [heading]="detail.label" [text]="detail.value" /> } }<app-site-cta label="Solicite una cita" href="/contactanos/" /></div></div>
+        <app-doctor-profile [doctor]="profile" />
       }
     </main>
     <app-site-footer />
@@ -84,4 +87,5 @@ export class PublishedPage {
     return this.doctors().filter(doctor => doctor.name.toLocaleLowerCase().includes(this.query().toLocaleLowerCase()) && (!this.specialty() || doctor.specialties.includes(this.specialty())))
   }
   hasEmbeddedFrame(page: Page) { return JSON.stringify(page.layout ?? []).includes('"iframe"') }
+  isPortal(page: Page) { return !!page.iframe && ['/guia-al-paciente-y-visitante/autoadmision/', '/guia-al-paciente-y-visitante/resultados/', '/guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/'].includes(page.path) }
 }
