@@ -1,7 +1,7 @@
 # DR. SANTAMARÍA RAÚL
 
 - URL: /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/
-- Verdict: **above 10% threshold** (pixelmatch 375: 31.42%, 768: 18.81%, 1440: 20.13%; threshold 0.1)
+- Verdict: **above 10% threshold** (pixelmatch 375: 28.09%, 768: 21.07%, 1440: 22.83%; threshold 0.1)
 - Capture: /root/import/site/medicos/dr-santamaria-villacis-raul-clemente.html
 - Content checklist: **46/46** extracted headings/text blocks appear in rendered main.
 - Images: 3 local referenced images + portrait.
@@ -75,12 +75,8 @@
 
 | Width | Live | Angular | Captures |
 | --- | --- | --- | --- |
-| 375 | 375×7408 | 375×6747 | Live baseline outside Git · [Angular](new-375.png) |
-| 768 | 768×4911 | 768×3695 | Live baseline outside Git · [Angular](new-768.png) |
-| 1440 | 1440×5656 | 1440×4337 | Live baseline outside Git · [Angular](new-1440.png) |
+| 375 | 375×7408 | 375×6893 | Live baseline outside Git · [Angular](new-375.png) |
+| 768 | 768×4911 | 768×3857 | Live baseline outside Git · [Angular](new-768.png) |
+| 1440 | 1440×5656 | 1440×3747 | Live baseline outside Git · [Angular](new-1440.png) |
 
-- **Verdict: above 10% threshold.** Pixelmatch: 375 **31.42%**, 768 **18.81%**, 1440 **20.13%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
-
-
-
-
+- **Verdict: above 10% threshold.** Pixelmatch: 375 **28.09%**, 768 **21.07%**, 1440 **22.83%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
