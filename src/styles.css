@@ -55,6 +55,11 @@ p { max-width: 75ch; }
 .site-section { padding-top: 14px; padding-bottom: 20px; }
 .site-section p { white-space: pre-line; }
 .doctor-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: 30px; }
+.directory-layout { display: grid; grid-template-columns: 25% 75%; gap: 20px; }
+.directory-layout aside h2 { font-size: 18px; }
+.directory-pagination { display: flex; gap: 12px; padding: 24px 0; }
+.directory-pagination button { border: 1px solid var(--hsm-blue); background: white; color: var(--hsm-blue); padding: 9px 18px; cursor: pointer; }
+.directory-pagination button:disabled { opacity: .5; cursor: default; }
 .doctor-card img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
 .doctor-card h3 { font-size: 17px; }
 .doctor-profile { display: grid; grid-template-columns: minmax(180px, 360px) 1fr; gap: 45px; }
@@ -125,6 +130,7 @@ p { max-width: 75ch; }
 .page-services .specialty-card { min-height: 98px; }
 @media (max-width: 800px) { .partner-grid { grid-template-columns: repeat(3, 1fr); } .doctor-carousel { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 500px) { .partner-grid { grid-template-columns: 1fr; } .partner-grid > div { height: 190px; } .doctor-carousel { grid-template-columns: repeat(2, 1fr); } }
+@media (max-width: 800px) { .directory-layout { display: block; } }
 .home-doctors { max-width: var(--hsm-content-width); margin: 0 auto; display: grid; grid-template-columns: 535px 1fr; gap: 44px; align-items: center; min-height: 885px; padding: 70px 0; }
 .home-doctors > img { width: 535px; max-width: 100%; height: 670px; object-fit: cover; }
 .home-doctors h2 { color: var(--hsm-blue); }

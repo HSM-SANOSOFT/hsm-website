@@ -18,6 +18,13 @@ export class JsonContentRepository implements ContentRepositoryPort {
     return doctor ?? null
   }
 
-  async listDoctors(): Promise<Doctor[]> { return doctors }
+  async listDoctors(): Promise<Doctor[]> {
+    const archive = pages.find(page => page.path === '/encuentra-a-un-medico/')
+    const paths = archive?.layout?.flatMap(function collect(block): string[] {
+      return [...(block.type === 'shopengine-archive-products' ? block.links?.map(link => link.href) ?? [] : []), ...(block.children ?? []).flatMap(collect)]
+    }) ?? []
+    const ranking = new Map(paths.map((path, index) => [path, index]))
+    return [...doctors].sort((a, b) => (ranking.get(a.path) ?? 9999) - (ranking.get(b.path) ?? 9999))
+  }
   async listSpecialties(): Promise<Specialty[]> { return specialties }
 }
