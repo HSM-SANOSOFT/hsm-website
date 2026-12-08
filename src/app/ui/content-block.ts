@@ -35,7 +35,7 @@ import { Router } from '@angular/router'
     } @else if (block().type === 'bdt-video-gallery') {
       <div class="video-gallery"><div class="video-placeholder" aria-label="Galería de videos"></div><nav aria-label="Videos de cirugía bariátrica">@for (link of (block().links ?? []).slice(0, 3); track link.href) { <a [href]="link.href" target="_blank" rel="noopener noreferrer">{{ link.text.trim() || 'Ver video' }}</a> }</nav></div>
     } @else if (block().type === 'icon-list') {
-      <div class="icon-list" [class.breadcrumb]="isBreadcrumb()">@for (line of lines(); track $index) { @if (isBreadcrumb() && $index === 0) { <a href="/">{{ line }}</a> } @else if (!isBreadcrumb() && block().links?.[$index]; as link) { <a [href]="link.href">{{ line }}</a> } @else { <span>{{ line }}</span> } }</div>
+      <div class="icon-list" [class.breadcrumb]="isBreadcrumb()">@for (line of lines(); track $index) { @if (isBreadcrumb() && $index === 0) { <a href="/">{{ line }}</a> } @else if (!isBreadcrumb() && $index === lines().length - 1 && block().links?.[0]; as link) { <a [href]="link.href">{{ line }}</a> } @else { <span>{{ line }}</span> } }</div>
     } @else if (block().type === 'social-icons') {
       <nav class="widget-social" aria-label="Redes sociales">@for (link of block().links ?? []; track $index) { <a [href]="link.href" [attr.aria-label]="socialName($index)"><svg aria-hidden="true"><use [attr.href]="'/icons/social.svg#' + socialIcon($index)" /></svg></a> }</nav>
     } @else if (block().type === 'button') {

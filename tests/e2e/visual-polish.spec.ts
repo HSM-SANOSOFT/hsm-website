@@ -108,6 +108,19 @@ test('contact information is not turned into buttons', async ({ page }) => {
   await expect(page.locator('.page-layout .icon-list')).toContainText(['Inicio', 'Horario de oficina:', '7:30am - 5:00pm'])
   await expect(page.locator('.page-layout .widget-social a')).toHaveCount(6)
   await expect(page.locator('.page-layout .site-cta', { hasText: 'Horario' })).toHaveCount(0)
+  await expect(page.locator('.page-layout .breadcrumb a').first()).toHaveAttribute('href', '/')
+  await expect(page.locator('.page-layout .icon-list a[href^="tel:"]')).toHaveCount(2)
+  await expect(page.locator('.page-layout .icon-list a[href^="mailto:"]')).toHaveCount(1)
+  await expect(page.locator('.page-layout .icon-list', { hasText: '7:30am - 5:00pm' }).locator('a')).toHaveText('042404650')
+  await expect(page.locator('.page-layout .icon-list', { hasText: '24 horas' }).locator('a')).toHaveText('0983342724')
+})
+
+test('footer intro and quick access actions retain functional labels and icons', async ({ page }) => {
+  await page.goto('/')
+  await expect(page.locator('.footer-intro img.footer-mark')).toBeVisible()
+  await expect(page.locator('.footer-intro')).toContainText('7:30 am a 17:00 pm')
+  await expect(page.locator('.quick-access .site-cta').first()).toContainText('Saca una cita')
+  await expect(page.locator('.quick-access .site-cta').first()).toHaveAttribute('href', '/contactanos/')
 })
 
 test('one page title remains the primary heading on each shared review page', async ({ page }) => {
