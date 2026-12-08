@@ -1,9 +1,9 @@
 import { expect, test } from '@playwright/test'
 
 const priorityPaths = [
-  '/', '/nosotros/', '/servicios/', '/cirugia-bariatrica/', '/convenios-seguros/',
-  '/encuentra-a-un-medico/', '/medicos/dr-hidalgo-alex/',
-  '/medicos/dr-santamaria-villacis-raul-clemente/', '/contactanos/', '/guia-al-paciente-y-visitante/',
+  '/', '/nosotros/', '/servicios/', '/servicios/cirugia-bariatrica/', '/servicios/convenios-seguros/',
+  '/encuentra-a-un-medico/', '/encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/',
+  '/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/', '/contactanos/', '/guia-al-paciente-y-visitante/',
 ]
 
 for (const [width, fontSize] of [[375, '24px'], [768, '20.736px'], [1440, '39.744px']] as const) {
@@ -58,15 +58,64 @@ test('primary and outline actions visibly distinguish disabled and hover states'
 
 test('shared shell uses branded social icons and preserves footer links', async ({ page }) => {
   await page.goto('/')
-  await expect(page.locator('.social-rail a svg')).toHaveCount(5)
-  await expect(page.locator('.footer-bottom a[aria-label]')).toHaveCount(5)
+  await expect(page.locator('.social-rail a svg')).toHaveCount(6)
+  await expect(page.locator('.footer-bottom a[aria-label]')).toHaveCount(6)
+  await expect(page.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', /wa\.me\/593980892296/)
+})
+
+for (const [width, eyebrow, section, pageTitle, card, mission] of [
+  [375, '11px', '24px', '26.4px', '14.4px', '23px'],
+  [768, '11px', '20.736px', '23.04px', '11.52px', '25px'],
+  [1440, '11.52px', '39.744px', '43.2px', '21.6px', '27px'],
+] as const) {
+  test(`content typography roles on four shared layouts at ${width}px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    const check = async (selector: string, size: string, weight: string, color: string) => {
+      const target = page.locator(selector).first()
+      await expect(target).toHaveCSS('font-size', size)
+      await expect(target).toHaveCSS('font-weight', weight)
+      await expect(target).toHaveCSS('color', color)
+    }
+    await page.goto('/')
+    await check('.excellence .eyebrow', eyebrow, '400', 'rgb(136, 138, 143)')
+    await check('.excellence-title h2', section, '500', 'rgb(19, 68, 140)')
+    await page.goto('/nosotros/')
+    await check('.page-about .eyebrow', eyebrow, '400', 'rgb(136, 138, 143)')
+    await check('.page-about .section-title', section, '500', 'rgb(19, 68, 140)')
+    await check('.about-banner h1', pageTitle, '500', 'rgb(255, 255, 255)')
+    await check('.page-about .value-title', mission, '700', 'rgb(19, 68, 140)')
+    await page.goto('/servicios/')
+    await check('.page-services .eyebrow', eyebrow, '400', 'rgb(136, 138, 143)')
+    await check('.page-services .excellence-title h2', section, '500', 'rgb(19, 68, 140)')
+    await page.goto('/contactanos/')
+    await check('.page-layout .page-title', pageTitle, '500', 'rgb(19, 68, 140)')
+    await check('.page-layout .card-title', width === 1440 ? '23px' : '21px', '600', 'rgb(0, 0, 0)')
+    await check('.page-layout .sidebar-title', card, '700', 'rgb(255, 255, 255)')
+  })
+}
+
+test('header labels, active navigation and footer CTA use reference shell', async ({ page }) => {
+  await page.goto('/servicios/')
+  await expect(page.locator('.online button')).toHaveText('SERVICIOS ONLINE')
+  await expect(page.locator('.main-navigation a[href="/servicios/"]')).toHaveAttribute('aria-current', 'page')
+  await expect(page.locator('.header-main .entry')).toContainText('Ingreso')
+  await expect(page.locator('.footer-action')).toContainText('Agenda una cita')
+  await expect(page.locator('.footer-main nav').first()).toContainText('Perfil corporativo')
+})
+
+test('contact information is not turned into buttons', async ({ page }) => {
+  await page.goto('/contactanos/')
+  await expect(page.locator('.page-layout .icon-list')).toContainText(['Inicio', 'Horario de oficina:', '7:30am - 5:00pm'])
+  await expect(page.locator('.page-layout .widget-social a')).toHaveCount(6)
+  await expect(page.locator('.page-layout .site-cta', { hasText: 'Horario' })).toHaveCount(0)
 })
 
 for (const width of [375, 768, 1440]) {
   test(`priority pages do not scroll horizontally at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
     for (const path of priorityPaths) {
-      await page.goto(path)
+      const response = await page.goto(path)
+      expect(response?.status(), `${path} returns a published page`).toBe(200)
       const excess = await page.evaluate(() => document.documentElement.scrollWidth - innerWidth)
       expect(excess, `${path} at ${width}px`).toBeLessThanOrEqual(1)
     }

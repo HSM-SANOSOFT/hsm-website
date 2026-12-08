@@ -21,7 +21,7 @@ export class ServiceTiles { readonly tiles = input.required<Array<{ title: strin
 
 @Component({
   selector: 'app-excellence',
-  template: `<section class="excellence"><div class="excellence-title"><img [src]="iso()" alt="Certificado ISO" /><h2>{{ title() }}</h2><img [src]="aimis()" alt="Certificación AIMIS Latin America" /></div><div class="specialty-grid">@for (card of specialties(); track card.name) { <a class="specialty-card" [href]="card.href"><img [src]="card.icon" alt="" /><span>{{ card.name }}</span><small>MÁS INFORMACIÓN</small></a> }</div></section>`,
+  template: `<section class="excellence"><p class="eyebrow">Especialidades & servicios</p><div class="excellence-title"><img [src]="iso()" alt="Certificado ISO" /><h2>{{ title() }}</h2><img [src]="aimis()" alt="Certificación AIMIS Latin America" /></div><div class="specialty-grid">@for (card of specialties(); track card.name) { <a class="specialty-card" [href]="card.href"><img [src]="card.icon" alt="" /><span>{{ card.name }}</span><small>MÁS INFORMACIÓN</small></a> }</div></section>`,
 })
 export class Excellence { readonly title = input.required<string>(); readonly iso = input.required<string>(); readonly aimis = input.required<string>(); readonly specialties = input.required<Array<{ name: string; href: string; icon: string }>>() }
 
