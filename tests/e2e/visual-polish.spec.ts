@@ -110,6 +110,13 @@ test('contact information is not turned into buttons', async ({ page }) => {
   await expect(page.locator('.page-layout .site-cta', { hasText: 'Horario' })).toHaveCount(0)
 })
 
+test('one page title remains the primary heading on each shared review page', async ({ page }) => {
+  for (const path of ['/', '/nosotros/', '/servicios/', '/contactanos/']) {
+    await page.goto(path)
+    await expect(page.locator('main h1'), path).toHaveCount(1)
+  }
+})
+
 for (const width of [375, 768, 1440]) {
   test(`priority pages do not scroll horizontally at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })

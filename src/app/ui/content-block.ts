@@ -52,7 +52,7 @@ import { Router } from '@angular/router'
       <iframe class="patient-frame" [src]="patientFrame.trust(block().iframe!)" title="Aplicación de pacientes" loading="lazy"></iframe>
     } @else {
       @if (block().text?.trim()) {
-        @if (isHeading()) { <h2 [class]="headingRole()">@if (accentParts(); as parts) { {{ parts[0] }}<strong>{{ parts[1] }}</strong> } @else { {{ block().text }} }</h2> }
+        @if (isHeading()) { @if (isPrimaryHeading()) { <h1 [class]="headingRole()">{{ block().text }}</h1> } @else { <h2 [class]="headingRole()">@if (accentParts(); as parts) { {{ parts[0] }}<strong>{{ parts[1] }}</strong> } @else { {{ block().text }} }</h2> } }
         @else if (block().links?.length && block().text!.trim().length < 110) { <app-site-cta [label]="block().text!.trim()" [href]="block().links![0].href" /> }
         @else { <p>{{ block().text }}</p> }
       }
@@ -74,6 +74,7 @@ export class ContentBlock {
   tiles = (block: Block) => homeTiles([{}, {}, {}, block] as Block[])
   excellence = (block: Block) => homeExcellence([{}, {}, {}, {}, block] as Block[])
   isHeading() { return /heading|title/.test(this.block().type) }
+  isPrimaryHeading() { return !!(this.block().text?.trim().startsWith('Especialidades Médicas') || this.block().text?.trim() === '¿Cómo podemos ayudarte?') }
   headingRole() {
     const text = this.block().text?.trim() ?? ''
     if (['Quiénes somos', 'Especialidades & servicios', 'Especilidades & servicios', 'Conoce al equipo', 'Pregunta general', 'Testimonio de nuestro paciente', '¿Por qué elegirnos?'].includes(text)) return 'eyebrow'
