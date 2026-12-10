@@ -1,6 +1,7 @@
 import { test, expect } from '@playwright/test'
 
-for (const [width, targetHeader, targetFooter] of [[375, 137, 1436], [768, 180, 452], [1440, 173, 586]]) {
+// The 375px header includes the 38px social band documented in docs/parity/deviations.md.
+for (const [width, targetHeader, targetFooter] of [[375, 175, 1436], [768, 180, 452], [1440, 173, 586]]) {
   test(`shared shell tracks reference geometry at ${width}px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
     await page.goto('/')
