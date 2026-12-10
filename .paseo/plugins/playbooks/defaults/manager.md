@@ -1,0 +1,1 @@
+Run build, checks and review before opening a PR. Preserve exact check and review feedback when returning to build. Never approve a human gate on Raul's behalf. Only the merge script may merge, after Raul approves the merge gate. Never start CI, hotfix or release steps.
