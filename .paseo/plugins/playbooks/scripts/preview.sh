@@ -16,7 +16,16 @@ fi
 if [[ "${PREVIEW_TEST_MODE:-0}" != 1 ]]; then
   path="$(paseo workspace ls --json | jq -r --arg id "$id" '.[] | select(.workspaceId == $id) | .cwd')"
   [[ -n "$path" && "$path" != null && "$path" != "$PWD" ]] || { echo 'Invalid preview path' >&2; exit 1; }
+  [[ "$(git -C "$path" status --porcelain)" == '' ]] || { echo 'Preview workspace has uncommitted work; cannot advance it' >&2; exit 1; }
   git -C "$path" fetch origin "$branch" >&2
+  [[ "$(git -C "$path" rev-parse FETCH_HEAD)" == "$sha" ]] || { echo 'PR head changed after opening; do not preview a different commit' >&2; exit 1; }
+  old_sha="$(git -C "$path" rev-parse HEAD)"
+  if [[ "$old_sha" != "$sha" ]]; then
+    state="$(paseo script ls --workspace "$id" --json)"
+    if jq -e '.[] | select(.scriptName == "web" and .lifecycle == "running")' <<<"$state" >/dev/null; then
+      paseo script stop --workspace "$id" web >&2
+    fi
+  fi
   git -C "$path" merge --ff-only "$sha" >&2
   [[ "$(git -C "$path" rev-parse HEAD)" == "$sha" ]] || { echo 'Preview does not match PR sha' >&2; exit 1; }
   state="$(paseo script ls --workspace "$id" --json)"
