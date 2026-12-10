@@ -8,7 +8,6 @@ cat >"$scratch/git" <<'STUB'
 #!/usr/bin/env bash
 echo "git $*" >>"$CALLS"
 case "$1" in
-  branch) printf 'chore/paseo-playbooks\n' ;;
   rev-parse) printf '0123456789abcdef0123456789abcdef01234567\n' ;;
 esac
 STUB
