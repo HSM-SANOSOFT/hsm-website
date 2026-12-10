@@ -57,4 +57,4 @@
 
 - **Verdict: above 10% threshold.** Pixelmatch: 375 **46.34%**, 768 **14.03%**, 1440 **26.08%**. Compare-1440.png shows remaining layout/asset differences; pixelmatch is a diagnostic, not proof of fidelity.
 
-- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **43.93%**, 768 **13.43%**, 1440 **25.72%**. Raw unmasked scores remain above.
+- **Contact-field mask:** only the form bounds measured in the reference and current DOM are masked; fields are never read. Masked scores: 375 **43.92%**, 768 **13.44%**, 1440 **25.72%**. Raw unmasked scores remain above.
