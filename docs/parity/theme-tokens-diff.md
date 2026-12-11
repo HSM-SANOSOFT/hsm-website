@@ -1,7 +1,7 @@
 # Theme tokens: base vs current
 
 - Base: `784e01f485af37550ed06ae9ff0a404bb0b0ee9e`
-- Current: `455644317d3da02ad34e4cfa632923e8d5d90f94`
+- Current: `e96c3dd561abefa02279f23f68f8c07b31437791`
 - Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **39/39 PASS**.
