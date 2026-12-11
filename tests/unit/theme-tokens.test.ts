@@ -42,4 +42,10 @@ describe('theme token contract', () => {
       expect(read(file)).toContain(`linear-gradient(var(--hsm-overlay-clear), var(--hsm-overlay-${role}))`)
     }
   })
+
+  it('documents the token contract and the agent usage rule', () => {
+    const guide = read('docs/theme.md')
+    for (const term of ['primitive', 'semantic', 'hero', 'page', 'section', 'subtitle', 'eyebrow', 'card', 'value', '800px', '500px', 'overlay', 'transparent', 'font', 'spacing', 'radius', 'shadow', '--hsm-']) expect(guide.toLowerCase()).toContain(term)
+    expect(read('AGENTS.md')).toMatch(/colours?, type, spacing, radii and shadows.*tokens/i)
+  })
 })
