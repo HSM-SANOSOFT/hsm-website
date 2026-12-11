@@ -1,10 +1,4 @@
-/* Brand values derived from docs/inventory/tokens.json. */
-@font-face { font-family: Poppins; src: url('/fonts/poppins-400.woff2') format('woff2'); font-weight: 400; font-display: swap; }
-@font-face { font-family: Poppins; src: url('/fonts/poppins-500.woff2') format('woff2'); font-weight: 500; font-display: swap; }
-@font-face { font-family: Poppins; src: url('/fonts/poppins-600.woff2') format('woff2'); font-weight: 600; font-display: swap; }
-@font-face { font-family: Poppins; src: url('/fonts/poppins-700.woff2') format('woff2'); font-weight: 700; font-display: swap; }
-:root { --hsm-blue: #13448c; --hsm-blue-hover: #0d326b; --hsm-blue-pressed: #082650; --hsm-white: #fff; --hsm-ink: #000; --hsm-muted: #888a8f; --hsm-surface: #f8f9f8; --hsm-font: 'Poppins', Arial, sans-serif; --hsm-space-1: 10px; --hsm-space-2: 20px; --hsm-space-3: 30px; --hsm-space-4: 50px; --hsm-radius: 3px; --hsm-shadow: 0 6px 18px #12396820; --hsm-content-width: 1336px; --hsm-hero-title: 39.744px; --hsm-hero-leading: 1.2; }
-:root { --hsm-eyebrow-size: 11.52px; --hsm-eyebrow-line: 16.128px; --hsm-section-size: 39.744px; --hsm-section-line: 47.6928px; --hsm-page-size: 43.2px; --hsm-page-line: 56.16px; --hsm-subtitle-size: 28.8px; --hsm-subtitle-line: 34.56px; --hsm-card-size: 21.6px; --hsm-card-line: 28.08px; --hsm-value-size: 27px; --hsm-value-line: 35.1px; }
+@import './styles/theme.css';
 * { box-sizing: border-box; }
 html { scroll-behavior: smooth; }
 body { margin: 0; color: var(--hsm-ink); background: var(--hsm-white); font-family: var(--hsm-font); line-height: 1.6; }
@@ -206,8 +200,6 @@ p { max-width: 75ch; }
 .letter-card h3 { display: inline-block; min-width: 30px; padding: 5px; background: var(--hsm-blue); color: white; font-size: 16px; }
 .letter-card a { display: block; border-bottom: 1px solid #d9e1e9; padding: 10px 0; text-decoration: none; font-size: 14px; }
 @media (max-width: 800px) { .service-letters { grid-template-columns: repeat(2, 1fr); } }
-@media (max-width: 800px) { :root { --hsm-hero-title: 20.736px; --hsm-eyebrow-size: 11px; --hsm-eyebrow-line: 15.4px; --hsm-section-size: 20.736px; --hsm-section-line: 24.8832px; --hsm-page-size: 23.04px; --hsm-page-line: 29.952px; --hsm-subtitle-size: 17.28px; --hsm-subtitle-line: 20.736px; --hsm-card-size: 11.52px; --hsm-card-line: 14.976px; --hsm-value-size: 25px; --hsm-value-line: 32.5px; } }
-@media (max-width: 500px) { :root { --hsm-hero-title: 24px; --hsm-section-size: 24px; --hsm-section-line: 28.8px; --hsm-page-size: 26.4px; --hsm-page-line: 34.32px; --hsm-subtitle-size: 21.6px; --hsm-subtitle-line: 25.92px; --hsm-card-size: 14.4px; --hsm-card-line: 18.72px; --hsm-value-size: 23px; --hsm-value-line: 29.9px; } }
 @media (max-width: 500px) { .service-letters { grid-template-columns: 1fr; } }
 @media (max-width: 800px) { .partner-grid { grid-template-columns: repeat(3, 1fr); } .doctor-carousel { grid-template-columns: repeat(4, 1fr); } }
 @media (max-width: 500px) { .partner-grid { grid-template-columns: 1fr; } .partner-grid > div { height: 190px; } .doctor-carousel { grid-template-columns: repeat(2, 1fr); } }

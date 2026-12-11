@@ -1,0 +1,29 @@
+import { describe, expect, it } from 'vitest'
+import { readFileSync } from 'node:fs'
+import { resolve } from 'node:path'
+
+const read = (path: string) => readFileSync(resolve(path), 'utf8')
+const legacy = ['blue', 'blue-hover', 'blue-pressed', 'white', 'ink', 'muted', 'surface', 'font', 'space-1', 'space-2', 'space-3', 'space-4', 'radius', 'shadow', 'content-width', 'hero-title', 'hero-leading', 'eyebrow-size', 'eyebrow-line', 'section-size', 'section-line', 'page-size', 'page-line', 'subtitle-size', 'subtitle-line', 'card-size', 'card-line', 'value-size', 'value-line']
+const roles = ['surface', 'ink', 'muted', 'accent', 'accent-hover', 'accent-pressed', 'border', 'line', 'focus', 'overlay-clear', 'hero-title', 'page-size', 'section-size', 'subtitle-size', 'eyebrow-size', 'card-size', 'value-size']
+
+describe('theme token contract', () => {
+  it('loads theme first and keeps all published aliases', () => {
+    const css = read('src/styles.css')
+    const theme = read('src/styles/theme.css')
+    expect(css.startsWith("@import './styles/theme.css';")).toBe(true)
+    expect(css).not.toMatch(/:root\s*\{/)
+    for (const name of [...legacy, ...roles]) expect(theme).toContain(`--hsm-${name}:`)
+  })
+
+  it('semantic declarations alias primitives only and retain original responsive values', () => {
+    const theme = read('src/styles/theme.css')
+    const semantic = theme.split('/* Semantic tokens */')[1]
+    expect(semantic).toBeTruthy()
+    for (const declaration of semantic.matchAll(/--hsm-(?!primitive-)[\w-]+:\s*([^;]+);/g)) {
+      expect(declaration[1].trim(), declaration[0]).toMatch(/^var\(--hsm-primitive-[\w-]+\)$/)
+    }
+    for (const value of ['#13448c', '#0d326b', '#082650', '#f8f9f8', '#888a8f', '39.744px', '47.6928px', '10px', '20px', '30px', '50px', '3px', '0 6px 18px #12396820', '20.736px', '24.8832px', '26.4px', '34.32px']) expect(theme).toContain(value)
+    expect(theme).toContain('@media (max-width: 800px)')
+    expect(theme).toContain('@media (max-width: 500px)')
+  })
+})
