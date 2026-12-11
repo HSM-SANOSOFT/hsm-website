@@ -10,4 +10,5 @@
 - Bluehost is strictly read-only. Never send patient/contact data to an external endpoint or log/store it. Keep the three exact `hospitalsm.org` embeds, without inspecting their contents.
 - Keep live URL paths, titles, image alternatives and existing visual identity. Document each parity discrepancy in `docs/parity/`.
 - Do not render Elementor DOM or import its CSS; reusable Angular components reproduce the published content and appearance from the inventory and local captures.
+- Colours, type, spacing, radii and shadows come only from tokens in `src/styles/theme.css`; site consumers use semantic aliases, not primitive values.
 - Use Conventional Branch names: `feature/`, `bugfix/` or `chore/` followed by a lowercase-hyphen description. Agents never push to main, force-push or merge a PR; only `merge-pr.sh` merges, after Raul approves the merge gate. PRs target main.
