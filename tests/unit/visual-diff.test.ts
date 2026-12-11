@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { resolvePriorityPaths, diffPixelRatio, reportRow, imagesToDecode } from '../../scripts/visual-diff.mjs'
+import { resolvePriorityPaths, diffPixelRatio, reportRow, imagesToDecode, safeError } from '../../scripts/visual-diff.mjs'
 
 const readRecords = (folder: string) => readdirSync(resolve(`content/${folder}`)).filter(file => file.endsWith('.json')).map(file => ({ ...JSON.parse(readFileSync(resolve(`content/${folder}`, file), 'utf8')), slug: file.slice(0, -5) }))
 const priority = JSON.parse(readFileSync(resolve('docs/parity/priority-measurements.json'), 'utf8'))
@@ -46,5 +46,10 @@ describe('base-vs-current visual comparison', () => {
     const loadedLazy = { complete: true, loading: 'lazy' }
     const pendingLazy = { complete: false, loading: 'lazy' }
     expect(imagesToDecode([eager, loadedLazy, pendingLazy])).toEqual([eager, loadedLazy])
+  })
+
+  it('does not expose scratch paths or patient values in failure reports', () => {
+    expect(safeError('Build failed /root/scratch/tmp/opencode/hsm-visual-abc/base/dist; patient=sample')).not.toMatch(/\/root\/|patient=sample/)
+    expect(safeError('Build failed /root/scratch/tmp/opencode/hsm-visual-abc/base/dist; patient=sample')).toContain('Build failed')
   })
 })

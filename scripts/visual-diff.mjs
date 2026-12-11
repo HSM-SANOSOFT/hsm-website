@@ -46,6 +46,10 @@ export function imagesToDecode(images) {
   return [...images].filter(image => image.loading !== 'lazy' || image.complete)
 }
 
+export function safeError(message) {
+  return String(message).replace(/\/[^\s;|]+/g, '[local path]').replace(/patient=[^\s;|]+/gi, '[redacted]').replaceAll('|', '/').slice(0, 400)
+}
+
 async function records(folder) {
   const base = join(root, 'content', folder)
   const files = (await readdir(base)).filter(file => file.endsWith('.json'))
@@ -166,7 +170,7 @@ async function main() {
           const [oldData, newData] = await Promise.all([rawPadded(oldPng, width, height), rawPadded(newPng, width, height)])
           rows.push(reportRow({ slug, path, width, before, after, ...diffPixelRatio(oldData, newData, width, height) }))
         } catch (error) {
-          rows.push(reportRow({ slug, path, width, error: error.message.replaceAll('|', '/') }))
+          rows.push(reportRow({ slug, path, width, error: safeError(error.message) }))
           throw error
         }
       }
@@ -181,7 +185,7 @@ async function main() {
     }
     await rm(scratch, { recursive: true, force: true })
     const passes = rows.filter(row => row.endsWith('| PASS |')).length
-    const summary = `# Theme tokens: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${failure.message.replaceAll('|', '/')}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
+    const summary = `# Theme tokens: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
     await writeFile(reportPath, summary)
     console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: docs/parity/theme-tokens-diff.md`)
   }
