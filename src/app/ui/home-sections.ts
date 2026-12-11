@@ -15,7 +15,7 @@ export class QuickAccess { readonly items = input.required<Array<{ title: string
 
 @Component({
   selector: 'app-service-tiles',
-  template: `<div class="service-tiles">@for (tile of tiles(); track tile.title) { <article class="service-tile" [style.background-image]="'linear-gradient(transparent, #061d4099), url(' + tile.src + ')'"><h2>{{ tile.title }}</h2><a href="/contactanos/">Más información</a></article> }</div>`,
+  template: `<div class="service-tiles">@for (tile of tiles(); track tile.title) { <article class="service-tile" [style.background-image]="'linear-gradient(var(--hsm-overlay-clear), var(--hsm-overlay-tile)), url(' + tile.src + ')'"><h2>{{ tile.title }}</h2><a href="/contactanos/">Más información</a></article> }</div>`,
 })
 export class ServiceTiles { readonly tiles = input.required<Array<{ title: string; src: string }>>() }
 
