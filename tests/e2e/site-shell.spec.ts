@@ -31,6 +31,15 @@ test('every current link survives', async ({ page }) => {
   }
 })
 
+test('footer is deep blue with central contact data', async ({ page }) => {
+  await page.goto('/')
+  const footer = page.locator('footer.site-footer')
+  await expect(footer).toHaveCSS('background-color', 'rgb(8, 38, 80)')
+  for (const href of ['tel:+59342404650', 'https://wa.me/593980892296', 'https://www.facebook.com/hospitalsantamariaec', 'https://www.instagram.com/hospitalsantamariaec/', 'https://www.tiktok.com/@hospitalsantamariaec', 'https://www.linkedin.com/company/hospital-santamaria', 'https://www.youtube.com/@hospitalsantamariaec', 'https://x.com/HospiSantamaria', '/nosotros/', '/guia-al-paciente-y-visitante/resultados/', '/contactanos/', '/guia-al-paciente-y-visitante/', '/servicios/', '/cookies/', '/lopd-2/']) {
+    await expect(footer.locator(`a[href="${href}"]`).first()).toBeAttached()
+  }
+})
+
 test.describe('mobile shell', () => {
   test.use({ viewport: { width: 375, height: 812 } })
 
