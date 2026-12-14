@@ -40,7 +40,7 @@ steps:
   - id: approve
     needs: [preview]
     gate: { question: "Raul, review {{ steps.preview.outputs.preview_url }} and approve merging {{ steps.open_pr.outputs.pr_url }}?" }
-    on: { rejected: fail }
+    on: { rejected: { goto: change, max_loops: 3 } }
   - id: merge
     needs: [approve]
     script: { run: merge-pr.sh }
