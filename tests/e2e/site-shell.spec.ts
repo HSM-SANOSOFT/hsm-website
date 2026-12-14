@@ -93,6 +93,8 @@ test.describe('mobile shell', () => {
     expect(geometry.logoWidth).toBeLessThanOrEqual(160)
     expect(geometry.footerHeight).toBeLessThan(500)
     await expect(page.locator('.utility-phone')).toContainText('Call Center')
+    await expect(page.locator('footer.site-footer .footer-contact p').first()).toHaveText('Lorenzo de Garaycoa 3209, Guayaquil, EC')
+    await expect(page.locator('footer.site-footer .footer-contact p').first()).toBeVisible()
     await expect(page.locator('footer.site-footer').getByRole('link', { name: /WhatsApp/ })).toBeVisible()
   })
 
