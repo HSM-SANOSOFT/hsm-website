@@ -68,6 +68,24 @@ test('patient story CTA follows the media on a phone but stays beside it on desk
   expect(desktopCta!.y).toBeLessThan(desktopMedia!.y + desktopMedia!.height)
 })
 
+for (const width of [390, 1440]) {
+  test(`Inicio text links have 44 px hit areas at ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/')
+    for (const selector of ['.specialties-intro a', '.home-f-centres .feature-copy a', '.news-intro a']) {
+      const links = page.locator(selector)
+      const count = await links.count()
+      expect(count, `${selector} should be present`).toBeGreaterThan(0)
+      for (let index = 0; index < count; index++) {
+        const link = links.nth(index)
+        const box = await link.boundingBox()
+        expect(box?.height, `${selector} #${index + 1} at ${width} px`).toBeGreaterThanOrEqual(44)
+        expect(box?.width, `${selector} #${index + 1} at ${width} px`).toBeGreaterThanOrEqual(44)
+      }
+    }
+  })
+}
+
 test('main uses only approved F colors and existing theme text colors', async ({ page }) => {
   await page.goto('/')
   const allowed = new Set(['rgba(0, 0, 0, 0)', 'rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(19, 68, 140)', 'rgb(13, 50, 107)', 'rgb(8, 38, 80)', 'rgb(244, 51, 71)', 'rgb(248, 249, 248)', 'rgb(238, 243, 250)', 'rgb(221, 228, 234)', 'rgb(136, 138, 143)'])

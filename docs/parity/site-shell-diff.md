@@ -1,14 +1,14 @@
 # Site shell: content only: base vs current
 
 - Base: `02e763324f1885a65161b761dfed648efcafc05e`
-- Current: `7f3f8570b4016250e9e3c33df2f49f2dedec9b5b`
+- Current: `66810da2a3945d00cdb78c532bf79bb7e0857c38`
 - First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **36/39 PASS**.
 
 | Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| inicio | / | 375 | 375×9860 | 375×3130 | 1446147 | 0.391115 | FAIL |
+| inicio | / | 375 | 375×9860 | 375×3120 | 1445273 | 0.390878 | FAIL |
 | inicio | / | 768 | 768×5517 | 768×3831 | 2078464 | 0.490544 | FAIL |
 | inicio | / | 1440 | 1440×5697 | 1440×3083 | 3748622 | 0.456944 | FAIL |
 | nosotros | /nosotros/ | 375 | 375×6110 | 375×6110 | 0 | 0.000000 | PASS |
