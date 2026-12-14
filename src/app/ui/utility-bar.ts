@@ -4,6 +4,7 @@ import { SiteButton } from './site-button'
 
 export const ONLINE_SERVICES = [
   { label: 'Autoadmisión', href: '/guia-al-paciente-y-visitante/autoadmision/' },
+  { label: 'Call Center', href: '/call-center/' },
   { label: 'Resultados', href: '/guia-al-paciente-y-visitante/resultados/' },
   { label: 'Subida de informes', href: '/guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/' },
 ] as const

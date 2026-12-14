@@ -1,25 +1,54 @@
-import { Component, inject, signal } from '@angular/core'
 import { DOCUMENT } from '@angular/common'
+import { Component, inject } from '@angular/core'
+import { SITE_CONTACT } from '../domain/site-contact'
+import { SiteButton } from './site-button'
+import { UtilityBar } from './utility-bar'
+
+export const MAIN_LINKS = [
+  { label: 'Inicio', href: '/' },
+  { label: 'Hospital', href: '/nosotros/' },
+  { label: 'Servicios', href: '/servicios/' },
+  { label: 'Nuestros Médicos', href: '/encuentra-a-un-medico/' },
+  { label: 'Pacientes', href: '/guia-al-paciente-y-visitante/' },
+  { label: 'Contactos', href: '/contactanos/' },
+  { label: 'Noticias', href: '/noticia/' },
+  { label: 'Promociones', href: '/promociones/' },
+] as const
 
 @Component({
   selector: 'app-site-header',
+  imports: [SiteButton, UtilityBar],
   template: `<header class="site-header">
-    <div class="utility">
-       <div class="online"><button type="button" (click)="onlineOpen.set(!onlineOpen())" [attr.aria-expanded]="onlineOpen()">SERVICIOS ONLINE</button>
-        @if (onlineOpen()) { <nav aria-label="Servicios en línea"><a href="/guia-al-paciente-y-visitante/autoadmision/">Autoadmision</a><a href="/call-center/">Call Center</a><a href="/guia-al-paciente-y-visitante/resultados/">Resultados</a><a href="/guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/">Subida de informes externos</a></nav> }
-      </div>
-      <nav aria-label="Accesos rápidos"><a href="/contactanos/">Emergencia</a><a href="/encuentra-a-un-medico/">Encuentra un médico</a><a href="/contactanos/">Contáctanos</a><span>Paga una factura</span></nav>
+    <app-utility-bar />
+    <div class="header-main">
+      <a class="header-logo" href="/" aria-label="Hospital Santamaria, inicio"><img src="/media/2024/07/2.-Logo-HSM-2025.webp" alt="Hospital Santamaria" /></a>
+      <nav class="main-navigation" aria-label="Navegación principal">
+        @for (link of links; track link.href) { <a [href]="link.href" [attr.aria-current]="current(link.href)">{{ link.label }}</a> }
+      </nav>
+      <a appButton href="/contactanos/" class="header-appointment">Agenda una cita</a>
     </div>
-    <div class="header-main"><a href="/" aria-label="Hospital Santamaria, inicio"><img src="/media/2024/07/2.-Logo-HSM-2025.webp" alt="Hospital Santamaria" /></a><a class="entry" href="/contactanos/"><span aria-hidden="true">➜</span> Ingreso</a><button type="button" class="mobile-menu-toggle" aria-label="Abrir menú" [attr.aria-expanded]="menuOpen()" (click)="menuOpen.set(!menuOpen())"><span></span><span></span><span></span></button></div>
-    <nav class="main-navigation" [class.is-open]="menuOpen()" aria-label="Navegación principal"><a href="/" [attr.aria-current]="current('/')">Inicio</a><a href="/nosotros/" [attr.aria-current]="current('/nosotros/')">Hospital</a><a href="/servicios/" [attr.aria-current]="current('/servicios/')">Servicios</a><a href="/encuentra-a-un-medico/" [attr.aria-current]="current('/encuentra-a-un-medico/')">Nuestros Médicos</a><a href="/guia-al-paciente-y-visitante/" [attr.aria-current]="current('/guia-al-paciente-y-visitante/')">Pacientes</a><a href="/contactanos/" [attr.aria-current]="current('/contactanos/')">Contactos</a><a href="/noticia/" [attr.aria-current]="current('/noticia/')">Noticias</a><a href="/promociones/" [attr.aria-current]="current('/promociones/')">Promociones</a></nav>
-    <nav class="social-rail" aria-label="Redes sociales"><a href="https://www.facebook.com/hospitalsantamariaec" aria-label="Facebook"><svg aria-hidden="true"><use href="/icons/social.svg#facebook" /></svg></a><a href="https://www.instagram.com/hospitalsantamariaec/" aria-label="Instagram"><svg aria-hidden="true"><use href="/icons/social.svg#instagram" /></svg></a><a href="https://www.tiktok.com/@hospitalsantamariaec" aria-label="TikTok"><svg aria-hidden="true"><use href="/icons/social.svg#tiktok" /></svg></a><a href="https://www.linkedin.com/company/hospital-santamaria" aria-label="LinkedIn"><svg aria-hidden="true"><use href="/icons/social.svg#linkedin" /></svg></a><a href="https://x.com/HospiSantamaria" aria-label="X"><svg aria-hidden="true"><use href="/icons/social.svg#x" /></svg></a><a href="https://www.youtube.com/@hospitalsantamariaec" aria-label="YouTube"><svg aria-hidden="true"><use href="/icons/social.svg#youtube" /></svg></a></nav>
-    <a class="whatsapp-float" href="https://wa.me/593980892296" aria-label="WhatsApp"><svg aria-hidden="true"><use href="/icons/social.svg#whatsapp" /></svg></a>
+    <a class="whatsapp-float" [href]="contact.whatsapp.url" aria-label="WhatsApp"><svg aria-hidden="true"><use href="/icons/social.svg#whatsapp" /></svg></a>
   </header>`,
+  styles: `
+    .site-header { background: var(--hsm-white); }
+    .header-main { max-width: var(--hsm-content-width); min-height: var(--hsm-dimension-98); margin: auto; padding: var(--hsm-dimension-12) var(--hsm-dimension-24); display: flex; align-items: center; gap: var(--hsm-dimension-24); }
+    .header-logo { display: flex; flex: 0 0 auto; align-items: center; min-height: var(--hsm-dimension-44); }
+    .header-logo img { display: block; width: var(--hsm-dimension-220); max-height: var(--hsm-dimension-73); object-fit: contain; }
+    .main-navigation { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: var(--hsm-dimension-8); }
+    .main-navigation a { display: inline-flex; align-items: center; min-height: var(--hsm-dimension-44); color: var(--hsm-blue-pressed); text-decoration: none; font-size: var(--hsm-type-13); font-weight: var(--hsm-weight-semibold); white-space: nowrap; }
+    .main-navigation a:hover, .main-navigation a[aria-current='page'] { color: var(--hsm-blue); text-decoration: underline; text-decoration-color: var(--hsm-shell-red); text-decoration-thickness: var(--hsm-dimension-2); }
+    .whatsapp-float { position: fixed; right: var(--hsm-dimension-18); bottom: var(--hsm-space-2); z-index: 8; display: grid; place-items: center; width: var(--hsm-dimension-48); height: var(--hsm-dimension-48); border-radius: var(--hsm-radius-pill); background: var(--hsm-blue); color: var(--hsm-white); box-shadow: var(--hsm-shadow); }
+    .whatsapp-float svg { width: var(--hsm-dimension-28); height: var(--hsm-dimension-28); fill: currentColor; }
+    .whatsapp-float:hover { background: var(--hsm-blue-hover); color: var(--hsm-white); }
+    @media (max-width: 1200px) { .header-logo img { width: var(--hsm-dimension-188); } .header-main { gap: var(--hsm-dimension-12); } .main-navigation a { font-size: var(--hsm-type-11); } }
+    @media (max-width: 1023px) { .main-navigation, .header-appointment { display: none; } .header-main { justify-content: space-between; } }
+  `,
 })
 export class SiteHeader {
-  readonly onlineOpen = signal(false)
-  readonly menuOpen = signal(false)
+  readonly contact = SITE_CONTACT
+  readonly links = MAIN_LINKS
   private readonly document = inject(DOCUMENT)
+
   current(path: string) {
     const pathname = this.document.location?.pathname ?? ''
     return (pathname.endsWith('/') ? pathname : pathname + '/') === path ? 'page' : null
