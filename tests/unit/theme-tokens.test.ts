@@ -38,9 +38,7 @@ describe('theme token contract', () => {
       const source = read(path)
       if (/(?:css|html|\.ts)$/.test(path)) expect(source, path).not.toMatch(/#[\da-f]{3,8}\b|\b(?:rgb|rgba|hsl|hsla)\(/i)
     }
-    for (const [file, role] of [['src/app/ui/content-block.ts', 'about'], ['src/app/ui/content-block.ts', 'story'], ['src/app/ui/home-sections.ts', 'tile']]) {
-      expect(read(file)).toContain(`linear-gradient(var(--hsm-overlay-clear), var(--hsm-overlay-${role}))`)
-    }
+    expect(read('src/app/ui/content-block.ts')).toContain('linear-gradient(var(--hsm-overlay-clear), var(--hsm-overlay-about))')
   })
 
   it('documents the token contract and the agent usage rule', () => {
