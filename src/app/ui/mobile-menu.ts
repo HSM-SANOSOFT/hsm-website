@@ -1,15 +1,13 @@
 import { DOCUMENT } from '@angular/common'
 import { Component, ElementRef, inject, input, OnDestroy, signal, viewChild } from '@angular/core'
-import { A11yModule } from '@angular/cdk/a11y'
 import { SITE_CONTACT, telHref } from '../domain/site-contact'
 import { ONLINE_SERVICES } from './utility-bar'
 
 @Component({
   selector: 'app-mobile-menu',
-  imports: [A11yModule],
   template: `<button #toggle type="button" class="menu-toggle" aria-label="Abrir menú" [attr.aria-expanded]="open()" (click)="show()"><span></span><span></span><span></span></button>
     @if (open()) {
-      <div class="menu-panel" role="dialog" aria-modal="true" aria-label="Menú" cdkTrapFocus [cdkTrapFocusAutoCapture]="true" (keydown.escape)="close($event)">
+      <div #panel class="menu-panel" role="dialog" aria-modal="true" aria-label="Menú" (keydown)="onKeydown($event)">
         <div class="menu-head"><span>Menú</span><button type="button" aria-label="Cerrar menú" (click)="close()">×</button></div>
         <nav aria-label="Navegación móvil">
           @for (link of links(); track link.href) { <a [href]="link.href" [attr.aria-current]="link.current ? 'page' : null">{{ link.label }}</a> }
@@ -46,12 +44,32 @@ export class MobileMenu implements OnDestroy {
   readonly emergencyHref = telHref(SITE_CONTACT.emergency.tel)
   private readonly document = inject(DOCUMENT)
   private readonly toggle = viewChild<ElementRef<HTMLButtonElement>>('toggle')
+  private readonly panel = viewChild<ElementRef<HTMLElement>>('panel')
   private previousOverflow = ''
 
   show() {
     this.previousOverflow = this.document.body.style.overflow
     this.document.body.style.overflow = 'hidden'
     this.open.set(true)
+    setTimeout(() => this.panel()?.nativeElement.querySelector<HTMLButtonElement>('button')?.focus(), 0)
+  }
+
+  onKeydown(event: KeyboardEvent) {
+    if (event.key === 'Escape') {
+      this.close(event)
+      return
+    }
+    if (event.key !== 'Tab') return
+    const elements = [...(this.panel()?.nativeElement.querySelectorAll<HTMLElement>('a[href], button') ?? [])]
+    const first = elements[0]
+    const last = elements[elements.length - 1]
+    if (event.shiftKey && this.document.activeElement === first) {
+      event.preventDefault()
+      last?.focus()
+    } else if (!event.shiftKey && this.document.activeElement === last) {
+      event.preventDefault()
+      first?.focus()
+    }
   }
 
   close(event?: Event) {

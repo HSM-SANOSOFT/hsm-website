@@ -14,14 +14,6 @@ for (const [width, fontSize] of [[375, '24px'], [768, '20.736px'], [1440, '39.74
   })
 }
 
-for (const width of [375, 768, 1440]) {
-  test(`shared footer title follows source typography at ${width}px`, async ({ page }) => {
-    await page.setViewportSize({ width, height: 900 })
-    await page.goto('/')
-    await expect(page.locator('.footer-intro h2')).toHaveCSS('font-size', '30px')
-  })
-}
-
 test('primary action has visible hover, keyboard focus and pressed states', async ({ page }) => {
   await page.goto('/')
   const action = page.locator('.quick-access .site-cta').first()
@@ -36,7 +28,7 @@ test('primary action has visible hover, keyboard focus and pressed states', asyn
 test('header and footer links remain keyboard-discernible at mobile width', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 900 })
   await page.goto('/')
-  const headerLink = page.locator('.utility nav a').first()
+  const headerLink = page.locator('.utility-phone')
   await headerLink.focus()
   await expect(headerLink).toHaveCSS('outline-style', 'solid')
   const footerLink = page.locator('.footer-main nav a').first()
@@ -58,9 +50,9 @@ test('primary and outline actions visibly distinguish disabled and hover states'
 
 test('shared shell uses branded social icons and preserves footer links', async ({ page }) => {
   await page.goto('/')
-  await expect(page.locator('.social-rail a svg')).toHaveCount(6)
+  await expect(page.locator('.social-rail')).toHaveCount(0)
   await expect(page.locator('.footer-bottom a[aria-label]')).toHaveCount(6)
-  await expect(page.getByRole('link', { name: 'WhatsApp' })).toHaveAttribute('href', /wa\.me\/593980892296/)
+  await expect(page.getByRole('link', { name: 'WhatsApp', exact: true })).toHaveAttribute('href', /wa\.me\/593980892296/)
 })
 
 for (const [width, eyebrow, section, pageTitle, card, mission] of [
@@ -94,12 +86,12 @@ for (const [width, eyebrow, section, pageTitle, card, mission] of [
   })
 }
 
-test('header labels, active navigation and footer CTA use reference shell', async ({ page }) => {
+test('header labels and active navigation use the new shell', async ({ page }) => {
   await page.goto('/servicios/')
-  await expect(page.locator('.online button')).toHaveText('SERVICIOS ONLINE')
+  await expect(page.locator('.utility-services')).toContainText('Resultados')
   await expect(page.locator('.main-navigation a[href="/servicios/"]')).toHaveAttribute('aria-current', 'page')
-  await expect(page.locator('.header-main .entry')).toContainText('Ingreso')
-  await expect(page.locator('.footer-action')).toContainText('Agenda una cita')
+  await expect(page.locator('.utility-entry')).toContainText('Ingreso')
+  await expect(page.locator('.header-appointment')).toContainText('Agenda una cita')
   await expect(page.locator('.footer-main nav').first()).toContainText('Perfil corporativo')
 })
 
@@ -115,10 +107,8 @@ test('contact information is not turned into buttons', async ({ page }) => {
   await expect(page.locator('.page-layout .icon-list', { hasText: '24 horas' }).locator('a')).toHaveText('0983342724')
 })
 
-test('footer intro and quick access actions retain functional labels and icons', async ({ page }) => {
+test('quick access actions retain functional labels', async ({ page }) => {
   await page.goto('/')
-  await expect(page.locator('.footer-intro img.footer-mark')).toBeVisible()
-  await expect(page.locator('.footer-intro')).toContainText('7:30 am a 17:00 pm')
   await expect(page.locator('.quick-access .site-cta').first()).toContainText('Saca una cita')
   await expect(page.locator('.quick-access .site-cta').first()).toHaveAttribute('href', '/contactanos/')
 })
