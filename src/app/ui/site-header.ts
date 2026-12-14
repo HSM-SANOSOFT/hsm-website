@@ -32,18 +32,20 @@ export const MAIN_LINKS = [
     <a class="whatsapp-float" [href]="contact.whatsapp.url" aria-label="WhatsApp"><svg aria-hidden="true"><use href="/icons/social.svg#whatsapp" /></svg></a>
   </header>`,
   styles: `
-    .site-header { background: var(--hsm-white); }
-    .header-main { max-width: var(--hsm-content-width); min-height: var(--hsm-dimension-98); margin: auto; padding: var(--hsm-dimension-12) var(--hsm-dimension-24); display: flex; align-items: center; gap: var(--hsm-dimension-24); }
+     .site-header { background: var(--hsm-white); }
+     .header-main { max-width: var(--hsm-dimension-1280); min-height: var(--hsm-dimension-90); margin: auto; padding: var(--hsm-dimension-16) var(--hsm-dimension-32); display: flex; align-items: center; gap: var(--hsm-dimension-24); }
     .header-logo { display: flex; flex: 0 0 auto; align-items: center; min-height: var(--hsm-dimension-44); }
-    .header-logo img { display: block; width: var(--hsm-dimension-220); max-height: var(--hsm-dimension-73); object-fit: contain; }
-    .main-navigation { display: flex; flex: 1; align-items: center; justify-content: space-between; gap: var(--hsm-dimension-8); }
-    .main-navigation a { display: inline-flex; align-items: center; min-height: var(--hsm-dimension-44); color: var(--hsm-blue-pressed); text-decoration: none; font-size: var(--hsm-type-13); font-weight: var(--hsm-weight-semibold); white-space: nowrap; }
+     .header-logo img { display: block; width: var(--hsm-dimension-200); max-height: var(--hsm-dimension-56); object-fit: contain; }
+     .main-navigation { display: flex; flex: 1; align-items: center; justify-content: flex-end; gap: var(--hsm-dimension-16); }
+     .main-navigation a { display: inline-flex; align-items: center; min-height: var(--hsm-dimension-44); color: var(--hsm-blue-pressed); text-decoration: none; font-size: var(--hsm-type-14); font-weight: var(--hsm-weight-medium); white-space: nowrap; }
+     .header-appointment { border-radius: var(--hsm-dimension-12); }
     .main-navigation a:hover, .main-navigation a[aria-current='page'] { color: var(--hsm-blue); text-decoration: underline; text-decoration-color: var(--hsm-shell-red); text-decoration-thickness: var(--hsm-dimension-2); }
     .whatsapp-float { position: fixed; right: var(--hsm-dimension-18); bottom: var(--hsm-space-2); z-index: 8; display: grid; place-items: center; width: var(--hsm-dimension-48); height: var(--hsm-dimension-48); border-radius: var(--hsm-radius-pill); background: var(--hsm-blue); color: var(--hsm-white); box-shadow: var(--hsm-shadow); }
     .whatsapp-float svg { width: var(--hsm-dimension-28); height: var(--hsm-dimension-28); fill: currentColor; }
     .whatsapp-float:hover { background: var(--hsm-blue-hover); color: var(--hsm-white); }
-    @media (max-width: 1200px) { .header-logo img { width: var(--hsm-dimension-188); } .header-main { gap: var(--hsm-dimension-12); } .main-navigation a { font-size: var(--hsm-type-11); } }
-    @media (max-width: 1023px) { .main-navigation, .header-appointment { display: none; } .header-main { justify-content: space-between; } }
+     @media (max-width: 1200px) { .header-logo img { width: var(--hsm-dimension-188); } .header-main { gap: var(--hsm-dimension-12); } .main-navigation { gap: var(--hsm-dimension-8); } .main-navigation a { font-size: var(--hsm-type-11); } }
+     @media (max-width: 1023px) { .main-navigation, .header-appointment { display: none; } .header-main { justify-content: space-between; } }
+     @media (max-width: 767px) { .header-main { min-height: var(--hsm-dimension-69); padding: var(--hsm-dimension-12) var(--hsm-dimension-16); } .header-logo img { width: var(--hsm-dimension-150); max-height: var(--hsm-dimension-44); } }
   `,
 })
 export class SiteHeader {

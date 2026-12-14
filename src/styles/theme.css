@@ -46,6 +46,7 @@
   --hsm-primitive-border-card: #c5cbd3;
   --hsm-primitive-quick-line: #f43347;
   --hsm-primitive-shell-surface: #eef3fa;
+  --hsm-primitive-shell-footer-text: #c7d5ea;
   --hsm-primitive-quick-pressed: #e6eef9;
   --hsm-primitive-border-partner: #d5d8db;
   --hsm-primitive-video-dark: #111;
@@ -75,6 +76,7 @@
   --hsm-primitive-type-18: 18px;
   --hsm-primitive-type-18-72: 18.72px;
   --hsm-primitive-type-19: 19px;
+  --hsm-primitive-type-20: 20px;
   --hsm-primitive-type-21: 21px;
   --hsm-primitive-type-22: 22px;
   --hsm-primitive-type-23: 23px;
@@ -128,6 +130,7 @@
   --hsm-primitive-dimension-61: 61px;
   --hsm-primitive-dimension-64: 64px;
   --hsm-primitive-dimension-65: 65px;
+  --hsm-primitive-dimension-69: 69px;
   --hsm-primitive-dimension-70: 70px;
   --hsm-primitive-dimension-72: 72px;
   --hsm-primitive-dimension-73: 73px;
@@ -254,6 +257,7 @@
   --hsm-primitive-dimension-1200: 1200px;
   --hsm-primitive-dimension-1230: 1230px;
   --hsm-primitive-dimension-1240: 1240px;
+  --hsm-primitive-dimension-1280: 1280px;
   --hsm-primitive-dimension-1300: 1300px;
   --hsm-primitive-dimension-1427: 1427px;
   --hsm-primitive-dimension-1434: 1434px;
@@ -319,6 +323,7 @@
   --hsm-quick-line: var(--hsm-primitive-quick-line);
   --hsm-shell-red: var(--hsm-primitive-quick-line);
   --hsm-shell-surface: var(--hsm-primitive-shell-surface);
+  --hsm-shell-footer-text: var(--hsm-primitive-shell-footer-text);
   --hsm-quick-pressed: var(--hsm-primitive-quick-pressed);
   --hsm-border-partner: var(--hsm-primitive-border-partner);
   --hsm-video-dark: var(--hsm-primitive-video-dark);
@@ -348,6 +353,7 @@
   --hsm-type-18: var(--hsm-primitive-type-18);
   --hsm-type-18-72: var(--hsm-primitive-type-18-72);
   --hsm-type-19: var(--hsm-primitive-type-19);
+  --hsm-type-20: var(--hsm-primitive-type-20);
   --hsm-type-21: var(--hsm-primitive-type-21);
   --hsm-type-22: var(--hsm-primitive-type-22);
   --hsm-type-23: var(--hsm-primitive-type-23);
@@ -401,6 +407,7 @@
   --hsm-dimension-61: var(--hsm-primitive-dimension-61);
   --hsm-dimension-64: var(--hsm-primitive-dimension-64);
   --hsm-dimension-65: var(--hsm-primitive-dimension-65);
+  --hsm-dimension-69: var(--hsm-primitive-dimension-69);
   --hsm-dimension-70: var(--hsm-primitive-dimension-70);
   --hsm-dimension-72: var(--hsm-primitive-dimension-72);
   --hsm-dimension-73: var(--hsm-primitive-dimension-73);
@@ -527,6 +534,7 @@
   --hsm-dimension-1200: var(--hsm-primitive-dimension-1200);
   --hsm-dimension-1230: var(--hsm-primitive-dimension-1230);
   --hsm-dimension-1240: var(--hsm-primitive-dimension-1240);
+  --hsm-dimension-1280: var(--hsm-primitive-dimension-1280);
   --hsm-dimension-1300: var(--hsm-primitive-dimension-1300);
   --hsm-dimension-1427: var(--hsm-primitive-dimension-1427);
   --hsm-dimension-1434: var(--hsm-primitive-dimension-1434);

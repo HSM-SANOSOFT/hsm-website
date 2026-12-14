@@ -17,19 +17,19 @@ export const ONLINE_SERVICES = [
       @for (service of services; track service.href) { <a [href]="service.href">{{ service.label }}</a> }
     </nav>
     <div class="utility-contact"><a class="utility-entry" href="/contactanos/">Ingreso</a>
-      <a class="utility-phone" [href]="callHref">{{ contact.callCenter.label }}</a>
+       <a class="utility-phone" [href]="callHref">Call Center {{ contact.callCenter.label }}</a>
       <a appButton variant="emergency" [href]="emergencyHref">Emergencia</a>
     </div>
   </div></div>`,
   styles: `
     .utility-bar { background: var(--hsm-white); border-bottom: 1px solid var(--hsm-line); }
-    .utility-inner { max-width: var(--hsm-content-width); min-height: var(--hsm-dimension-56); margin: auto; padding: 0 var(--hsm-dimension-24); display: flex; align-items: center; justify-content: space-between; gap: var(--hsm-space-2); }
+     .utility-inner { max-width: var(--hsm-dimension-1280); min-height: var(--hsm-dimension-56); margin: auto; padding: 0 var(--hsm-dimension-32); display: flex; align-items: center; justify-content: space-between; gap: var(--hsm-space-2); }
     .utility-services, .utility-contact { display: flex; align-items: center; gap: var(--hsm-space-2); }
-    .utility-bar a:not(.btn) { display: inline-flex; align-items: center; min-height: var(--hsm-dimension-44); color: var(--hsm-blue-pressed); text-decoration: none; font-size: var(--hsm-type-12); font-weight: var(--hsm-weight-medium); white-space: nowrap; }
+     .utility-bar a:not(.btn) { display: inline-flex; align-items: center; min-height: var(--hsm-dimension-44); color: var(--hsm-blue-pressed); text-decoration: none; font-size: var(--hsm-type-14); font-weight: var(--hsm-weight-regular); white-space: nowrap; }
     .utility-bar a:hover { text-decoration: underline; }
-    .utility-phone { font-weight: var(--hsm-weight-bold) !important; }
-    @media (max-width: 1150px) { .utility-services { gap: var(--hsm-space-1); } .utility-inner { padding-inline: var(--hsm-dimension-16); } }
-    @media (max-width: 767px) { .utility-services, .utility-entry { display: none !important; } .utility-inner { justify-content: space-between; padding-inline: var(--hsm-dimension-16); } .utility-contact { width: 100%; justify-content: space-between; gap: var(--hsm-dimension-8); } }
+     .utility-phone { font-weight: var(--hsm-weight-semibold) !important; }
+     @media (max-width: 1150px) { .utility-services { gap: var(--hsm-space-1); } .utility-bar a:not(.btn) { font-size: var(--hsm-type-12); } .utility-inner { padding-inline: var(--hsm-dimension-16); } }
+     @media (max-width: 767px) { .utility-services, .utility-entry { display: none !important; } .utility-inner { justify-content: space-between; padding-inline: var(--hsm-dimension-16); } .utility-bar a:not(.btn) { font-size: var(--hsm-type-13); } .utility-contact { width: 100%; justify-content: space-between; gap: var(--hsm-dimension-8); } }
   `,
 })
 export class UtilityBar {

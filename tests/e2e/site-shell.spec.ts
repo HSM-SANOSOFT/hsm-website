@@ -31,6 +31,30 @@ test('every current link survives', async ({ page }) => {
   }
 })
 
+test('desktop shell follows F spacing and hierarchy', async ({ page }) => {
+  await page.goto('/')
+  const shell = await page.evaluate(() => {
+    const utility = document.querySelector<HTMLElement>('.utility-bar')!
+    const header = document.querySelector<HTMLElement>('header.site-header')!
+    const logo = document.querySelector<HTMLElement>('.header-logo')!
+    const nav = document.querySelector<HTMLElement>('.main-navigation')!
+    const footer = document.querySelector<HTMLElement>('footer.site-footer')!
+    return {
+      utilityHeight: utility.getBoundingClientRect().height,
+      headerHeight: header.getBoundingClientRect().height - utility.getBoundingClientRect().height,
+      logoLeft: logo.getBoundingClientRect().left,
+      navSize: parseFloat(getComputedStyle(nav.querySelector('a')!).fontSize),
+      footerHeight: footer.getBoundingClientRect().height,
+    }
+  })
+  expect(shell.utilityHeight).toBeGreaterThanOrEqual(57)
+  expect(shell.headerHeight).toBeGreaterThanOrEqual(88)
+  expect(shell.logoLeft).toBeGreaterThanOrEqual(108)
+  expect(shell.navSize).toBeGreaterThanOrEqual(13)
+  expect(shell.footerHeight).toBeLessThan(480)
+  await expect(page.locator('.utility-phone')).toContainText('Call Center')
+})
+
 test('footer is deep blue with central contact data', async ({ page }) => {
   await page.goto('/')
   const footer = page.locator('footer.site-footer')
@@ -46,6 +70,23 @@ test.describe('mobile shell', () => {
   test('no horizontal overflow', async ({ page }) => {
     await page.goto('/')
     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+  })
+
+  test('phone shell follows F proportions without hiding its contact links', async ({ page }) => {
+    await page.setViewportSize({ width: 390, height: 844 })
+    await page.goto('/')
+    const geometry = await page.evaluate(() => ({
+      utilityHeight: document.querySelector('.utility-bar')!.getBoundingClientRect().height,
+      headerHeight: document.querySelector('.header-main')!.getBoundingClientRect().height,
+      logoWidth: document.querySelector('.header-logo img')!.getBoundingClientRect().width,
+      footerHeight: document.querySelector('footer.site-footer')!.getBoundingClientRect().height,
+    }))
+    expect(geometry.utilityHeight).toBe(57)
+    expect(geometry.headerHeight).toBeLessThanOrEqual(72)
+    expect(geometry.logoWidth).toBeLessThanOrEqual(160)
+    expect(geometry.footerHeight).toBeLessThan(500)
+    await expect(page.locator('.utility-phone')).toContainText('Call Center')
+    await expect(page.locator('footer.site-footer').getByRole('link', { name: /WhatsApp/ })).toBeVisible()
   })
 
   test('menu opens with every main link', async ({ page }) => {
