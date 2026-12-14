@@ -1,7 +1,7 @@
 # Site shell: content only: base vs current
 
 - Base: `b9e55279bfd581b7fe16ad5d8b409b77f42e97cd`
-- Current: `567e9083905a0a5faf5f0695a2c4d063ebd0fe9e`
+- Current: `422f5e5dc0959bc191aa1fc3045e9840b95821c5`
 - First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **39/39 PASS**.

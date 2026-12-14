@@ -46,7 +46,6 @@
   --hsm-primitive-border-card: #c5cbd3;
   --hsm-primitive-quick-line: #f43347;
   --hsm-primitive-shell-surface: #eef3fa;
-  --hsm-primitive-shell-footer-text: #c7d5ea;
   --hsm-primitive-quick-pressed: #e6eef9;
   --hsm-primitive-border-partner: #d5d8db;
   --hsm-primitive-video-dark: #111;
@@ -323,7 +322,7 @@
   --hsm-quick-line: var(--hsm-primitive-quick-line);
   --hsm-shell-red: var(--hsm-primitive-quick-line);
   --hsm-shell-surface: var(--hsm-primitive-shell-surface);
-  --hsm-shell-footer-text: var(--hsm-primitive-shell-footer-text);
+  --hsm-shell-footer-text: var(--hsm-primitive-white);
   --hsm-quick-pressed: var(--hsm-primitive-quick-pressed);
   --hsm-border-partner: var(--hsm-primitive-border-partner);
   --hsm-video-dark: var(--hsm-primitive-video-dark);

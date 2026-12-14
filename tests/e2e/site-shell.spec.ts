@@ -64,6 +64,13 @@ test('footer is deep blue with central contact data', async ({ page }) => {
   }
 })
 
+test('footer secondary text uses an approved white foreground', async ({ page }) => {
+  await page.goto('/')
+  const footer = page.locator('footer.site-footer')
+  await expect(footer.locator('.footer-contact p').first()).toHaveCSS('color', 'rgb(255, 255, 255)')
+  await expect(footer.locator('.footer-contact a').first()).toHaveCSS('color', 'rgb(255, 255, 255)')
+})
+
 test.describe('mobile shell', () => {
   test.use({ viewport: { width: 375, height: 812 } })
 
