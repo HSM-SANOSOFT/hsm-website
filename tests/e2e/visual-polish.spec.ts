@@ -31,7 +31,7 @@ test('header and footer links remain keyboard-discernible at mobile width', asyn
   const headerLink = page.locator('.utility-phone')
   await headerLink.focus()
   await expect(headerLink).toHaveCSS('outline-style', 'solid')
-  const footerLink = page.locator('.footer-main nav a').first()
+  const footerLink = page.locator('.footer-quick a').first()
   await footerLink.focus()
   await expect(footerLink).toHaveCSS('outline-style', 'solid')
 })

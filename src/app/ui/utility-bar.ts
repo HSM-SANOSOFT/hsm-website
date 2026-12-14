@@ -29,6 +29,7 @@ export const ONLINE_SERVICES = [
     .utility-bar a:hover { text-decoration: underline; }
      .utility-phone { font-weight: var(--hsm-weight-semibold) !important; }
      @media (max-width: 1150px) { .utility-services { gap: var(--hsm-space-1); } .utility-bar a:not(.btn) { font-size: var(--hsm-type-12); } .utility-inner { padding-inline: var(--hsm-dimension-16); } }
+     @media (min-width: 768px) and (max-width: 1023px) { .utility-services { display: none; } }
      @media (max-width: 767px) { .utility-services, .utility-entry { display: none !important; } .utility-inner { justify-content: space-between; padding-inline: var(--hsm-dimension-16); } .utility-bar a:not(.btn) { font-size: var(--hsm-type-13); } .utility-contact { width: 100%; justify-content: space-between; gap: var(--hsm-dimension-8); } }
   `,
 })
