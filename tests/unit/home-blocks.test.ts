@@ -58,6 +58,27 @@ it('reverses feature media, labels a missing image and renders news', () => {
   expect(fixture.nativeElement.querySelector('app-story-band [role="img"]').getAttribute('aria-label')).toContain('Video')
 })
 
+@Component({ imports: [FeatureBlock], template: `<app-feature-block eyebrow="Centro de excelencia" heading="Cirugía Bariátrica" text="Un nuevo comienzo para una vida saludable" href="/servicios/cirugia-bariatrica/" linkLabel="Un nuevo comienzo para una vida saludable" [media]="{ src: null, alt: 'Cirugía bariátrica' }"/><app-feature-block eyebrow="Centro de excelencia" heading="Cirugía Mínimamente Invasiva" text="Conoce el centro" href="/servicios/" linkLabel="Conoce el centro" [media]="{ src: null, alt: 'Cirugía mínimamente invasiva' }"/>` })
+class MatchingFeatureCopyHost {}
+
+it('shows each centre link phrase once when its description is identical', () => {
+  const fixture = TestBed.createComponent(MatchingFeatureCopyHost)
+  fixture.detectChanges()
+  const blocks: HTMLElement[] = Array.from(fixture.nativeElement.querySelectorAll('app-feature-block'))
+  expect(blocks[0].textContent?.match(/Un nuevo comienzo para una vida saludable/g)).toHaveLength(1)
+  expect(blocks[1].textContent?.match(/Conoce el centro/g)).toHaveLength(1)
+  expect(blocks[0].querySelector('a')?.getAttribute('href')).toBe('/servicios/cirugia-bariatrica/')
+  expect(blocks[1].querySelector('a')?.getAttribute('href')).toBe('/servicios/')
+})
+
+it('keeps a distinct feature description above its link', () => {
+  const fixture = TestBed.createComponent(FeaturesHost)
+  fixture.detectChanges()
+  const block: HTMLElement = fixture.nativeElement.querySelector('app-feature-block')
+  expect(block.querySelector('p')?.textContent).toBe('Atención')
+  expect(block.querySelector('a')?.textContent).toContain('Conoce el centro')
+})
+
 @Component({ imports: [Stat], template: '<app-stat label="ISO · AIMIS Latin America" caption="Calidad certificada" />' })
 class CertificationHost {}
 

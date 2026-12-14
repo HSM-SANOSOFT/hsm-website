@@ -54,6 +54,20 @@ test('phone grid and page height match the compact F direction', async ({ page, 
   expect(height, JSON.stringify({ referenceHeight, sections, shell })).toBeLessThanOrEqual(referenceHeight * 1.1)
 })
 
+test('patient story CTA follows the media on a phone but stays beside it on desktop', async ({ page }) => {
+  await page.setViewportSize({ width: 390, height: 844 })
+  await page.goto('/')
+  const media = page.locator('app-story-band .story-media')
+  const cta = page.locator('app-story-band a')
+  const phoneMedia = await media.boundingBox()
+  const phoneCta = await cta.boundingBox()
+  expect(phoneCta!.y).toBeGreaterThanOrEqual(phoneMedia!.y + phoneMedia!.height)
+  await page.setViewportSize({ width: 1440, height: 900 })
+  const desktopMedia = await media.boundingBox()
+  const desktopCta = await cta.boundingBox()
+  expect(desktopCta!.y).toBeLessThan(desktopMedia!.y + desktopMedia!.height)
+})
+
 test('main uses only approved F colors and existing theme text colors', async ({ page }) => {
   await page.goto('/')
   const allowed = new Set(['rgba(0, 0, 0, 0)', 'rgb(0, 0, 0)', 'rgb(255, 255, 255)', 'rgb(19, 68, 140)', 'rgb(13, 50, 107)', 'rgb(8, 38, 80)', 'rgb(244, 51, 71)', 'rgb(248, 249, 248)', 'rgb(238, 243, 250)', 'rgb(221, 228, 234)', 'rgb(136, 138, 143)'])

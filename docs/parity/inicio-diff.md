@@ -1,16 +1,16 @@
 # Inicio redesign: content-only base versus current
 
 - Base: `02e763324f1885a65161b761dfed648efcafc05e`
-- Current: `73bdba68dd65feff000d27e561ebcba21bd32ca0`
+- Current committed baseline: `7f3f8570b4016250e9e3c33df2f49f2dedec9b5b`; the working-tree review fixes are included in these captures.
 - First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **36/36 unchanged-route captures PASS** (zero differing pixels at 375, 768 and 1440 px). The three Inicio captures are intentional differences: the old layout is replaced by direction F. The comparison tool returns nonzero because it also counts Inicio, and writes its raw report to `docs/parity/site-shell-diff.md`.
 
 | Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| inicio | / | 375 | 375×9860 | 375×3142 | 1454230 | 0.393301 | FAIL |
-| inicio | / | 768 | 768×5517 | 768×3819 | 2076086 | 0.489983 | FAIL |
-| inicio | / | 1440 | 1440×5697 | 1440×3083 | 3749362 | 0.457034 | FAIL |
+| inicio | / | 375 | 375×9860 | 375×3130 | 1446147 | 0.391115 | FAIL |
+| inicio | / | 768 | 768×5517 | 768×3831 | 2078464 | 0.490544 | FAIL |
+| inicio | / | 1440 | 1440×5697 | 1440×3083 | 3748622 | 0.456944 | FAIL |
 | nosotros | /nosotros/ | 375 | 375×6110 | 375×6110 | 0 | 0.000000 | PASS |
 | nosotros | /nosotros/ | 768 | 768×5073 | 768×5073 | 0 | 0.000000 | PASS |
 | nosotros | /nosotros/ | 1440 | 1440×6129 | 1440×6129 | 0 | 0.000000 | PASS |
