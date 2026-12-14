@@ -2,7 +2,7 @@
 import '@angular/compiler'
 import { Component, Input } from '@angular/core'
 import { TestBed } from '@angular/core/testing'
-import { beforeAll, expect, it } from 'vitest'
+import { beforeAll, expect, it, vi } from 'vitest'
 import { Eyebrow } from '../../src/app/ui/eyebrow'
 import { SectionHeading } from '../../src/app/ui/section-heading'
 import { QuickAccessCard } from '../../src/app/ui/home/quick-access-card'
@@ -47,6 +47,48 @@ it('renders stats with the final accessible value under reduced motion', () => {
   const stat = fixture.nativeElement.querySelector('app-stat')
   expect(stat.getAttribute('aria-label')).toBe('70+ Camas hospitalarias')
   expect(stat.textContent).toContain('70+')
+})
+
+it('starts counting only after at least half the stat is visible', async () => {
+  let notify!: IntersectionObserverCallback
+  const disconnect = vi.fn()
+  const scheduleFrame = vi.fn(() => 1)
+  vi.stubGlobal('IntersectionObserver', class {
+    constructor(callback: IntersectionObserverCallback) { notify = callback }
+    observe() {}
+    disconnect = disconnect
+  })
+  vi.stubGlobal('requestAnimationFrame', scheduleFrame)
+  vi.stubGlobal('matchMedia', () => ({ matches: false }))
+
+  try {
+    const fixture = TestBed.createComponent(FeaturesHost)
+    fixture.detectChanges()
+    await fixture.whenStable()
+    const stat: HTMLElement = fixture.nativeElement.querySelector('app-stat')
+    const entry = (ratio: number): IntersectionObserverEntry => ({
+      target: stat,
+      isIntersecting: true,
+      intersectionRatio: ratio,
+      boundingClientRect: stat.getBoundingClientRect(),
+      intersectionRect: stat.getBoundingClientRect(),
+      rootBounds: null,
+      time: 0,
+    })
+    scheduleFrame.mockClear()
+
+    notify([entry(0.49)], {} as IntersectionObserver)
+    expect(stat.querySelector('strong')?.textContent).toBe('70+')
+    expect(scheduleFrame).not.toHaveBeenCalled()
+    expect(disconnect).not.toHaveBeenCalled()
+
+    notify([entry(0.5)], {} as IntersectionObserver)
+    expect(scheduleFrame).toHaveBeenCalledOnce()
+    expect(disconnect).toHaveBeenCalledOnce()
+    fixture.destroy()
+  } finally {
+    vi.unstubAllGlobals()
+  }
 })
 
 it('reverses feature media, labels a missing image and renders news', () => {

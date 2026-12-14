@@ -16,7 +16,7 @@ export class Stat implements OnDestroy {
     afterNextRender(() => {
       if (this.value == null || typeof IntersectionObserver === 'undefined' || window.matchMedia('(prefers-reduced-motion: reduce)').matches) return
       this.observer = new IntersectionObserver(entries => {
-        if (!entries.some(entry => entry.isIntersecting)) return
+        if (!entries.some(entry => entry.isIntersecting && entry.intersectionRatio >= .5)) return
         this.observer?.disconnect()
         const final = this.value!
         const started = performance.now()
