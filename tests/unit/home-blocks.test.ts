@@ -7,6 +7,10 @@ import { Eyebrow } from '../../src/app/ui/eyebrow'
 import { SectionHeading } from '../../src/app/ui/section-heading'
 import { QuickAccessCard } from '../../src/app/ui/home/quick-access-card'
 import { SpecialtyTile } from '../../src/app/ui/home/specialty-tile'
+import { FeatureBlock } from '../../src/app/ui/home/feature-block'
+import { Stat } from '../../src/app/ui/home/stat'
+import { StoryBand } from '../../src/app/ui/home/story-band'
+import { NewsItem } from '../../src/app/ui/home/news-item'
 
 @Component({ imports: [Eyebrow, SectionHeading, QuickAccessCard, SpecialtyTile], template: `<app-eyebrow tone="dark">Historias</app-eyebrow><app-section-heading eyebrow="Especialidades" heading="Nuestros doctores" [level]="level" /><a appQuickAccess title="Emergencia" caption="Llámanos" [emergency]="true" href="/contactanos/"></a><a appSpecialtyTile name="Cirugía" href="/servicios/"></a>` })
 class BlocksHost { @Input() level: 2 | 3 = 2 }
@@ -32,4 +36,24 @@ it('uses an h3 for a nested section heading', () => {
   fixture.componentRef.setInput('level', 3)
   fixture.detectChanges()
   expect(fixture.nativeElement.querySelector('app-section-heading h3')?.textContent).toContain('Nuestros doctores')
+})
+
+@Component({ imports: [Stat, FeatureBlock, NewsItem, StoryBand], template: `<app-stat [value]="70" suffix="+" label="Camas hospitalarias"/><app-feature-block eyebrow="Centro de excelencia" heading="Cirugía" text="Atención" href="/servicios/" linkLabel="Conoce el centro" [media]="{ src: null, alt: 'Imagen pendiente' }" [reverse]="true"/><a appNewsItem title="Noticias" date="27 de octubre de 2025" image="" href="/noticia/"></a><app-story-band [stories]="{ heading: 'Historias', text: 'Texto', moreHref: '/noticia/', cards: [{title: 'Historia', image: ''}] }"/>` })
+class FeaturesHost {}
+
+it('renders stats with the final accessible value under reduced motion', () => {
+  const fixture = TestBed.createComponent(FeaturesHost)
+  fixture.detectChanges()
+  const stat = fixture.nativeElement.querySelector('app-stat')
+  expect(stat.getAttribute('aria-label')).toBe('70+ Camas hospitalarias')
+  expect(stat.textContent).toContain('70+')
+})
+
+it('reverses feature media, labels a missing image and renders news', () => {
+  const fixture = TestBed.createComponent(FeaturesHost)
+  fixture.detectChanges()
+  expect(fixture.nativeElement.querySelector('app-feature-block').classList.contains('feature--reverse')).toBe(true)
+  expect(fixture.nativeElement.querySelector('app-feature-block [role="img"]').getAttribute('aria-label')).toBe('Imagen pendiente')
+  expect(fixture.nativeElement.querySelector('a[appNewsItem]').textContent).toContain('27 de octubre de 2025')
+  expect(fixture.nativeElement.querySelector('app-story-band [role="img"]').getAttribute('aria-label')).toContain('Video')
 })
