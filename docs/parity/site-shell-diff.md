@@ -1,7 +1,7 @@
 # Site shell: content only: base vs current
 
 - Base: `b9e55279bfd581b7fe16ad5d8b409b77f42e97cd`
-- Current: `474d8cade0cba6401e46f0ee2a325b1836f15679`
+- Current: `e18370a372ae8920101a4368d1be4ea71c1c6eeb`
 - First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **39/39 PASS**.
@@ -16,7 +16,7 @@
 | nosotros | /nosotros/ | 1440 | 1440×6129 | 1440×6129 | 0 | 0.000000 | PASS |
 | servicios | /servicios/ | 375 | 375×6286 | 375×6286 | 5 | 0.000002 | PASS |
 | servicios | /servicios/ | 768 | 768×3361 | 768×3361 | 3 | 0.000001 | PASS |
-| servicios | /servicios/ | 1440 | 1440×3220 | 1440×3220 | 7 | 0.000002 | PASS |
+| servicios | /servicios/ | 1440 | 1440×3220 | 1440×3220 | 2 | 0.000000 | PASS |
 | cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 375 | 375×8372 | 375×8372 | 375 | 0.000119 | PASS |
 | cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 768 | 768×7330 | 768×7330 | 0 | 0.000000 | PASS |
 | cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 1440 | 1440×7360 | 1440×7360 | 0 | 0.000000 | PASS |
