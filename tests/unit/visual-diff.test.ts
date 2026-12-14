@@ -1,7 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
-import { resolvePriorityPaths, diffPixelRatio, reportRow, imagesToDecode, safeError } from '../../scripts/visual-diff.mjs'
+import { resolvePriorityPaths, diffPixelRatio, reportRow, imagesToDecode, safeError, parseArgs } from '../../scripts/visual-diff.mjs'
 
 const readRecords = (folder: string) => readdirSync(resolve(`content/${folder}`)).filter(file => file.endsWith('.json')).map(file => ({ ...JSON.parse(readFileSync(resolve(`content/${folder}`, file), 'utf8')), slug: file.slice(0, -5) }))
 const priority = JSON.parse(readFileSync(resolve('docs/parity/priority-measurements.json'), 'utf8'))
@@ -9,6 +9,11 @@ const pages = readRecords('pages')
 const doctors = readRecords('doctors')
 
 describe('base-vs-current visual comparison', () => {
+  it('visual diff accepts an element selector', () => {
+    expect(parseArgs(['abc123', '--element', 'main'])).toEqual({ baseRef: 'abc123', element: 'main' })
+    expect(parseArgs(['abc123'])).toEqual({ baseRef: 'abc123', element: null })
+    expect(() => parseArgs(['abc123', '--element'])).toThrow(/usage/i)
+  })
   it('resolves all 13 unique public routes, including home and deep doctor paths', () => {
     const routes = resolvePriorityPaths(priority, pages, doctors)
     expect(routes).toHaveLength(13)

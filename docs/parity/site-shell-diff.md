@@ -1,0 +1,49 @@
+# Site shell: content only: base vs current
+
+- Base: `b9e55279bfd581b7fe16ad5d8b409b77f42e97cd`
+- Current: `474d8cade0cba6401e46f0ee2a325b1836f15679`
+- First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
+- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
+- Result: **39/39 PASS**.
+
+| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
+| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
+| inicio | / | 375 | 375×9860 | 375×9860 | 0 | 0.000000 | PASS |
+| inicio | / | 768 | 768×5517 | 768×5517 | 0 | 0.000000 | PASS |
+| inicio | / | 1440 | 1440×5697 | 1440×5697 | 0 | 0.000000 | PASS |
+| nosotros | /nosotros/ | 375 | 375×6110 | 375×6110 | 0 | 0.000000 | PASS |
+| nosotros | /nosotros/ | 768 | 768×5073 | 768×5073 | 0 | 0.000000 | PASS |
+| nosotros | /nosotros/ | 1440 | 1440×6129 | 1440×6129 | 0 | 0.000000 | PASS |
+| servicios | /servicios/ | 375 | 375×6286 | 375×6286 | 5 | 0.000002 | PASS |
+| servicios | /servicios/ | 768 | 768×3361 | 768×3361 | 3 | 0.000001 | PASS |
+| servicios | /servicios/ | 1440 | 1440×3220 | 1440×3220 | 7 | 0.000002 | PASS |
+| cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 375 | 375×8372 | 375×8372 | 375 | 0.000119 | PASS |
+| cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 768 | 768×7330 | 768×7330 | 0 | 0.000000 | PASS |
+| cirugia-bariatrica | /servicios/cirugia-bariatrica/ | 1440 | 1440×7360 | 1440×7360 | 0 | 0.000000 | PASS |
+| convenios-seguros | /servicios/convenios-seguros/ | 375 | 375×5311 | 375×5311 | 375 | 0.000188 | PASS |
+| convenios-seguros | /servicios/convenios-seguros/ | 768 | 768×1975 | 768×1975 | 0 | 0.000000 | PASS |
+| convenios-seguros | /servicios/convenios-seguros/ | 1440 | 1440×1952 | 1440×1952 | 1440 | 0.000512 | PASS |
+| encuentra-a-un-medico | /encuentra-a-un-medico/ | 375 | 375×7397 | 375×7397 | 375 | 0.000135 | PASS |
+| encuentra-a-un-medico | /encuentra-a-un-medico/ | 768 | 768×4071 | 768×4071 | 0 | 0.000000 | PASS |
+| encuentra-a-un-medico | /encuentra-a-un-medico/ | 1440 | 1440×1572 | 1440×1572 | 0 | 0.000000 | PASS |
+| dr-hidalgo-alex | /encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/ | 375 | 375×2326 | 375×2326 | 0 | 0.000000 | PASS |
+| dr-hidalgo-alex | /encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/ | 768 | 768×1331 | 768×1331 | 0 | 0.000000 | PASS |
+| dr-hidalgo-alex | /encuentra-a-un-medico/medicos/cardiologia/dr-hidalgo-alex/ | 1440 | 1440×1632 | 1440×1632 | 0 | 0.000000 | PASS |
+| dr-santamaria-villacis-raul-clemente | /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/ | 375 | 375×5320 | 375×5320 | 0 | 0.000000 | PASS |
+| dr-santamaria-villacis-raul-clemente | /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/ | 768 | 768×3225 | 768×3225 | 0 | 0.000000 | PASS |
+| dr-santamaria-villacis-raul-clemente | /encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/ | 1440 | 1440×2989 | 1440×2989 | 1440 | 0.000335 | PASS |
+| contactanos | /contactanos/ | 375 | 375×3889 | 375×3889 | 0 | 0.000000 | PASS |
+| contactanos | /contactanos/ | 768 | 768×2498 | 768×2498 | 768 | 0.000400 | PASS |
+| contactanos | /contactanos/ | 1440 | 1440×2388 | 1440×2388 | 1440 | 0.000419 | PASS |
+| guia-al-paciente-y-visitante | /guia-al-paciente-y-visitante/ | 375 | 375×3646 | 375×3646 | 0 | 0.000000 | PASS |
+| guia-al-paciente-y-visitante | /guia-al-paciente-y-visitante/ | 768 | 768×2671 | 768×2671 | 768 | 0.000374 | PASS |
+| guia-al-paciente-y-visitante | /guia-al-paciente-y-visitante/ | 1440 | 1440×2535 | 1440×2535 | 1440 | 0.000394 | PASS |
+| autoadmision | /guia-al-paciente-y-visitante/autoadmision/ | 375 | 375×1028 | 375×1028 | 0 | 0.000000 | PASS |
+| autoadmision | /guia-al-paciente-y-visitante/autoadmision/ | 768 | 768×1023 | 768×1023 | 0 | 0.000000 | PASS |
+| autoadmision | /guia-al-paciente-y-visitante/autoadmision/ | 1440 | 1440×1084 | 1440×1084 | 0 | 0.000000 | PASS |
+| resultados | /guia-al-paciente-y-visitante/resultados/ | 375 | 375×930 | 375×930 | 0 | 0.000000 | PASS |
+| resultados | /guia-al-paciente-y-visitante/resultados/ | 768 | 768×918 | 768×918 | 0 | 0.000000 | PASS |
+| resultados | /guia-al-paciente-y-visitante/resultados/ | 1440 | 1440×921 | 1440×921 | 0 | 0.000000 | PASS |
+| subida-de-informes-de-examenes-e-imagenes-externos | /guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/ | 375 | 375×1028 | 375×1028 | 0 | 0.000000 | PASS |
+| subida-de-informes-de-examenes-e-imagenes-externos | /guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/ | 768 | 768×1023 | 768×1023 | 0 | 0.000000 | PASS |
+| subida-de-informes-de-examenes-e-imagenes-externos | /guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/ | 1440 | 1440×1084 | 1440×1084 | 0 | 0.000000 | PASS |
