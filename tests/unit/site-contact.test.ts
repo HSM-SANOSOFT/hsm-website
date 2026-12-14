@@ -24,7 +24,7 @@ describe('site contact', () => {
   })
 
   it('no hand-written file types contact literals', () => {
-    const pattern = /tel:\+?\d|mailto:|wa\.me\/|facebook\.com|instagram\.com|tiktok\.com|linkedin\.com|youtube\.com|x\.com\//g
+    const pattern = /tel:\+?\d|mailto:|wa\.me\/|facebook\.com|instagram\.com|tiktok\.com|linkedin\.com|youtube\.com|x\.com\/|\(?04\)?[\s.-]*240[\s.-]*4650|098[\s.-]*089[\s.-]*2296|098[\s.-]*334[\s.-]*2724|Lorenzo\s+de\s+Garaycoa\s+3209/gi
     const violations = sourceFiles(root).filter(file => !['domain/site-contact.ts', 'infrastructure/adapters/content-manifest.ts'].includes(relative(root, file))).flatMap(file => {
       const matches = readFileSync(file, 'utf8').match(pattern)
       return matches ? [`${relative(root, file)}: ${matches.join(', ')}`] : []

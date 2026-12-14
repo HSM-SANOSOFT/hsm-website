@@ -19,3 +19,4 @@ export const SITE_CONTACT = {
 
 export const telHref = (tel: string) => `tel:${tel}`
 export const mailHref = (email: string) => `mailto:${email}`
+export const legacyCallCenterLabel = SITE_CONTACT.callCenter.label.replace(/[()]/g, '').replace(/(\d{3}) (\d{4})$/, '$1$2')
