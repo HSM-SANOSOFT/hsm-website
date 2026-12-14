@@ -57,3 +57,12 @@ it('reverses feature media, labels a missing image and renders news', () => {
   expect(fixture.nativeElement.querySelector('a[appNewsItem]').textContent).toContain('27 de octubre de 2025')
   expect(fixture.nativeElement.querySelector('app-story-band [role="img"]').getAttribute('aria-label')).toContain('Video')
 })
+
+@Component({ imports: [Stat], template: '<app-stat label="ISO · AIMIS Latin America" caption="Calidad certificada" />' })
+class CertificationHost {}
+
+it('shows the certification label prominently when no number is present', () => {
+  const fixture = TestBed.createComponent(CertificationHost)
+  fixture.detectChanges()
+  expect(fixture.nativeElement.querySelector('app-stat strong')?.textContent).toContain('ISO · AIMIS Latin America')
+})

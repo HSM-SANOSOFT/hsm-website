@@ -22,7 +22,7 @@ export function homeModel(layout: ContentBlock[]): HomeModel {
       heading: story[1]?.text ?? '',
       text: story[2]?.text ?? '',
       moreHref: story[3]?.links?.[0]?.href ?? '/noticia/',
-      cards: storyRows.flatMap(row => (row.children ?? []).filter(card => card.children?.[1]?.text).map(card => ({ title: card.children![1].text!, image: card.background ?? '' }))),
+      cards: (storyRows[0]?.children ?? []).filter(card => card.children?.[1]?.text).map(card => ({ title: card.children![1].text!, image: card.background ?? '' })),
     },
     news: (post?.links ?? []).slice(0, 3).map((link, index) => {
       const [heading = '', rawDate = ''] = link.text.trim().split(/\n/)

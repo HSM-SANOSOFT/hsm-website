@@ -34,10 +34,10 @@ it('maps three latest news articles with Spanish dates and published links', () 
   expect(news.every(item => item.href.startsWith('/') && publishedPaths.includes(item.href))).toBe(true)
 })
 
-it('takes story cards from the story block, omitting an untitled card', () => {
+it('takes the two lead story cards from the story block', () => {
   const cards = homeModel(layout).stories.cards
   expect(cards[0].title).toBe('Desafiando lo Imposible')
-  expect(cards).toHaveLength(3)
+  expect(cards).toHaveLength(2)
 })
 
 it('keeps facts in the pure domain and media locally available', () => {
