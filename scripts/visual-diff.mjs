@@ -14,6 +14,12 @@ const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
 const limit = 0.001
 const widths = [375, 768, 1440]
 
+export function parseArgs(args) {
+  if (args.length === 1 && args[0] && !args[0].startsWith('--')) return { baseRef: args[0], element: null }
+  if (args.length === 3 && args[0] && args[1] === '--element' && args[2] && !args[2].startsWith('--')) return { baseRef: args[0], element: args[2] }
+  throw new Error('Usage: node scripts/visual-diff.mjs <baseRef> [--element <selector>]')
+}
+
 export function resolvePriorityPaths(priority, pages, doctors) {
   const catalog = [...pages, ...doctors]
   const seen = new Set()
@@ -106,19 +112,20 @@ async function stopServer(server) {
   }
 }
 
-async function capture(browser, base, path, width) {
+async function capture(browser, base, path, width, element) {
   const page = await browser.newPage({ viewport: { width, height: 900 }, reducedMotion: 'reduce', deviceScaleFactor: 1 })
   try {
     // Block navigation into all child frames, including the three patient embeds.
     await page.route('**/*', route => route.request().isNavigationRequest() && route.request().frame() !== page.mainFrame() ? route.abort() : route.continue())
     const response = await page.goto(base + path, { waitUntil: 'domcontentloaded', timeout: 30000 })
     if (response?.status() !== 200) throw new Error(`Local route ${path} returned ${response?.status()}`)
-    await page.addStyleTag({ content: '*, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; }' })
+    await page.addStyleTag({ content: `*, *::before, *::after { animation: none !important; transition: none !important; scroll-behavior: auto !important; } ${element ? '.social-rail, .whatsapp-float { visibility: hidden !important; }' : ''}` })
     await page.evaluate(async () => {
       await document.fonts.ready
       await Promise.all([...document.images].filter(image => image.loading !== 'lazy' || image.complete).map(image => image.decode().catch(() => {})))
     })
     await page.waitForLoadState('networkidle', { timeout: 7000 }).catch(() => {})
+    if (element) return await page.locator(element).first().screenshot({ animations: 'disabled' })
     return await page.screenshot({ fullPage: true, animations: 'disabled' })
   } finally {
     await page.close()
@@ -133,8 +140,7 @@ async function rawPadded(png, width, height) {
 }
 
 async function main() {
-  if (process.argv.length !== 3) throw new Error('Usage: node scripts/visual-diff.mjs <baseRef>')
-  const baseRef = process.argv[2]
+  const { baseRef, element } = parseArgs(process.argv.slice(2))
   // Resolve the base before creating any directories or building anything.
   const { stdout: baseSha } = await exec('git', ['rev-parse', '--verify', `${baseRef}^{commit}`], { cwd: root })
   const { stdout: headSha } = await exec('git', ['rev-parse', 'HEAD'], { cwd: root })
@@ -145,7 +151,7 @@ async function main() {
   if (routes.length !== 13) throw new Error(`Expected 13 routes, got ${routes.length}`)
   const scratch = await mkdtemp(join(process.env.TMPDIR || '/root/scratch/tmp/opencode' || tmpdir(), 'hsm-visual-'))
   const checkout = join(scratch, 'base')
-  const reportPath = join(root, 'docs/parity/theme-tokens-diff.md')
+  const reportPath = join(root, element ? 'docs/parity/site-shell-diff.md' : 'docs/parity/theme-tokens-diff.md')
   let worktreeAdded = false
   let browser
   let oldServer
@@ -164,7 +170,7 @@ async function main() {
     for (const { slug, path } of routes) {
       for (const width of widths) {
         try {
-          const [oldPng, newPng] = await Promise.all([capture(browser, oldServer.base, path, width), capture(browser, newServer.base, path, width)])
+          const [oldPng, newPng] = await Promise.all([capture(browser, oldServer.base, path, width, element), capture(browser, newServer.base, path, width, element)])
           const [before, after] = await Promise.all([sharp(oldPng).metadata(), sharp(newPng).metadata()])
           const height = Math.max(before.height, after.height)
           const [oldData, newData] = await Promise.all([rawPadded(oldPng, width, height), rawPadded(newPng, width, height)])
@@ -185,12 +191,12 @@ async function main() {
     }
     await rm(scratch, { recursive: true, force: true })
     const passes = rows.filter(row => row.endsWith('| PASS |')).length
-    const summary = `# Theme tokens: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
+    const summary = `# ${element ? 'Site shell: content only' : 'Theme tokens'}: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
     await writeFile(reportPath, summary)
-    console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: docs/parity/theme-tokens-diff.md`)
+    console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: ${element ? 'docs/parity/site-shell-diff.md' : 'docs/parity/theme-tokens-diff.md'}`)
   }
   if (failure) throw failure
-  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error('Visual difference exceeded 0.001; see docs/parity/theme-tokens-diff.md')
+  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see docs/parity/${element ? 'site-shell-diff.md' : 'theme-tokens-diff.md'}`)
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
