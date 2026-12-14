@@ -30,3 +30,37 @@ test('every current link survives', async ({ page }) => {
     await expect(page.locator('header.site-header').locator(`a[href="${href}"]`).first()).toBeAttached()
   }
 })
+
+test.describe('mobile shell', () => {
+  test.use({ viewport: { width: 375, height: 812 } })
+
+  test('no horizontal overflow', async ({ page }) => {
+    await page.goto('/')
+    expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBeLessThanOrEqual(375)
+  })
+
+  test('menu opens with every main link', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('button', { name: 'Abrir menú' }).click()
+    const menu = page.getByRole('dialog', { name: 'Menú' })
+    await expect(menu).toBeVisible()
+    for (const href of ['/', '/nosotros/', '/servicios/', '/encuentra-a-un-medico/', '/guia-al-paciente-y-visitante/', '/contactanos/', '/noticia/', '/promociones/']) {
+      await expect(menu.locator(`a[href="${href}"]`).first()).toBeVisible()
+    }
+  })
+
+  test('menu traps focus and closes with Escape', async ({ page }) => {
+    await page.goto('/')
+    const toggle = page.getByRole('button', { name: 'Abrir menú' })
+    await toggle.focus()
+    await page.keyboard.press('Enter')
+    const menu = page.getByRole('dialog', { name: 'Menú' })
+    for (let i = 0; i < 20; i++) {
+      await page.keyboard.press('Tab')
+      expect(await menu.evaluate((element) => element.contains(document.activeElement))).toBe(true)
+    }
+    await page.keyboard.press('Escape')
+    await expect(menu).toBeHidden()
+    await expect(toggle).toBeFocused()
+  })
+})

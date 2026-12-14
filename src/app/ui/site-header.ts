@@ -3,6 +3,7 @@ import { Component, inject } from '@angular/core'
 import { SITE_CONTACT } from '../domain/site-contact'
 import { SiteButton } from './site-button'
 import { UtilityBar } from './utility-bar'
+import { MobileMenu } from './mobile-menu'
 
 export const MAIN_LINKS = [
   { label: 'Inicio', href: '/' },
@@ -17,7 +18,7 @@ export const MAIN_LINKS = [
 
 @Component({
   selector: 'app-site-header',
-  imports: [SiteButton, UtilityBar],
+  imports: [SiteButton, UtilityBar, MobileMenu],
   template: `<header class="site-header">
     <app-utility-bar />
     <div class="header-main">
@@ -26,6 +27,7 @@ export const MAIN_LINKS = [
         @for (link of links; track link.href) { <a [href]="link.href" [attr.aria-current]="current(link.href)">{{ link.label }}</a> }
       </nav>
       <a appButton href="/contactanos/" class="header-appointment">Agenda una cita</a>
+      <app-mobile-menu [links]="mobileLinks" />
     </div>
     <a class="whatsapp-float" [href]="contact.whatsapp.url" aria-label="WhatsApp"><svg aria-hidden="true"><use href="/icons/social.svg#whatsapp" /></svg></a>
   </header>`,
@@ -48,6 +50,9 @@ export class SiteHeader {
   readonly contact = SITE_CONTACT
   readonly links = MAIN_LINKS
   private readonly document = inject(DOCUMENT)
+  get mobileLinks() {
+    return this.links.map(link => ({ ...link, current: this.current(link.href) === 'page' }))
+  }
 
   current(path: string) {
     const pathname = this.document.location?.pathname ?? ''
