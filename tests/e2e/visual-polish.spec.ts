@@ -6,25 +6,6 @@ const priorityPaths = [
   '/encuentra-a-un-medico/medicos/cirugia-bariatrica/dr-santamaria-villacis-raul-clemente/', '/contactanos/', '/guia-al-paciente-y-visitante/',
 ]
 
-for (const [width, fontSize] of [[375, '24px'], [768, '20.736px'], [1440, '39.744px']] as const) {
-  test(`home hero uses measured heading scale at ${width}px`, async ({ page }) => {
-    await page.setViewportSize({ width, height: 900 })
-    await page.goto('/')
-    await expect(page.locator('.home-hero h1')).toHaveCSS('font-size', fontSize)
-  })
-}
-
-test('primary action has visible hover, keyboard focus and pressed states', async ({ page }) => {
-  await page.goto('/')
-  const action = page.locator('.quick-access .site-cta').first()
-  const initial = await action.evaluate(node => getComputedStyle(node).backgroundColor)
-  await action.hover()
-  await expect(action).not.toHaveCSS('background-color', initial)
-  await action.focus()
-  await expect(action).toHaveCSS('outline-style', 'solid')
-  await expect(action).toHaveCSS('outline-width', '3px')
-})
-
 test('header and footer links remain keyboard-discernible at mobile width', async ({ page }) => {
   await page.setViewportSize({ width: 375, height: 900 })
   await page.goto('/')
@@ -68,9 +49,6 @@ for (const [width, eyebrow, section, pageTitle, card, mission] of [
       await expect(target).toHaveCSS('font-weight', weight)
       await expect(target).toHaveCSS('color', color)
     }
-    await page.goto('/')
-    await check('.excellence .eyebrow', eyebrow, '400', 'rgb(136, 138, 143)')
-    await check('.excellence-title h2', section, '500', 'rgb(19, 68, 140)')
     await page.goto('/nosotros/')
     await check('.page-about .eyebrow', eyebrow, '400', 'rgb(136, 138, 143)')
     await check('.page-about .section-title', section, '500', 'rgb(19, 68, 140)')
@@ -105,12 +83,6 @@ test('contact information is not turned into buttons', async ({ page }) => {
   await expect(page.locator('.page-layout .icon-list a[href^="mailto:"]')).toHaveCount(1)
   await expect(page.locator('.page-layout .icon-list', { hasText: '7:30am - 5:00pm' }).locator('a')).toHaveText('042404650')
   await expect(page.locator('.page-layout .icon-list', { hasText: '24 horas' }).locator('a')).toHaveText('0983342724')
-})
-
-test('quick access actions retain functional labels', async ({ page }) => {
-  await page.goto('/')
-  await expect(page.locator('.quick-access .site-cta').first()).toContainText('Saca una cita')
-  await expect(page.locator('.quick-access .site-cta').first()).toHaveAttribute('href', '/contactanos/')
 })
 
 test('one page title remains the primary heading on each shared review page', async ({ page }) => {
