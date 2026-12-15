@@ -75,7 +75,7 @@ test('phone grid and page height match the compact F direction', async ({ page, 
   const sections = await page.locator('main app-home-page > section').evaluateAll(nodes => nodes.map(node => [node.className, Math.round(node.getBoundingClientRect().height)]))
   const shell = await page.locator('header.site-header, footer.site-footer').evaluateAll(nodes => nodes.map(node => [node.className, Math.round(node.getBoundingClientRect().height)]))
   const newsPlaceholderHeights = await page.locator('.news-grid app-media-placeholder').evaluateAll(nodes => nodes.reduce((total, node) => total + node.getBoundingClientRect().height, 0))
-  expect(height, JSON.stringify({ referenceHeight, sections, shell, newsPlaceholderHeights })).toBeLessThanOrEqual(referenceHeight * 1.1 + newsPlaceholderHeights)
+  expect(height, JSON.stringify({ referenceHeight, sections, shell, newsPlaceholderHeights })).toBeLessThanOrEqual(referenceHeight * 1.1)
 })
 
 test('patient story CTA follows the media on a phone but stays beside it on desktop', async ({ page }) => {

@@ -9,7 +9,7 @@ Visual comparison at the approved 1440 and 390 px artboards. Captures use reduce
 
 | Section | Comparison and reason for remaining difference |
 | --- | --- |
-| Shared shell | Left untouched from Job 1. The approved HTML uses a fake text logo, shortened navigation and footer; production uses the existing logo, actual navigation and contact links, so the shell is taller (especially on the phone). |
+| Shared shell | Job 1's logo, navigation and footer remain; Raul later explicitly authorized red-filled Emergencia links in the utility bar and mobile menu as a narrow shell exception. The approved HTML uses a fake text logo, shortened navigation and footer; production uses the existing logo, actual navigation and contact links, so the shell is taller (especially on the phone). |
 | Hero | Deep blue, hierarchy, buttons and floating fact follow F. The blank reference photo is represented by a labelled image placeholder rather than an old staff photo. All media substitutions are centralized in `HOME_MEDIA`. |
 | Quick access | Four overlapping cards and 2 × 2 phone grid match. Raul requested a red-filled Emergencia card with white bold text of at least 19 px, instead of the artboard's white card with a red border. Its visible caption retains the real number from `SITE_CONTACT` rather than the artboard's generic direction copy. |
 | Specialties | Eight compact tiles retain manifest names; bariatric link corrects an unpublished misspelling to the live path. The specialties link appears above the phone grid rather than beneath it; this keeps content accessible without increasing page length. |
