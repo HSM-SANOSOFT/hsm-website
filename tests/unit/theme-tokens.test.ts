@@ -41,6 +41,24 @@ describe('theme token contract', () => {
     expect(read('src/app/ui/content-block.ts')).toContain('linear-gradient(var(--hsm-overlay-clear), var(--hsm-overlay-about))')
   })
 
+  it('resolves every Inicio component token through the theme without pixel fallbacks', () => {
+    const theme = read('src/styles/theme.css')
+    const defined = new Map(Array.from(theme.matchAll(/(--hsm-[\w-]+):\s*([^;]+);/g), ([, name, value]) => [name, value.trim()]))
+    for (const path of sourceFiles('src/app/ui/home')) {
+      const source = read(path)
+      for (const [, name, fallback] of source.matchAll(/var\((--hsm-[\w-]+)(?:,\s*([^)]*))?\)/g)) {
+        expect(fallback, `${path}: ${name} must not have an inline fallback`).toBeUndefined()
+        const primitive = defined.get(name)
+        expect(primitive, `${path}: ${name} must exist in theme.css`).toBeDefined()
+        if (primitive?.startsWith('var(')) {
+          const target = primitive.match(/^var\((--hsm-primitive-[\w-]+)\)$/)?.[1]
+          expect(target, `${path}: ${name} must alias a primitive`).toBeDefined()
+          expect(defined.get(target!), `${path}: ${target} must exist in theme.css`).toBeDefined()
+        }
+      }
+    }
+  })
+
   it('documents the token contract and the agent usage rule', () => {
     const guide = read('docs/theme.md')
     for (const term of ['primitive', 'semantic', 'hero', 'page', 'section', 'subtitle', 'eyebrow', 'card', 'value', '800px', '500px', 'overlay', 'transparent', 'font', 'spacing', 'radius', 'shadow', '--hsm-']) expect(guide.toLowerCase()).toContain(term)
