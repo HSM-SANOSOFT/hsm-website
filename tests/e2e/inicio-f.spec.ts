@@ -93,6 +93,14 @@ test('patient story CTA follows the media on a phone but stays beside it on desk
 })
 
 for (const width of [390, 1440]) {
+  test(`hero placeholder uses the dark-band surface and readable text at ${width} px`, async ({ page }) => {
+    await page.setViewportSize({ width, height: 900 })
+    await page.goto('/')
+    const placeholder = page.locator('.hero-media app-media-placeholder')
+    await expect(placeholder).toHaveCSS('background-color', 'rgb(13, 50, 107)')
+    await expect(placeholder).toHaveCSS('color', 'rgb(255, 255, 255)')
+  })
+
   test(`Inicio text links have 44 px hit areas at ${width} px`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
     await page.goto('/')
