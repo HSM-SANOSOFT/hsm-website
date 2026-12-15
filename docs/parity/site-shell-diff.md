@@ -1,16 +1,16 @@
 # Site shell: content only: base vs current
 
 - Base: `02e763324f1885a65161b761dfed648efcafc05e`
-- Current: `66810da2a3945d00cdb78c532bf79bb7e0857c38`
+- Current: `e6d49e4f52efb39a6ad3623b432d5dacb0b66c65`
 - First matching `main` element captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked. Floating shell overlays (social rail and WhatsApp) hidden in both captures.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
 - Result: **36/39 PASS**.
 
 | Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
-| inicio | / | 375 | 375×9860 | 375×3120 | 1445273 | 0.390878 | FAIL |
-| inicio | / | 768 | 768×5517 | 768×3831 | 2078464 | 0.490544 | FAIL |
-| inicio | / | 1440 | 1440×5697 | 1440×3083 | 3748622 | 0.456944 | FAIL |
+| inicio | / | 375 | 375×9860 | 375×3489 | 1393833 | 0.376966 | FAIL |
+| inicio | / | 768 | 768×5517 | 768×3968 | 1809036 | 0.426956 | FAIL |
+| inicio | / | 1440 | 1440×5697 | 1440×3162 | 3532451 | 0.430593 | FAIL |
 | nosotros | /nosotros/ | 375 | 375×6110 | 375×6110 | 0 | 0.000000 | PASS |
 | nosotros | /nosotros/ | 768 | 768×5073 | 768×5073 | 0 | 0.000000 | PASS |
 | nosotros | /nosotros/ | 1440 | 1440×6129 | 1440×6129 | 0 | 0.000000 | PASS |

@@ -14,13 +14,35 @@ test('desktop home orders the F sections, links to published routes, and overlap
   await expect(sections.first()).toHaveCSS('background-color', 'rgb(8, 38, 80)')
   const emergency = page.locator('.home-f-quick a.qa-card--emergency')
   await expect(emergency).toHaveAttribute('href', 'tel:+59342404650')
-  await expect(emergency).toHaveCSS('border-top-color', 'rgb(244, 51, 71)')
+  await expect(emergency).toHaveCSS('background-color', 'rgb(244, 51, 71)')
+  await expect(emergency).toHaveCSS('color', 'rgb(255, 255, 255)')
+  for (const text of await emergency.locator('strong, span').all()) {
+    await expect(text).toHaveCSS('color', 'rgb(255, 255, 255)')
+    expect(Number.parseFloat(await text.evaluate(node => getComputedStyle(node).fontSize))).toBeGreaterThanOrEqual(19)
+    expect(Number.parseInt(await text.evaluate(node => getComputedStyle(node).fontWeight))).toBeGreaterThanOrEqual(700)
+  }
+  expect((await emergency.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+  await emergency.focus()
+  await expect(emergency).toHaveCSS('outline-style', 'solid')
   const hero = await sections.first().boundingBox()
   const card = await page.locator('.home-f-quick a').first().boundingBox()
   expect(card!.y).toBeLessThan(hero!.y + hero!.height)
   const hrefs = await page.locator('main a[href]').evaluateAll(anchors => anchors.map(anchor => anchor.getAttribute('href')))
   expect(hrefs.every(href => href?.startsWith('tel:') || publishedPaths.includes(href || ''))).toBe(true)
   expect(await page.locator('.home-f-quick a').evaluateAll(links => links.map(link => link.getAttribute('href')))).toEqual(['/guia-al-paciente-y-visitante/resultados/', '/guia-al-paciente-y-visitante/autoadmision/', '/guia-al-paciente-y-visitante/subida-de-informes-de-examenes-e-imagenes-externos/', 'tel:+59342404650'])
+})
+
+test('every Inicio image has a labelled placeholder instead of a legacy photo', async ({ page }) => {
+  await page.goto('/')
+  for (const selector of ['.hero-media', '.home-f-centres .feature-media', '.news-grid a']) {
+    const containers = page.locator(selector)
+    for (const container of await containers.all()) {
+      await expect(container.locator('app-media-placeholder[role="img"]')).toHaveCount(1)
+      await expect(container.locator('app-media-placeholder')).toHaveAttribute('aria-label', /.+/)
+      await expect(container.locator('app-media-placeholder')).toHaveAttribute('kind', 'image')
+      await expect(container.locator('img')).toHaveCount(0)
+    }
+  }
 })
 
 test('prerendered home contains final counter values before hydration', () => {
@@ -47,11 +69,13 @@ test('phone grid and page height match the compact F direction', async ({ page, 
   const height = await page.evaluate(() => document.documentElement.scrollHeight)
   const referencePage = await browser.newPage({ viewport: { width: 390, height: 844 } })
   await referencePage.goto(`file://${resolve('docs/design/direction-f/f-phone.html')}`)
+  await referencePage.evaluate(() => document.fonts.ready)
   const referenceHeight = await referencePage.evaluate(() => document.documentElement.scrollHeight)
   await referencePage.close()
   const sections = await page.locator('main app-home-page > section').evaluateAll(nodes => nodes.map(node => [node.className, Math.round(node.getBoundingClientRect().height)]))
   const shell = await page.locator('header.site-header, footer.site-footer').evaluateAll(nodes => nodes.map(node => [node.className, Math.round(node.getBoundingClientRect().height)]))
-  expect(height, JSON.stringify({ referenceHeight, sections, shell })).toBeLessThanOrEqual(referenceHeight * 1.1)
+  const newsPlaceholderHeights = await page.locator('.news-grid app-media-placeholder').evaluateAll(nodes => nodes.reduce((total, node) => total + node.getBoundingClientRect().height, 0))
+  expect(height, JSON.stringify({ referenceHeight, sections, shell, newsPlaceholderHeights })).toBeLessThanOrEqual(referenceHeight * 1.1 + newsPlaceholderHeights)
 })
 
 test('patient story CTA follows the media on a phone but stays beside it on desktop', async ({ page }) => {

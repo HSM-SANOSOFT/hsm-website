@@ -38,7 +38,7 @@ it('uses an h3 for a nested section heading', () => {
   expect(fixture.nativeElement.querySelector('app-section-heading h3')?.textContent).toContain('Nuestros doctores')
 })
 
-@Component({ imports: [Stat, FeatureBlock, NewsItem, StoryBand], template: `<app-stat [value]="70" suffix="+" label="Camas hospitalarias"/><app-feature-block eyebrow="Centro de excelencia" heading="Cirugía" text="Atención" href="/servicios/" linkLabel="Conoce el centro" [media]="{ src: null, alt: 'Imagen pendiente' }" [reverse]="true"/><a appNewsItem title="Noticias" date="27 de octubre de 2025" image="" href="/noticia/"></a><app-story-band [stories]="{ heading: 'Historias', text: 'Texto', moreHref: '/noticia/', cards: [{title: 'Historia', image: ''}] }"/>` })
+@Component({ imports: [Stat, FeatureBlock, NewsItem, StoryBand], template: `<app-stat [value]="70" suffix="+" label="Camas hospitalarias"/><app-feature-block eyebrow="Centro de excelencia" heading="Cirugía" text="Atención" href="/servicios/" linkLabel="Conoce el centro" [media]="{ src: null, alt: 'Imagen pendiente' }" [reverse]="true"/><a appNewsItem title="Noticias" date="27 de octubre de 2025" [media]="{ src: null, alt: 'Imagen de noticia pendiente' }" href="/noticia/"></a><app-story-band [stories]="{ heading: 'Historias', text: 'Texto', moreHref: '/noticia/', cards: [{title: 'Historia', image: ''}] }"/>` })
 class FeaturesHost {}
 
 it('renders stats with the final accessible value under reduced motion', () => {
@@ -97,6 +97,7 @@ it('reverses feature media, labels a missing image and renders news', () => {
   expect(fixture.nativeElement.querySelector('app-feature-block').classList.contains('feature--reverse')).toBe(true)
   expect(fixture.nativeElement.querySelector('app-feature-block [role="img"]').getAttribute('aria-label')).toBe('Imagen pendiente')
   expect(fixture.nativeElement.querySelector('a[appNewsItem]').textContent).toContain('27 de octubre de 2025')
+  expect(fixture.nativeElement.querySelector('a[appNewsItem] app-media-placeholder').getAttribute('aria-label')).toBe('Imagen de noticia pendiente')
   expect(fixture.nativeElement.querySelector('app-story-band [role="img"]').getAttribute('aria-label')).toContain('Video')
 })
 

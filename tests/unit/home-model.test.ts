@@ -46,6 +46,14 @@ it('keeps facts in the pure domain and media locally available', () => {
   for (const media of Object.values(HOME_MEDIA)) if (media.src) expect(existsSync(`public${media.src}`)).toBe(true)
 })
 
+it('keeps all Inicio images and video as labelled swappable placeholders', () => {
+  expect(Object.keys(HOME_MEDIA)).toEqual(['hero', 'bariatric', 'minimallyInvasive', 'storyVideo', 'news1', 'news2', 'news3'])
+  for (const media of Object.values(HOME_MEDIA)) {
+    expect(media.src).toBeNull()
+    expect(media.alt.length).toBeGreaterThan(0)
+  }
+})
+
 it('renders a labelled video placeholder', () => {
   TestBed.configureTestingModule({ imports: [PlaceholderHost] })
   const fixture = TestBed.createComponent(PlaceholderHost)

@@ -321,6 +321,7 @@
   --hsm-border-card: var(--hsm-primitive-border-card);
   --hsm-quick-line: var(--hsm-primitive-quick-line);
   --hsm-shell-red: var(--hsm-primitive-quick-line);
+  --hsm-red: var(--hsm-primitive-quick-line);
   --hsm-shell-surface: var(--hsm-primitive-shell-surface);
   --hsm-shell-footer-text: var(--hsm-primitive-white);
   --hsm-quick-pressed: var(--hsm-primitive-quick-pressed);
