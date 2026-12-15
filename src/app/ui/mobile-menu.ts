@@ -31,7 +31,8 @@ import { ONLINE_SERVICES } from './utility-bar'
     nav a[aria-current='page'] { text-decoration: underline; text-decoration-color: var(--hsm-shell-red); text-decoration-thickness: var(--hsm-dimension-2); }
     .menu-services { border-top: 1px solid var(--hsm-line); padding-top: var(--hsm-dimension-16); }
     .menu-contact { border-top: 1px solid var(--hsm-line); margin-top: var(--hsm-dimension-16); padding-top: var(--hsm-dimension-16); }
-    .menu-contact a:nth-child(2) { color: var(--hsm-blue-pressed); border-bottom: var(--hsm-dimension-2) solid var(--hsm-shell-red); }
+    .menu-contact a:nth-child(2) { color: var(--hsm-white); background: var(--hsm-red); font-size: var(--hsm-type-19); font-weight: var(--hsm-weight-bold); border-radius: var(--hsm-radius); padding-inline: var(--hsm-dimension-16); }
+    .menu-contact a:nth-child(2):focus-visible { outline: var(--hsm-dimension-3) solid var(--hsm-focus); outline-offset: var(--hsm-dimension-3); }
     @media (max-width: 1023px) { :host { display: block; } }
   `,
 })

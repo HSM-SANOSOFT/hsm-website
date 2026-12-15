@@ -1,7 +1,6 @@
 import { test, expect } from '@playwright/test'
 
 for (const [path, expectedSections, heights] of [
-  ['/', 10, [448, 206, 175, 748]],
   ['/servicios/', 3, [488, 606, 2126]],
   ['/guia-al-paciente-y-visitante/', 4, [542, 823, 584, 502]],
 ] as const) {

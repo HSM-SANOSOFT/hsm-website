@@ -12,8 +12,8 @@ import { Component, Input } from '@angular/core'
     :host(.btn--outline:hover) { color: var(--hsm-white); background: var(--hsm-blue); }
     :host(.btn--on-dark) { color: var(--hsm-blue-pressed); background: var(--hsm-white); }
     :host(.btn--on-dark:hover) { background: var(--hsm-shell-surface); }
-    :host(.btn--emergency) { color: var(--hsm-blue-pressed); border-color: var(--hsm-shell-red); border-radius: var(--hsm-radius-pill); background: var(--hsm-white); }
-    :host(.btn--emergency:hover) { background: var(--hsm-shell-surface); }
+    :host(.btn--emergency) { color: var(--hsm-white); border-color: var(--hsm-red); border-radius: var(--hsm-radius-pill); background: var(--hsm-red); font-size: var(--hsm-type-19); font-weight: var(--hsm-weight-bold); }
+    :host(.btn--emergency:hover) { background: var(--hsm-red); }
     :host(:focus-visible) { outline: var(--hsm-dimension-3) solid var(--hsm-focus); outline-offset: var(--hsm-dimension-3); }
   `,
 })

@@ -89,6 +89,7 @@
   --hsm-primitive-type-3-5rem: 3.5rem;
   --hsm-primitive-type-3vw: 3vw;
   --hsm-primitive-type-4vw: 4vw;
+  --hsm-primitive-dimension-1: 1px;
   --hsm-primitive-dimension-2: 2px;
   --hsm-primitive-dimension-3: 3px;
   --hsm-primitive-dimension-4: 4px;
@@ -97,6 +98,7 @@
   --hsm-primitive-dimension-7: 7px;
   --hsm-primitive-dimension-8: 8px;
   --hsm-primitive-dimension-9: 9px;
+  --hsm-primitive-dimension-10: 10px;
   --hsm-primitive-dimension-11: 11px;
   --hsm-primitive-dimension-12: 12px;
   --hsm-primitive-dimension-13: 13px;
@@ -141,6 +143,7 @@
   --hsm-primitive-dimension-90: 90px;
   --hsm-primitive-dimension-92: 92px;
   --hsm-primitive-dimension-93: 93px;
+  --hsm-primitive-dimension-96: 96px;
   --hsm-primitive-dimension-98: 98px;
   --hsm-primitive-dimension-99: 99px;
   --hsm-primitive-dimension-100: 100px;
@@ -321,6 +324,7 @@
   --hsm-border-card: var(--hsm-primitive-border-card);
   --hsm-quick-line: var(--hsm-primitive-quick-line);
   --hsm-shell-red: var(--hsm-primitive-quick-line);
+  --hsm-red: var(--hsm-primitive-quick-line);
   --hsm-shell-surface: var(--hsm-primitive-shell-surface);
   --hsm-shell-footer-text: var(--hsm-primitive-white);
   --hsm-quick-pressed: var(--hsm-primitive-quick-pressed);
@@ -366,6 +370,7 @@
   --hsm-type-3-5rem: var(--hsm-primitive-type-3-5rem);
   --hsm-type-3vw: var(--hsm-primitive-type-3vw);
   --hsm-type-4vw: var(--hsm-primitive-type-4vw);
+  --hsm-dimension-1: var(--hsm-primitive-dimension-1);
   --hsm-dimension-2: var(--hsm-primitive-dimension-2);
   --hsm-dimension-3: var(--hsm-primitive-dimension-3);
   --hsm-dimension-4: var(--hsm-primitive-dimension-4);
@@ -374,6 +379,7 @@
   --hsm-dimension-7: var(--hsm-primitive-dimension-7);
   --hsm-dimension-8: var(--hsm-primitive-dimension-8);
   --hsm-dimension-9: var(--hsm-primitive-dimension-9);
+  --hsm-dimension-10: var(--hsm-primitive-dimension-10);
   --hsm-dimension-11: var(--hsm-primitive-dimension-11);
   --hsm-dimension-12: var(--hsm-primitive-dimension-12);
   --hsm-dimension-13: var(--hsm-primitive-dimension-13);
@@ -418,6 +424,7 @@
   --hsm-dimension-90: var(--hsm-primitive-dimension-90);
   --hsm-dimension-92: var(--hsm-primitive-dimension-92);
   --hsm-dimension-93: var(--hsm-primitive-dimension-93);
+  --hsm-dimension-96: var(--hsm-primitive-dimension-96);
   --hsm-dimension-98: var(--hsm-primitive-dimension-98);
   --hsm-dimension-99: var(--hsm-primitive-dimension-99);
   --hsm-dimension-100: var(--hsm-primitive-dimension-100);

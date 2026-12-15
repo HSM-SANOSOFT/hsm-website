@@ -10,11 +10,17 @@ for (const path of ['/', '/servicios/', '/contactanos/']) {
   })
 }
 
-test('emergency uses the call center number', async ({ page }) => {
+test('utility emergency is a readable red call button with keyboard focus', async ({ page }) => {
   await page.goto('/')
   const emergency = page.locator('header.site-header').getByRole('link', { name: 'Emergencia' })
   await expect(emergency).toHaveAttribute('href', 'tel:+59342404650')
-  await expect(emergency).toHaveCSS('border-color', 'rgb(244, 51, 71)')
+  await expect(emergency).toHaveCSS('background-color', 'rgb(244, 51, 71)')
+  await expect(emergency).toHaveCSS('color', 'rgb(255, 255, 255)')
+  expect(Number.parseFloat(await emergency.evaluate(node => getComputedStyle(node).fontSize))).toBeGreaterThanOrEqual(19)
+  expect(Number.parseInt(await emergency.evaluate(node => getComputedStyle(node).fontWeight))).toBeGreaterThanOrEqual(700)
+  expect((await emergency.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+  await emergency.focus()
+  await expect(emergency).toHaveCSS('outline-style', 'solid')
 })
 
 for (const path of ['/servicios/', '/servicios']) {
@@ -106,6 +112,22 @@ test.describe('mobile shell', () => {
     for (const href of ['/', '/nosotros/', '/servicios/', '/encuentra-a-un-medico/', '/guia-al-paciente-y-visitante/', '/contactanos/', '/noticia/', '/promociones/']) {
       await expect(menu.locator(`a[href="${href}"]`).first()).toBeVisible()
     }
+  })
+
+  test('mobile emergency call is readable red with keyboard focus', async ({ page }) => {
+    await page.goto('/')
+    await page.getByRole('button', { name: 'Abrir menú' }).click()
+    const emergency = page.getByRole('dialog', { name: 'Menú' }).getByRole('link', { name: /Emergencia/ })
+    await expect(emergency).toHaveAttribute('href', 'tel:+59342404650')
+    await expect(emergency).toHaveCSS('background-color', 'rgb(244, 51, 71)')
+    await expect(emergency).toHaveCSS('color', 'rgb(255, 255, 255)')
+    expect(Number.parseFloat(await emergency.evaluate(node => getComputedStyle(node).fontSize))).toBeGreaterThanOrEqual(19)
+    expect(Number.parseInt(await emergency.evaluate(node => getComputedStyle(node).fontWeight))).toBeGreaterThanOrEqual(700)
+    expect((await emergency.boundingBox())!.height).toBeGreaterThanOrEqual(44)
+    await page.getByRole('dialog', { name: 'Menú' }).getByRole('link', { name: /WhatsApp/ }).focus()
+    await page.keyboard.press('Shift+Tab')
+    await expect(emergency).toBeFocused()
+    await expect(emergency).toHaveCSS('outline-style', 'solid')
   })
 
   test('menu traps focus and closes with Escape', async ({ page }) => {
