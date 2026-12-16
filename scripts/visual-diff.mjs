@@ -5,6 +5,7 @@ import { tmpdir } from 'node:os'
 import { spawn, execFile } from 'node:child_process'
 import { promisify } from 'node:util'
 import { createServer } from 'node:net'
+import { createHash } from 'node:crypto'
 import { chromium } from '@playwright/test'
 import sharp from 'sharp'
 import pixelmatch from 'pixelmatch'
@@ -60,6 +61,24 @@ export function imagesToDecode(images) {
 
 export function safeError(message) {
   return String(message).replace(/\/[^\s;|]+/g, '[local path]').replace(/patient=[^\s;|]+/gi, '[redacted]').replaceAll('|', '/').slice(0, 400)
+}
+
+export function assertDistinctBuilds(baseSha, currentSha, baseBuild, currentBuild) {
+  if (baseSha === currentSha) throw new Error('Cannot compare the same commit to itself')
+  if (baseBuild === currentBuild) throw new Error('Cannot compare the same build artifacts')
+}
+
+export function assertVisualParity(rows, path) {
+  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see ${path}`)
+}
+
+async function buildFingerprint(cwd) {
+  const folder = join(cwd, 'dist/hsm-website/browser')
+  const names = (await readdir(folder)).filter(name => /\.(css|js)$/.test(name)).sort()
+  if (!names.length) throw new Error('Browser build has no CSS or JS artifacts')
+  const hash = createHash('sha256')
+  for (const name of names) hash.update(await readFile(join(folder, name)))
+  return hash.digest('hex')
 }
 
 async function records(folder) {
@@ -155,6 +174,7 @@ async function main() {
   ])
   const routes = resolvePriorityPaths(priority, pages, doctors)
   if (routes.length !== 13) throw new Error(`Expected 13 routes, got ${routes.length}`)
+  assertDistinctBuilds(baseSha.trim(), headSha.trim(), null, undefined)
   const scratch = await mkdtemp(join(process.env.TMPDIR || '/root/scratch/tmp/opencode' || tmpdir(), 'hsm-visual-'))
   const checkout = join(scratch, 'base')
   const destination = reportDestination(element)
@@ -164,6 +184,7 @@ async function main() {
   let oldServer
   let newServer
   const rows = []
+  let baseBuild = 'not built', currentBuild = 'not built'
   let failure
   try {
     await run('git', ['worktree', 'add', '--detach', checkout, baseSha.trim()], root)
@@ -171,6 +192,9 @@ async function main() {
     await run('pnpm', ['install', '--frozen-lockfile'], checkout)
     await run('pnpm', ['build'], checkout)
     await run('pnpm', ['build'], root)
+    baseBuild = await buildFingerprint(checkout)
+    currentBuild = await buildFingerprint(root)
+    assertDistinctBuilds(baseSha.trim(), headSha.trim(), baseBuild, currentBuild)
     oldServer = await startServer(checkout)
     newServer = await startServer(root)
     browser = await chromium.launch()
@@ -198,12 +222,12 @@ async function main() {
     }
     await rm(scratch, { recursive: true, force: true })
     const passes = rows.filter(row => row.endsWith('| PASS |')).length
-    const summary = `# ${destination.title}: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
+    const summary = `# ${destination.title}: base vs current\n\n- Base: \`${baseSha.trim()}\` (independent checkout; build SHA-256: \`${baseBuild}\`)\n- Current: \`${headSha.trim()}\` (current worktree; build SHA-256: \`${currentBuild}\`)\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
     await writeFile(reportPath, summary)
     console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: ${destination.path}`)
   }
   if (failure) throw failure
-  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see ${destination.path}`)
+  assertVisualParity(rows, destination.path)
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {
