@@ -1,9 +1,9 @@
 # Component-owned styles: base vs current
 
 - Base: `280bff22a8a8695d6d0445062d30e652a20c7448` (independent checkout; build SHA-256: `107995d86407e1c045fc26dedc1968c933866f741d37fe1f3a51845b86c53357`)
-- Current: `96ed1da9b2c90e030ff6bab4fe1df456f7ae5660` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
+- Current: `9e339076ed9310c5cd1e7f649dd60d4dee12364d` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
 - Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.
-- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.
+- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; any changed pixel or dimension fails. No patient iframe contents inspected.
 - Result: **39/39 PASS**.
 
 | Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
