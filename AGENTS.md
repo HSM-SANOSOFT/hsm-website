@@ -12,4 +12,4 @@
 - Exception: the shared shell (utility bar, header, mobile menu, footer) and Inicio follow `docs/superpowers/specs/2026-12-14-inicio-redesign-design.md`, not live parity.
 - Do not render Elementor DOM or import its CSS; reusable Angular components reproduce the published content and appearance from the inventory and local captures.
 - Colours, type, spacing, radii and shadows come only from tokens in `src/styles/theme.css`; site consumers use semantic aliases, not primitive values.
-- Use Conventional Branch names: `feature/`, `bugfix/` or `chore/` followed by a lowercase-hyphen description. Agents never push to main, force-push or merge a PR; only `merge-pr.sh` merges, after Raul approves the merge gate. PRs target main.
+- Use Conventional Branch names: `feature/`, `bugfix/` or `chore/` followed by a lowercase-hyphen description. Agents never push to main, force-push or merge a PR; only the playbook's `merge-pr.sh` merges, after GitHub CI (`.github/workflows/ci.yml`) passes on the PR; UI changes first pass Raul's `ui_gate`. Run only the tests for what you changed; CI runs the full suite. PRs target main.
