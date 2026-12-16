@@ -6,4 +6,7 @@ sha="${PLAYBOOK_INPUT_SHA:?}"
 # Reached only after GitHub CI passed on this exact sha (and, for UI jobs, Raul's ui_gate).
 gh pr ready "$url" >/dev/null 2>&1 || :
 gh pr merge "$url" --merge --match-head-commit "$sha" >&2
+# Stop the run's UI preview (ui-preview.sh) in its own workspace; archiving that workspace removes the rest.
+ws="$(jq -r '.workspaceId // empty' "/root/.paseo/plugin-data/lerenn/paseo-playbooks/runs/${PLAYBOOK_RUN_ID:-none}.json" 2>/dev/null || true)"
+[[ -z "$ws" ]] || paseo script stop web --workspace "$ws" >/dev/null 2>&1 || :
 jq -cn '{summary: "Merged the CI-validated commit"}'
