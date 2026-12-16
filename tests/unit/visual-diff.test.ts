@@ -1,6 +1,7 @@
 import { describe, expect, it } from 'vitest'
 import { readFileSync, readdirSync } from 'node:fs'
 import { resolve } from 'node:path'
+import { spawnSync } from 'node:child_process'
 import sharp from 'sharp'
 import { resolvePriorityPaths, diffPixelRatio, reportRow, imagesToDecode, safeError, parseArgs, reportDestination, assertDistinctBuilds, assertVisualParity } from '../../scripts/visual-diff.mjs'
 
@@ -16,8 +17,8 @@ describe('base-vs-current visual comparison', () => {
     expect(() => assertDistinctBuilds('base-sha', 'current-sha', 'base-css', 'current-css')).not.toThrow()
   })
 
-  it('fails a route-level capture when a one-pixel layout displacement crosses the visual threshold', async () => {
-    const width = 375, height = 900
+  it('fails a full-page /servicios/ capture when a full-width line shifts one pixel', async () => {
+    const width = 375, height = 6954
     const image = Buffer.alloc(width * height * 4, 255)
     for (let x = 0; x < width; x++) {
       image.set([0, 0, 0, 255], (200 * width + x) * 4)
@@ -31,6 +32,10 @@ describe('base-vs-current visual comparison', () => {
     const before = await sharp(originalPng).raw().toBuffer()
     const after = await sharp(changedPng).raw().toBuffer()
     const row = reportRow({ slug: 'servicios', path: '/servicios/', width, before: { width, height }, after: { width, height }, ...diffPixelRatio(before, after, width, height) })
+    expect(diffPixelRatio(before, after, width, height).pixels).toBe(750)
+    const cli = spawnSync(process.execPath, ['--input-type=module', '--eval', `import { assertVisualParity } from './scripts/visual-diff.mjs'; assertVisualParity([process.argv[1]], 'docs/parity/styles-into-components-diff.md')`, row], { cwd: resolve('.'), encoding: 'utf8' })
+    expect(cli.status).toBe(1)
+    expect(cli.stderr).toMatch(/Visual difference/)
     expect(row).toContain('| FAIL |')
     expect(() => assertVisualParity([row], 'docs/parity/styles-into-components-diff.md')).toThrow(/visual difference/i)
   })
@@ -54,7 +59,7 @@ describe('base-vs-current visual comparison', () => {
     expect(() => resolvePriorityPaths([{ slug: 'inicio' }], [...pages, { slug: 'inicio', path: '/other/' }], doctors)).toThrow(/ambiguous/i)
   })
 
-  it('counts changed pixels at the exact 0.001 acceptance boundary', () => {
+  it('reports the changed-pixel ratio without using it as an acceptance threshold', () => {
     const original = Buffer.alloc(1000 * 4, 255)
     const one = Buffer.from(original)
     one[0] = 0
@@ -62,7 +67,7 @@ describe('base-vs-current visual comparison', () => {
     two[4] = 0
     expect(diffPixelRatio(original, original, 1000, 1).ratio).toBe(0)
     expect(diffPixelRatio(original, one, 1000, 1).ratio).toBe(0.001)
-    expect(diffPixelRatio(original, one, 1000, 1).ratio <= 0.001).toBe(true)
+    expect(reportRow({ slug: 'inicio', path: '/', width: 1000, before: { width: 1000, height: 1 }, after: { width: 1000, height: 1 }, ...diffPixelRatio(original, one, 1000, 1) })).toContain('| FAIL |')
     expect(diffPixelRatio(original, two, 1000, 1).ratio).toBe(0.002)
   })
 

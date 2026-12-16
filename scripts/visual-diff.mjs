@@ -12,7 +12,6 @@ import pixelmatch from 'pixelmatch'
 
 const exec = promisify(execFile)
 const root = resolve(dirname(fileURLToPath(import.meta.url)), '..')
-const limit = 0.001
 const widths = [375, 768, 1440]
 
 export function parseArgs(args) {
@@ -51,7 +50,7 @@ export function diffPixelRatio(before, after, width, height, threshold = 0.1) {
 }
 
 export function reportRow({ slug, path, width, before, after, pixels, ratio, error }) {
-  const verdict = error ? `FAIL: ${error}` : ratio <= limit ? 'PASS' : 'FAIL'
+  const verdict = error ? `FAIL: ${error}` : pixels === 0 && before?.width === after?.width && before?.height === after?.height ? 'PASS' : 'FAIL'
   return `| ${slug} | ${path} | ${width} | ${before?.width ?? '—'}×${before?.height ?? '—'} | ${after?.width ?? '—'}×${after?.height ?? '—'} | ${pixels ?? '—'} | ${ratio === undefined ? '—' : ratio.toFixed(6)} | ${verdict} |`
 }
 
@@ -69,7 +68,7 @@ export function assertDistinctBuilds(baseSha, currentSha, baseBuild, currentBuil
 }
 
 export function assertVisualParity(rows, path) {
-  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see ${path}`)
+  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference detected; see ${path}`)
 }
 
 async function buildFingerprint(cwd) {
@@ -222,7 +221,7 @@ async function main() {
     }
     await rm(scratch, { recursive: true, force: true })
     const passes = rows.filter(row => row.endsWith('| PASS |')).length
-    const summary = `# ${destination.title}: base vs current\n\n- Base: \`${baseSha.trim()}\` (independent checkout; build SHA-256: \`${baseBuild}\`)\n- Current: \`${headSha.trim()}\` (current worktree; build SHA-256: \`${currentBuild}\`)\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
+    const summary = `# ${destination.title}: base vs current\n\n- Base: \`${baseSha.trim()}\` (independent checkout; build SHA-256: \`${baseBuild}\`)\n- Current: \`${headSha.trim()}\` (current worktree; build SHA-256: \`${currentBuild}\`)\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; any changed pixel or dimension fails. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
     await writeFile(reportPath, summary)
     console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: ${destination.path}`)
   }
