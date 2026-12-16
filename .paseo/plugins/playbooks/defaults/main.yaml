@@ -3,6 +3,6 @@ manager: { provider: opencode, model: omniroute/codex/gpt-6-sol-high }
 timeout: 2h
 isolation: { mode: worktree, submodules: all, base: main }
 workspace: { archive: on_end, keep_failed: true }
-permissions: { on_request: escalate }
+permissions: { on_request: authorize }
 # The Project Playbooks Manager may record a gate answer that Raul gives it in its chat (resume_gate); see project_manager/instructions.md.
 gates: { on_behalf: allow }
