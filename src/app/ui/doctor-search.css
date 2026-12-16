@@ -1,0 +1,2 @@
+:host { display: block; min-width: 0; max-width: 100%; }
+input, select { border: 1px solid var(--hsm-muted); padding: var(--hsm-space-1); margin: var(--hsm-dimension-6) var(--hsm-space-2) var(--hsm-dimension-24) var(--hsm-dimension-6); font: inherit; max-width: 100%; width: calc(100% - var(--hsm-dimension-26)); }

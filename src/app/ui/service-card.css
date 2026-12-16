@@ -1,0 +1,4 @@
+.service-card a { display: inline-block; padding: var(--hsm-dimension-11) var(--hsm-dimension-22); border-radius: var(--hsm-radius); background: var(--hsm-blue); color: var(--hsm-white); text-decoration: none; }
+.service-card a:hover { background: var(--hsm-blue-hover); color: var(--hsm-white); text-decoration: none; }
+.service-card a:active { background: var(--hsm-blue-pressed); color: var(--hsm-white); }
+.service-card a[aria-disabled='true'] { opacity: .55; pointer-events: none; }

@@ -20,6 +20,12 @@ export function parseArgs(args) {
   throw new Error('Usage: node scripts/visual-diff.mjs <baseRef> [--element <selector>]')
 }
 
+export function reportDestination(element) {
+  return element
+    ? { path: 'docs/parity/site-shell-diff.md', title: 'Site shell: content only' }
+    : { path: 'docs/parity/styles-into-components-diff.md', title: 'Component-owned styles' }
+}
+
 export function resolvePriorityPaths(priority, pages, doctors) {
   const catalog = [...pages, ...doctors]
   const seen = new Set()
@@ -151,7 +157,8 @@ async function main() {
   if (routes.length !== 13) throw new Error(`Expected 13 routes, got ${routes.length}`)
   const scratch = await mkdtemp(join(process.env.TMPDIR || '/root/scratch/tmp/opencode' || tmpdir(), 'hsm-visual-'))
   const checkout = join(scratch, 'base')
-  const reportPath = join(root, element ? 'docs/parity/site-shell-diff.md' : 'docs/parity/theme-tokens-diff.md')
+  const destination = reportDestination(element)
+  const reportPath = join(root, destination.path)
   let worktreeAdded = false
   let browser
   let oldServer
@@ -191,12 +198,12 @@ async function main() {
     }
     await rm(scratch, { recursive: true, force: true })
     const passes = rows.filter(row => row.endsWith('| PASS |')).length
-    const summary = `# ${element ? 'Site shell: content only' : 'Theme tokens'}: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
+    const summary = `# ${destination.title}: base vs current\n\n- Base: \`${baseSha.trim()}\`\n- Current: \`${headSha.trim()}\`\n- ${element ? `First matching \`${element}\` element` : 'Full-page'} captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.${element ? ' Floating shell overlays (social rail and WhatsApp) hidden in both captures.' : ''}\n- Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; max difference ratio 0.001. No patient iframe contents inspected.\n- Result: **${passes}/${routes.length * widths.length} PASS**${failure ? `; capture/build error: ${safeError(failure.message)}` : ''}.\n\n| Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |\n| --- | --- | ---: | ---: | ---: | ---: | ---: | --- |\n${rows.join('\n')}\n`
     await writeFile(reportPath, summary)
-    console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: ${element ? 'docs/parity/site-shell-diff.md' : 'docs/parity/theme-tokens-diff.md'}`)
+    console.log(`Visual comparison: ${passes}/${routes.length * widths.length} PASS; report: ${destination.path}`)
   }
   if (failure) throw failure
-  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see docs/parity/${element ? 'site-shell-diff.md' : 'theme-tokens-diff.md'}`)
+  if (rows.some(row => !row.endsWith('| PASS |'))) throw new Error(`Visual difference exceeded 0.001; see ${destination.path}`)
 }
 
 if (process.argv[1] && resolve(process.argv[1]) === fileURLToPath(import.meta.url)) {

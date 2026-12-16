@@ -6,6 +6,7 @@ import { SiteCta } from './site-cta'
 
 @Component({
   selector: 'app-doctor-profile',
+  styleUrl: './doctor-profile.css',
   imports: [SiteSection, SiteCta],
   template: `<div class="doctor-page"><div class="doctor-profile"><div class="profile-summary"><h1>{{ doctor().name }}</h1><p>{{ doctor().specialties.join(' · ') }}</p><app-site-cta label="Solicite una cita" href="/contactanos/" /></div><div class="profile-image"><img [src]="doctor().portrait" [alt]="doctor().name" /></div></div>
     <div class="profile-details"><div>@for (detail of doctor().details; track $index) { @if (detail.value && !isSupplement(detail.label)) { <app-site-section [heading]="detail.label === doctor().name ? '' : detail.label" [text]="detail.value" /> } }</div><aside class="practice-card"><h2>Ubicacion de práctica</h2><p>Hospital Santamaria</p><p>{{ contact.address }}</p><p>{{ contact.whatsapp.label }}</p><p>{{ practicePhone }}</p></aside></div>
