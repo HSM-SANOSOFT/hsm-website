@@ -1,0 +1,21 @@
+.doctor-page { color: var(--hsm-blue); }
+.doctor-profile { max-width: var(--hsm-dimension-1042); margin: 0 auto; padding: var(--hsm-dimension-52) 0 0; display: grid; grid-template-columns: var(--hsm-dimension-548) var(--hsm-dimension-494); gap: 0; min-height: var(--hsm-dimension-578); }
+.profile-summary { align-self: center; }
+.profile-summary h1 { font-size: var(--hsm-type-38); margin: 0 0 var(--hsm-dimension-8); }
+.profile-summary p { margin: 0 0 var(--hsm-dimension-12); }
+.profile-image { padding-left: var(--hsm-dimension-99); }
+.profile-image img { display: block; width: var(--hsm-dimension-395); height: var(--hsm-dimension-526); object-fit: cover; }
+.profile-details { max-width: var(--hsm-dimension-1042); margin: 0 auto; padding: var(--hsm-dimension-36) 0; display: grid; grid-template-columns: 68% 29%; gap: 3%; }
+.practice-card { align-self: start; border: 1px solid var(--hsm-blue); font-size: var(--hsm-type-13); }
+.practice-card h2 { padding: var(--hsm-dimension-18); margin: 0; font-size: var(--hsm-type-15); background: var(--hsm-blue); color: var(--hsm-white); }
+.practice-card p { padding: 0 var(--hsm-dimension-18); }
+.profile-support { max-width: var(--hsm-dimension-1042); margin: auto; padding: var(--hsm-space-3) 0; }
+.profile-support h2 { font-size: var(--hsm-type-21); }
+.related-doctors { display: grid; grid-template-columns: repeat(2, minmax(0, var(--hsm-dimension-220))); gap: var(--hsm-dimension-12); }
+.related-doctors img { width: 100%; height: var(--hsm-dimension-225); object-fit: cover; }
+.related-doctors span { display: block; font-size: var(--hsm-type-13); }
+.assistance-cards { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--hsm-dimension-15); margin: var(--hsm-dimension-45) 0; }
+.assistance-cards article { border: 1px solid var(--hsm-border-card); padding: var(--hsm-space-2); min-height: var(--hsm-dimension-220); }
+.assistance-cards h3 { font-size: var(--hsm-type-16); }
+@media (max-width: 800px) { .doctor-profile { width: var(--hsm-dimension-548); padding-top: var(--hsm-dimension-34); min-height: var(--hsm-dimension-311); grid-template-columns: var(--hsm-dimension-289) var(--hsm-dimension-260); } .profile-summary h1 { font-size: var(--hsm-type-22); } .profile-image { padding-left: var(--hsm-dimension-52); } .profile-image img { width: var(--hsm-dimension-208); height: var(--hsm-dimension-277); } .profile-details { padding: var(--hsm-dimension-25) var(--hsm-dimension-24); } .profile-support { padding: var(--hsm-dimension-24); } }
+@media (max-width: 500px) { .doctor-profile { width: auto; display: block; padding: var(--hsm-dimension-36) var(--hsm-dimension-24) 0; } .profile-summary h1 { font-size: var(--hsm-type-24); } .profile-image { padding: 0; } .profile-image img { width: var(--hsm-dimension-327); max-width: 100%; height: var(--hsm-dimension-436); } .profile-details { display: block; } .assistance-cards { grid-template-columns: 1fr; } }
