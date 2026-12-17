@@ -1,0 +1,21 @@
+.service-directory { max-width: var(--hsm-content-width); margin: auto; padding: var(--hsm-space-4) var(--hsm-dimension-25); }
+.service-directory h2 { font-size: var(--hsm-card-size); line-height: var(--hsm-card-line); font-weight: var(--hsm-weight-bold); color: var(--hsm-ink); }
+.service-alphabet { display: flex; flex-wrap: wrap; gap: var(--hsm-dimension-22); margin: var(--hsm-dimension-24) 0; }
+.service-letters { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--hsm-space-2); }
+.letter-card { border: 1px solid var(--hsm-border-letter); min-height: var(--hsm-dimension-275); padding: var(--hsm-dimension-18); }
+.letter-card h3 { display: inline-block; min-width: var(--hsm-space-3); padding: var(--hsm-dimension-5); background: var(--hsm-blue); color: var(--hsm-white); font-size: var(--hsm-type-16); }
+.letter-card a { display: block; border-bottom: 1px solid var(--hsm-line-letter); padding: var(--hsm-space-1) 0; text-decoration: none; font-size: var(--hsm-type-14); }
+.guide-visiting { display: grid; grid-template-columns: 40% 60%; gap: var(--hsm-dimension-28); align-items: center; min-height: var(--hsm-dimension-584); }
+.guide-visiting > img { width: 100%; height: var(--hsm-dimension-420); object-fit: cover; }
+.guide-visiting h2 { color: var(--hsm-blue); text-align: center; }
+.visiting-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--hsm-dimension-18); }
+.visiting-card { min-height: var(--hsm-dimension-180); text-align: center; padding: var(--hsm-dimension-25); border: 1px solid var(--hsm-border-visiting); }
+.visiting-card h3 { color: var(--hsm-blue); }
+.guide-resources { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--hsm-dimension-14); max-width: var(--hsm-dimension-1300); margin: auto; padding: var(--hsm-dimension-40) 0; }
+.guide-resource { border: 1px solid var(--hsm-border-resource); padding: var(--hsm-dimension-8); }
+.guide-resource img { width: 100%; height: var(--hsm-dimension-180); object-fit: cover; }
+.guide-resource h3 { font-size: var(--hsm-type-16); color: var(--hsm-blue); }
+.about-banner { min-height: var(--hsm-dimension-881); width: 100%; display: flex; align-items: end; padding: var(--hsm-dimension-80) 6%; background-size: cover; background-position: center; color: var(--hsm-white); }
+.about-banner h1 { font-size: var(--hsm-page-size); line-height: var(--hsm-page-line); color: var(--hsm-white); font-weight: var(--hsm-weight-medium); }
+@media (max-width: 800px) { .service-letters { grid-template-columns: repeat(2, 1fr); } .guide-visiting { grid-template-columns: 1fr 1fr; } .guide-resources { grid-template-columns: repeat(2, 1fr); } .about-banner { min-height: var(--hsm-dimension-540); } }
+@media (max-width: 500px) { .service-letters { grid-template-columns: 1fr; } .guide-visiting { display: block; } .guide-resources { grid-template-columns: 1fr; } .about-banner { min-height: var(--hsm-dimension-210); padding: var(--hsm-dimension-25); } }

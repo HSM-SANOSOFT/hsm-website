@@ -1,0 +1,6 @@
+.patient-portal { width: 100%; height: var(--hsm-dimension-1084); padding: var(--hsm-dimension-86) var(--hsm-dimension-3-6pct) var(--hsm-dimension-86); }
+.patient-portal iframe { display: block; width: 100%; height: var(--hsm-dimension-912); border: 0; }
+.patient-portal.results-portal { height: var(--hsm-dimension-921); }
+.results-portal iframe { height: var(--hsm-dimension-750); }
+@media (max-width: 800px) { .patient-portal { height: var(--hsm-dimension-1023); padding: var(--hsm-dimension-57) 3%; } .patient-portal iframe { height: var(--hsm-dimension-908); } .patient-portal.results-portal { height: var(--hsm-dimension-918); } .results-portal iframe { height: var(--hsm-dimension-803); } }
+@media (max-width: 500px) { .patient-portal { height: var(--hsm-dimension-1028); padding: var(--hsm-dimension-60) var(--hsm-dimension-24) var(--hsm-dimension-60) var(--hsm-dimension-36); } .patient-portal iframe { height: var(--hsm-dimension-908); } .patient-portal.results-portal { height: var(--hsm-dimension-930); } .results-portal iframe { height: var(--hsm-dimension-810); } }
