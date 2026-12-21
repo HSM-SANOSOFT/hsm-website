@@ -1,22 +1,9 @@
-import { readFileSync } from 'node:fs'
-import { describe, expect, it, vi } from 'vitest'
+import { readFileSync, readdirSync } from 'node:fs'
+import { describe, expect, it } from 'vitest'
 
-// A GitHub Actions checkout has no local capture manifest; keep spec reads real.
-vi.mock('node:fs', async importOriginal => {
-  const fs = await importOriginal<typeof import('node:fs')>()
-  return {
-    ...fs,
-    readFileSync: ((path: Parameters<typeof fs.readFileSync>[0], ...args: unknown[]) => {
-      if (path === '/root/import/screens-live/capture-manifest.json') {
-        throw new Error(`ENOENT: no such file or directory, open '${path}'`)
-      }
-      return (fs.readFileSync as (...args: unknown[]) => unknown)(path, ...args)
-    }) as typeof fs.readFileSync,
-  }
-})
-
-const manifest = JSON.parse(readFileSync('/root/import/screens-live/capture-manifest.json', 'utf8')) as Array<{ slug: string }>
-const slugs = [...new Set(manifest.map(entry => entry.slug))]
+const slugs = readdirSync('docs/parity/layout-spec')
+  .filter(file => file.endsWith('.json'))
+  .map(file => file.slice(0, -'.json'.length))
 
 describe('numeric reference layout specification', () => {
   it('covers each priority path and viewport with measurable sections and shell', () => {
