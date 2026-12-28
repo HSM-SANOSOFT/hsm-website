@@ -1,8 +1,9 @@
-import { readFileSync } from 'node:fs'
+import { readFileSync, readdirSync } from 'node:fs'
 import { describe, expect, it } from 'vitest'
 
-const manifest = JSON.parse(readFileSync('/root/import/screens-live/capture-manifest.json', 'utf8')) as Array<{ slug: string }>
-const slugs = [...new Set(manifest.map(entry => entry.slug))]
+const slugs = readdirSync('docs/parity/layout-spec')
+  .filter(file => file.endsWith('.json'))
+  .map(file => file.slice(0, -'.json'.length))
 
 describe('numeric reference layout specification', () => {
   it('covers each priority path and viewport with measurable sections and shell', () => {
