@@ -1,18 +1,18 @@
 #!/usr/bin/env bash
-# Waits for GitHub Actions on the PR head (gh run list; the token has no Checks permission).
-set -uo pipefail
+# Waits for the ci workflow in Forgejo on this exact commit.
+set -euo pipefail
+source "$(dirname "$0")/forge.sh"
 sha="${PLAYBOOK_INPUT_SHA:?}"
-base=main
-head="$(gh pr view "${PLAYBOOK_INPUT_PR_URL:?}" --json headRefOid --jq .headRefOid)" || exit 75
-[ "$head" = "$sha" ] || exit 75
-runs="$(gh run list --commit "$sha" --limit 100 --json workflowName,status,conclusion,databaseId,createdAt)" || exit 75
-latest="$(jq -c 'group_by(.workflowName) | map(max_by(.createdAt))' <<<"$runs")"
-[ "$(jq length <<<"$latest")" -gt 0 ] || exit 75
-jq -e 'all(.status == "completed")' <<<"$latest" >/dev/null || exit 75
-bad="$(jq -r '.[] | select(.conclusion != "success") | .databaseId' <<<"$latest")"
-if [ -n "$bad" ]; then
-  # shellcheck disable=SC2086
-  jq -cn --arg s "$(bash "$(dirname "$0")/ci-failure.sh" "$base" $bad)" '{summary: $s}'
-  exit 1
-fi
-jq -cn --arg s "CI passed: $(jq -r 'map(.workflowName) | join(", ")' <<<"$latest")" '{summary: $s}'
+runs="$(forge GET "/actions/runs?head_sha=$sha&limit=50" | jq -c '.workflow_runs // []')" || { echo 'Forgejo did not answer; trying again' >&2; exit 75; }
+# A re-run keeps its id, so the highest id is the newest run
+latest="$(jq -c --arg sha "$sha" '[.[] | select(.workflow_id == "ci.yml" and .commit_sha == $sha)] | max_by(.id) // empty' <<<"$runs")"
+[[ -n "$latest" ]] || { echo "Waiting for the CI run on $sha" >&2; exit 75; }
+status="$(jq -r .status <<<"$latest")"
+run_id="$(jq -r .id <<<"$latest")"
+case "$status" in
+  success) jq -cn --arg sha "$sha" '{summary: ("CI green for " + $sha)}' ;;
+  failure|cancelled|skipped)
+    jq -cn --arg s "$(bash "$(dirname "$0")/ci-failure.sh" main "$run_id=ci")" '{summary: $s}'
+    exit 1 ;;
+  *) echo "Waiting for CI run $run_id ($status)" >&2; exit 75 ;;
+esac

@@ -1,1 +1,1 @@
-Run the steps in order and keep the exact review and CI feedback for the implementer. Never approve a human gate (plan, ui_gate, blocked) on Raul's behalf. The run merges by itself through merge-pr.sh once GitHub CI passes; never merge any other way. Never start hotfix or release steps.
+Run the steps in order and keep the exact review and CI feedback for the implementer. Never approve a human gate (plan, ui_gate, blocked) on Raul's behalf. The run merges by itself through merge-pr.sh once the Forgejo CI passes; never merge any other way. Never start hotfix or release steps.

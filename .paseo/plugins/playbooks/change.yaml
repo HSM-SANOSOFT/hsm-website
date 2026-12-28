@@ -1,5 +1,5 @@
 title: Change
-description: Core loop. Implement, review, and go back to implement on findings. No full suite here; GitHub CI runs it on the PR.
+description: Core loop. Implement, review, and go back to implement on findings. No full suite here; the Forgejo CI runs it on the PR.
 hidden: true
 inputs:
   goal: { type: string, required: true }
