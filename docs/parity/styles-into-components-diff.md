@@ -1,7 +1,7 @@
 # Component-owned styles: base vs current
 
 - Base: `280bff22a8a8695d6d0445062d30e652a20c7448` (independent checkout; build SHA-256: `107995d86407e1c045fc26dedc1968c933866f741d37fe1f3a51845b86c53357`)
-- Current: `e64821e94e03a951d373ece29f5fa18edc639e83` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
+- Current: `b23b60c0eeaf1b60679b5afb637214dca867852e` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
 - Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; any changed pixel or dimension fails. No patient iframe contents inspected.
 - Result: **39/39 PASS**.
