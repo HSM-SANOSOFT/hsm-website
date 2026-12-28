@@ -21,6 +21,7 @@ import { HomePage } from '../ui/home/home-page'
 
 @Component({
   selector: 'app-published-page',
+  styleUrl: './published-page.css',
   imports: [SiteHeader, SiteFooter, SiteHero, SiteSection, DoctorCard, DoctorSearch, BmiCalculator, ContentBlock, DoctorProfile, PatientPortal, HomePage],
   template: `
     <app-site-header />

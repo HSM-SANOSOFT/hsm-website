@@ -1,0 +1,13 @@
+.eyebrow { font-size: var(--hsm-eyebrow-size); line-height: var(--hsm-eyebrow-line); font-weight: var(--hsm-weight-regular); color: var(--hsm-muted); text-transform: uppercase; margin: 0 0 var(--hsm-dimension-18); }
+.eyebrow::before { content: ''; display: inline-block; width: var(--hsm-dimension-2); height: var(--hsm-dimension-11); margin-right: var(--hsm-dimension-8); background: var(--hsm-blue); vertical-align: middle; }
+.excellence { max-width: var(--hsm-content-width); margin: 0 auto; padding: var(--hsm-dimension-65) 0; }
+.excellence-title { display: grid; grid-template-columns: var(--hsm-dimension-150) 1fr var(--hsm-dimension-150); align-items: center; gap: var(--hsm-dimension-24); text-align: center; }
+.excellence-title img { width: 100%; max-height: var(--hsm-dimension-75); object-fit: contain; }
+.excellence-title h2 { font-size: var(--hsm-section-size); line-height: var(--hsm-section-line); font-weight: var(--hsm-weight-medium); color: var(--hsm-blue); margin: 0; }
+.specialty-grid { display: grid; grid-template-columns: repeat(4, 1fr); gap: var(--hsm-dimension-12); padding-top: var(--hsm-dimension-35); }
+.specialty-card { border: 1px solid var(--hsm-line); min-height: var(--hsm-dimension-92); text-align: center; padding: var(--hsm-dimension-13); color: var(--hsm-blue); text-decoration: none; display: flex; flex-direction: column; justify-content: center; }
+:host-context(.page-services) .specialty-card { min-height: var(--hsm-dimension-98); }
+.specialty-card small { font-size: var(--hsm-type-9); }
+.specialty-card img { width: var(--hsm-dimension-32); height: var(--hsm-dimension-32); object-fit: contain; margin: 0 auto var(--hsm-dimension-4); }
+@media (max-width: 800px) { .excellence-title { grid-template-columns: var(--hsm-dimension-100) 1fr var(--hsm-dimension-100); } }
+@media (max-width: 500px) { .excellence { padding: var(--hsm-space-3) var(--hsm-dimension-22); } .excellence-title { grid-template-columns: var(--hsm-dimension-75) 1fr var(--hsm-dimension-75); gap: var(--hsm-dimension-6); } .specialty-grid { grid-template-columns: 1fr; } }

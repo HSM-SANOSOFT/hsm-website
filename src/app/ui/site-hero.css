@@ -1,0 +1,2 @@
+.site-hero { padding: var(--hsm-dimension-65) max(var(--hsm-dimension-24), calc((var(--hsm-dimension-100vw) - var(--hsm-dimension-1200))/2)); background: var(--hsm-blue); color: var(--hsm-white); }
+.site-hero h1 { margin: 0; }

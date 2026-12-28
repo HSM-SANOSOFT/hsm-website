@@ -8,6 +8,7 @@ Angular 22 standalone SSR site, built with pnpm and served by a standalone Node 
 - `src/app/application/` contains lookup and submission use cases plus content/contact ports. It imports only domain types.
 - `src/app/infrastructure/` wires those ports to local `content/` JSON and the non-forwarding contact stub using Angular `InjectionToken`s. `pnpm content:generate` generates the checked-in data manifest from local JSON; no Elementor markup is rendered.
 - `src/app/features/` orchestrates pages and metadata. `src/app/ui/` holds reusable presentation components, with CDK for the FAQ accordion. Original media and brand fonts remain under `public/`.
+- `src/styles.css` contains only the theme import, resets and base typography. Reusable UI styles live with their components under `src/app/ui/`; page-specific layout rules live under `src/app/features/`. Use semantic aliases from `src/styles/theme.css` for visual values. The before/after style-migration comparison is recorded in [`docs/parity/styles-into-components-diff.md`](docs/parity/styles-into-components-diff.md).
 
 ## Develop and verify
 

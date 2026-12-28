@@ -9,6 +9,7 @@ import { Router } from '@angular/router'
 
 @Component({
   selector: 'app-content-block',
+  styleUrls: ['./content-block.css', './content-block-variants.css'],
   imports: [SiteAccordion, SiteCta, Excellence, ContactForm],
   template: `
     @if (variant() === 'service-excellence') { <app-excellence [title]="excellence(block()).title" [iso]="excellence(block()).iso" [aimis]="excellence(block()).aimis" [specialties]="excellence(block()).specialties" /> }

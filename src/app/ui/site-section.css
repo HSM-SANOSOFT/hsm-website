@@ -1,0 +1,2 @@
+.site-section { max-width: var(--hsm-dimension-1200); margin: 0 auto; padding: var(--hsm-dimension-14) var(--hsm-dimension-24) var(--hsm-space-2); }
+.site-section p { white-space: pre-line; }

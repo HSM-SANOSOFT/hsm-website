@@ -1,0 +1,9 @@
+.contact-form { width: min(var(--hsm-dimension-766), calc(100% - var(--hsm-dimension-4))); min-height: var(--hsm-dimension-994); margin: var(--hsm-dimension-22) auto; padding: var(--hsm-dimension-28); background: var(--hsm-white); color: var(--hsm-blue); box-shadow: var(--hsm-shadow); }
+.contact-fields { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--hsm-dimension-18); }
+.contact-form label { display: block; font-size: var(--hsm-type-15); font-weight: var(--hsm-weight-medium); margin: var(--hsm-dimension-16) 0; }
+.contact-form input:not([type='checkbox']), .contact-form textarea, .contact-form select { display: block; width: 100%; padding: var(--hsm-dimension-12); font: inherit; border: 1px solid var(--hsm-border); border-radius: var(--hsm-radius); }
+.contact-form select { min-height: var(--hsm-dimension-90); }
+.contact-form button { padding: var(--hsm-dimension-12) var(--hsm-dimension-28); background: var(--hsm-disabled); color: var(--hsm-white); border: 0; cursor: not-allowed; }
+.contact-form .consent input { display: inline; }
+@media (max-width: 800px) { .contact-form { max-width: var(--hsm-dimension-471); min-height: var(--hsm-dimension-775); } }
+@media (max-width: 500px) { .contact-form { width: calc(100% - var(--hsm-dimension-4)); min-height: var(--hsm-dimension-1071); padding: var(--hsm-dimension-18); } .contact-fields { grid-template-columns: 1fr; gap: 0; } .contact-form label { margin: var(--hsm-dimension-8) 0; } }

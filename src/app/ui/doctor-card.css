@@ -1,0 +1,2 @@
+.doctor-card img { width: 100%; aspect-ratio: 3/4; object-fit: cover; }
+.doctor-card h3 { font-size: var(--hsm-type-17); }

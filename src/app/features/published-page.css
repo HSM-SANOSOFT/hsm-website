@@ -1,0 +1,21 @@
+.page-layout, .directory { max-width: var(--hsm-dimension-1200); margin: 0 auto; padding: var(--hsm-space-3) var(--hsm-dimension-24); }
+.doctor-grid { display: grid; grid-template-columns: repeat(4, minmax(0, 1fr)); gap: var(--hsm-space-3); }
+.directory-layout { display: grid; grid-template-columns: 25% 75%; gap: var(--hsm-space-2); }
+.directory-layout aside h2 { font-size: var(--hsm-type-18); }
+.directory-pagination { display: flex; gap: var(--hsm-dimension-12); padding: var(--hsm-dimension-24) 0; }
+.directory-pagination button { border: 1px solid var(--hsm-blue); background: var(--hsm-white); color: var(--hsm-blue); padding: var(--hsm-dimension-9) var(--hsm-dimension-18); cursor: pointer; }
+.directory-pagination button:disabled { opacity: .5; cursor: default; }
+.patient-frame { border: 0; width: 100%; min-height: var(--hsm-dimension-650); }
+.page-services, .page-about { max-width: none; padding: 0; }
+.page-services > app-content-block:nth-child(1) { display: block; height: var(--hsm-dimension-488); overflow: hidden; min-height: var(--hsm-dimension-488); }
+.bariatric-calculator { float: right; width: min(30%, var(--hsm-dimension-390)); margin: var(--hsm-dimension-850) 3% 0 var(--hsm-space-2); position: relative; background: var(--hsm-blue); color: var(--hsm-white); }
+.page-services > app-content-block:nth-child(2), .page-guide > app-content-block { overflow: hidden; }
+.page-services > app-content-block:nth-child(2), .page-guide > app-content-block:nth-child(2) { display: block; box-sizing: border-box; }
+.page-services > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-606); height: var(--hsm-dimension-606); }
+.page-services > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-2126); display: block; height: var(--hsm-dimension-2126); overflow: hidden; }
+.page-guide > app-content-block:nth-child(1) { min-height: var(--hsm-dimension-542); }
+.page-guide > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-823); height: var(--hsm-dimension-823); }
+.page-guide > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-584); }
+.page-guide > app-content-block:nth-child(4) { min-height: var(--hsm-dimension-502); display: block; height: var(--hsm-dimension-502); overflow: hidden; }
+@media (max-width: 800px) { .bariatric-calculator { float: none; width: min(100% - var(--hsm-dimension-48), var(--hsm-dimension-390)); margin: var(--hsm-dimension-24) auto; } .directory-layout { display: block; } .page-services > app-content-block:nth-child(1) { min-height: var(--hsm-dimension-281); } .page-services > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-665); } .page-services > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-2208); } .page-guide > app-content-block:nth-child(1) { min-height: var(--hsm-dimension-300); } .page-guide > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-565); } .page-guide > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-429); } .page-guide > app-content-block:nth-child(4) { min-height: var(--hsm-dimension-811); } .doctor-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
+@media (max-width: 500px) { .page-services > app-content-block:nth-child(1) { min-height: var(--hsm-dimension-473); } .page-services > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-1849); } .page-services > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-3949); } .page-guide > app-content-block:nth-child(1) { min-height: var(--hsm-dimension-533); } .page-guide > app-content-block:nth-child(2) { min-height: var(--hsm-dimension-773); } .page-guide > app-content-block:nth-child(3) { min-height: var(--hsm-dimension-877); } .page-guide > app-content-block:nth-child(4) { min-height: var(--hsm-dimension-1434); } .doctor-grid { grid-template-columns: 1fr; } }
