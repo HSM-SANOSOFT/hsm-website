@@ -1,10 +1,14 @@
 # Component-owned styles: base vs current
 
 - Base: `280bff22a8a8695d6d0445062d30e652a20c7448` (independent checkout; build SHA-256: `107995d86407e1c045fc26dedc1968c933866f741d37fe1f3a51845b86c53357`)
-- Current: `9e339076ed9310c5cd1e7f649dd60d4dee12364d` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
+- Current: `e64821e94e03a951d373ece29f5fa18edc639e83` (current worktree; build SHA-256: `ec74d25174c1a9cbb8344eb31164b5b16473612789a83fe42bf334cb0840b94f`)
 - Full-page captures, viewport height 900; widths 375, 768, 1440; animations disabled; child-frame navigation blocked.
 - Native RGBA pixelmatch threshold 0.1, shorter screenshot padded white; any changed pixel or dimension fails. No patient iframe contents inspected.
 - Result: **39/39 PASS**.
+
+## Comparator negative control
+
+Temporarily changed only `.page-services > app-content-block:nth-child(1)` in `src/app/features/published-page.css` from `height: var(--hsm-dimension-488)` to `height: calc(var(--hsm-dimension-488) + 1px)`. With that 1 px change in the rendered `/servicios/` page, `node scripts/visual-diff.mjs 280bff2` exited **1** (`Visual difference detected`), with **36/39 PASS**. The independent base remained `280bff22a8a8695d6d0445062d30e652a20c7448` (build `107995d86407e1c045fc26dedc1968c933866f741d37fe1f3a51845b86c53357`); current was `e64821e94e03a951d373ece29f5fa18edc639e83` (perturbed build `5646fb64280baa56d34d42166058ea6f3ff8fb26ae1c58c8e636cd0e5cc02971`). The actual report marked `/servicios/` **FAIL** at all three widths: 375×6954 → 375×6955 (65,967 pixels), 768×4431 → 768×4432 (72,374 pixels), and 1440×3824 → 1440×3825 (89,238 pixels). No other route failed. Restored the original CSS line, verified no diff remains in that file, and reran the same command: exit **0**, **39/39 PASS**, as tabulated below. No iframe content was accessed.
 
 | Slug | Public path | Width | Base dimensions | Current dimensions | Different pixels | Ratio | Verdict |
 | --- | --- | ---: | ---: | ---: | ---: | ---: | --- |
