@@ -1,21 +1,25 @@
 #!/usr/bin/env bash
-# Usage: ci-failure.sh <base branch> <run id>[=<workflow name>]...
+# Usage: ci-failure.sh <base branch> <run id>=<workflow name>...
 # Saves the failed jobs' logs on the box and prints one summary line for the next implementer,
 # flagging workflows that also fail on the base branch (known base failures).
 set -uo pipefail
+source "$(dirname "$0")/forge.sh"
 base="$1"; shift
-dir="/root/scratch/ci-logs/${PLAYBOOK_RUN_ID:-manual}"
+dir="${CI_LOG_DIR:-/root/scratch/ci-logs}/${PLAYBOOK_RUN_ID:-manual}"
 mkdir -p "$dir"
 log="$dir/$(date +%Y%m%dT%H%M%S).log"
 : > "$log"
+# Drops the timestamps, the colors and the [12/354] progress lines of Playwright, which hide the real error
+clean() { sed -E 's/\x1b\[[0-9;]*[A-Za-z]//g; s/^[0-9]{4}-[0-9]{2}-[0-9]{2}T[0-9:.]+Z //' | grep -vE '^\[[0-9]+/[0-9]+\] '; }
 summary=""
 for arg in "$@"; do
   id="${arg%%=*}"
   name="${arg#*=}"
-  [ "$name" = "$arg" ] && name="$(gh run view "$id" --json workflowName --jq .workflowName 2>/dev/null || echo "run $id")"
-  { echo "### $name (run $id)"; gh run view "$id" --log-failed 2>&1 | tail -n 400; } >> "$log"
+  while IFS=$'\t' read -r job title; do
+    { echo "### $name / $title (run $id)"; forge GET "/actions/jobs/$job/logs" 2>&1 | clean | tail -n 400; } >> "$log"
+  done < <(forge GET "/actions/runs/$id/jobs" 2>/dev/null | jq -r '.[] | select(.status == "failure" or .status == "cancelled") | [.id, .name] | @tsv')
   known=""
-  last="$(gh run list --branch "$base" --workflow "$name" --limit 1 --json conclusion --jq '.[0].conclusion // empty' 2>/dev/null || :)"
+  last="$(forge GET "/actions/runs?ref=refs/heads/$base&event=push&workflow_id=$name.yml&limit=50" 2>/dev/null | jq -r '(.workflow_runs // []) | max_by(.id).status // empty' 2>/dev/null || :)"
   [ "$last" = failure ] && known=" (also failing on $base: known base failure)"
   summary+="$name run $id failed$known; "
 done

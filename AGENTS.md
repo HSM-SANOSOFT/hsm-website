@@ -12,4 +12,9 @@
 - Exception: the shared shell (utility bar, header, mobile menu, footer) and Inicio follow `docs/superpowers/specs/2026-12-14-inicio-redesign-design.md`, not live parity.
 - Do not render Elementor DOM or import its CSS; reusable Angular components reproduce the published content and appearance from the inventory and local captures.
 - Colours, type, spacing, radii and shadows come only from tokens in `src/styles/theme.css`; site consumers use semantic aliases, not primitive values.
-- Use Conventional Branch names: `feature/`, `bugfix/` or `chore/` followed by a lowercase-hyphen description. Agents never push to main, force-push or merge a PR; only the playbook's `merge-pr.sh` merges, after GitHub CI (`.github/workflows/ci.yml`) passes on the PR; UI changes first pass Raul's `ui_gate`. Run only the tests for what you changed; CI runs the full suite. PRs target main.
+- Use Conventional Branch names: `feature/`, `bugfix/` or `chore/` followed by a lowercase-hyphen description. Agents never push to main, force-push or merge a PR; only the playbook's `merge-pr.sh` merges, after the Forgejo CI (`.forgejo/workflows/ci.yml`) passes on the PR; UI changes first pass Raul's `ui_gate`. Run only the tests for what you changed; CI runs the full suite. PRs target main.
+
+## Repository
+
+- The repository lives in Forgejo: `https://forgejo.hospitalsm.org/hsm/hsm-website`. Issues, PRs and CI are there. GitHub only holds a copy that Forgejo updates: never push, open PRs or create issues in GitHub, because the copy overwrites them.
+- `gh` does not work with Forgejo. Use `bash .paseo/plugins/playbooks/scripts/forge.sh api <METHOD> <path> [json]`, for example `api GET /pulls?state=open`. The path starts after `/repos/hsm/hsm-website`. The token is in `/root/.config/forgejo/token`; never print it.
